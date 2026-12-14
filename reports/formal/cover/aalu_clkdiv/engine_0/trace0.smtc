@@ -1,0 +1,35 @@
+initial
+assume (= [$auto$async2sync.cc:107:execute$240] false)
+assume (= [$auto$async2sync.cc:116:execute$244] true)
+assume (= [$auto$async2sync.cc:116:execute$250] true)
+assume (= [acc] #b00000000)
+assume (= [count] #b00000000000000000)
+assume (= [f_valid] false)
+assume (= [tick_ge] false)
+
+state 0
+assume (= [clk] false)
+assume (= [div_frac] #b00000000)
+assume (= [div_int] #b0000000000000001)
+assume (= [div_restart] false)
+assume (= [en] false)
+assume (= [restart] false)
+assume (= [rst] true)
+
+state 1
+assume (= [clk] false)
+assume (= [div_frac] #b00000001)
+assume (= [div_int] #b0000000000000000)
+assume (= [div_restart] false)
+assume (= [en] true)
+assume (= [restart] false)
+assume (= [rst] false)
+
+state 2
+assume (= [clk] false)
+assume (= [div_frac] #b00000000)
+assume (= [div_int] #b0000000000000000)
+assume (= [div_restart] false)
+assume (= [en] false)
+assume (= [restart] false)
+assume (= [rst] false)

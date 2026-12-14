@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-15T00:40:30" hostname="MSI" package="aalu_toolkit" id="0" name="default" tests="11" errors="0" failures="0" time="0" skipped="3">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_toolkit at aalu_toolkit.v:59.2-59.31" time="0" type="ASSERT" location="aalu_toolkit.v:59.2-59.31" id="_witness_.check_aalu_toolkit_v_59_assert_136">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_toolkit at aalu_toolkit.v:61.25-61.66" time="0" type="ASSERT" location="aalu_toolkit.v:61.25-61.66" id="_witness_.check_aalu_toolkit_v_61_assert_138">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_toolkit at aalu_toolkit.v:61.68-61.155" time="0" type="ASSERT" location="aalu_toolkit.v:61.68-61.155" id="_witness_.check_aalu_toolkit_v_61_assert_140">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_toolkit at aalu_toolkit.v:62.55-62.83" time="0" type="ASSERT" location="aalu_toolkit.v:62.55-62.83" id="_witness_.check_aalu_toolkit_v_62_assert_157">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_toolkit at aalu_toolkit.v:62.85-62.116" time="0" type="ASSERT" location="aalu_toolkit.v:62.85-62.116" id="_witness_.check_aalu_toolkit_v_62_assert_159">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_toolkit at aalu_toolkit.v:63.32-63.74" time="0" type="ASSERT" location="aalu_toolkit.v:63.32-63.74" id="_witness_.check_aalu_toolkit_v_63_assert_163">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_toolkit at aalu_toolkit.v:64.32-64.74" time="0" type="ASSERT" location="aalu_toolkit.v:64.32-64.74" id="_witness_.check_aalu_toolkit_v_64_assert_168">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_toolkit at aalu_toolkit.v:65.3-65.80" time="0" type="ASSERT" location="aalu_toolkit.v:65.3-65.80" id="_witness_.check_aalu_toolkit_v_65_assert_171">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_toolkit at aalu_toolkit.v:66.3-66.20" time="0" type="COVER" location="aalu_toolkit.v:66.3-66.20" id="_witness_.check_aalu_toolkit_v_66_cover_178">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_toolkit at aalu_toolkit.v:66.22-66.52" time="0" type="COVER" location="aalu_toolkit.v:66.22-66.52" id="_witness_.check_aalu_toolkit_v_66_cover_179">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_toolkit at aalu_toolkit.v:66.54-66.84" time="0" type="COVER" location="aalu_toolkit.v:66.54-66.84" id="_witness_.check_aalu_toolkit_v_66_cover_182">
+<skipped />
+</testcase>
+<system-out>SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit'.
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\staged\aalu_toolkit.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit\src\aalu_toolkit.v'.
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: smtbmc boolector
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] base: finished (returncode=0)
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] prep: finished (returncode=0)
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] smt2: finished (returncode=0)
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit&amp; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 24  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Solver: boolector
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 1..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 2..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 2..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 3..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 3..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 4..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 4..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 5..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 5..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 6..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 6..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 7..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 7..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 8..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 8..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 9..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 9..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 10..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 10..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 11..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 11..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 12..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 12..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 13..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 13..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 14..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 14..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 15..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 15..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 16..
+SBY  0:40:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 16..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 17..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 17..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 18..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 18..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 19..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 19..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 20..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 20..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 21..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 21..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 22..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 22..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assumptions in step 23..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Checking assertions in step 23..
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: ##   0:00:00  Status: passed
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: finished (returncode=0)
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] engine_0: Status returned by engine: pass
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] summary: Elapsed process time unvailable on Windows
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] summary: engine_0 (smtbmc boolector) returned pass
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] summary: engine_0 did not produce any traces
+SBY  0:40:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_toolkit] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

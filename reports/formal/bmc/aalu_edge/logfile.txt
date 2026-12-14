@@ -1,0 +1,67 @@
+SBY  0:40:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge'.
+SBY  0:40:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\staged\aalu_edge.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge\src\aalu_edge.v'.
+SBY  0:40:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: smtbmc boolector
+SBY  0:40:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] base: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY  0:40:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] base: finished (returncode=0)
+SBY  0:40:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] prep: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge/model& yosys -ql design_prep.log design_prep.ys"
+SBY  0:40:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] prep: finished (returncode=0)
+SBY  0:40:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] smt2: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge/model& yosys -ql design_smt2.log design_smt2.ys"
+SBY  0:40:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] smt2: finished (returncode=0)
+SBY  0:40:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge& yosys-smtbmc -s boolector --presat --unroll --noprogress -t 24  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Solver: boolector
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 1..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 2..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 2..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 3..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 3..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 4..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 4..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 5..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 5..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 6..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 6..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 7..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 7..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 8..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 8..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 9..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 9..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 10..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 10..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 11..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 11..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 12..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 12..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 13..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 13..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 14..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 14..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 15..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 15..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 16..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 16..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 17..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 17..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 18..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 18..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 19..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 19..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 20..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 20..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 21..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 21..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 22..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 22..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assumptions in step 23..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Checking assertions in step 23..
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: ##   0:00:00  Status: passed
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: finished (returncode=0)
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] engine_0: Status returned by engine: pass
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] summary: Elapsed process time unvailable on Windows
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] summary: engine_0 (smtbmc boolector) returned pass
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] summary: engine_0 did not produce any traces
+SBY  0:40:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\aalu_edge] DONE (PASS, rc=0)

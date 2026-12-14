@@ -1,0 +1,190 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Found 0 SCCs in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Found 0 SCCs in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Found 0 SCCs in module aalu_clkdiv.
+Found 0 SCCs in module aalu_engine.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing ASYNC2SYNC pass.
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module \aalu_engine..
+Removed 232 unused cells and 232 unused wires.
+<suppressed ~237 debug messages>
+
+7. Executing FORMALFF pass.
+Setting unused undefined initial value of $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$procdff$11745 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$procdff$11713 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$procdff$11715 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$procdff$11717 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$procdff$11721 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$procdff$11702 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_clkdiv.$procdff$11728 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_clkdiv.$procdff$11729 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_clkdiv.$procdff$11732 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11653 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11654 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11655 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11658 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11659 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11660 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11662 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11669 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11671 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11673 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11675 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11677 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_engine.$procdff$11682 ($dff) from 1'x to 1'0
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module \aalu_engine..
+Removed 82 unused cells and 82 unused wires.
+<suppressed ~87 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo...
+Checking module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000...
+Checking module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000...
+Checking module aalu_clkdiv...
+Checking module aalu_engine...
+Found and reported 0 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Optimizing module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+<suppressed ~1 debug messages>
+Optimizing module aalu_clkdiv.
+<suppressed ~2 debug messages>
+Optimizing module aalu_engine.
+<suppressed ~40 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 127 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 126 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 98 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 97 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 179 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 176 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+<suppressed ~9 debug messages>
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 96 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 92 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+<suppressed ~12 debug messages>
+Finding identical cells in module `\aalu_engine'.
+Computing hashes of 1394 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Computing hashes of 1388 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+<suppressed ~18 debug messages>
+Removed a total of 15 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 1-bit at position 0 on $auto$async2sync.cc:118:execute$12100 ($ff) from module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module \aalu_engine..
+Removed 13 unused cells and 66 unused wires.
+<suppressed ~35 debug messages>
+
+11.5. Rerunning OPT passes. (Removed registers in this run.)
+
+11.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Optimizing module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module aalu_clkdiv.
+Optimizing module aalu_engine.
+<suppressed ~1 debug messages>
+
+11.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 126 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding identical cells in module `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 97 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding identical cells in module `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 175 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 92 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Finding identical cells in module `\aalu_engine'.
+Computing hashes of 1370 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Removed a total of 0 cells.
+
+11.8. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module \aalu_engine..
+
+11.10. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module \aalu_engine..
+Removed 0 unused cells and 278 unused wires.
+<suppressed ~5 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+End of script. Logfile hash: 22527d2d97
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 5% 5x opt_clean (0 sec), 5% 3x chformal (0 sec), ...

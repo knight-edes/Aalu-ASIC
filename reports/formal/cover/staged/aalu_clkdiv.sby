@@ -1,0 +1,13 @@
+[options]
+mode cover
+depth 24
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -formal -sv aalu_clkdiv.v
+prep -top aalu_clkdiv
+
+[files]
+aalu_clkdiv.v

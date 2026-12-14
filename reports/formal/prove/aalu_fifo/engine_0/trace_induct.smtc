@@ -1,0 +1,426 @@
+initial
+assume (= [$auto$async2sync.cc:107:execute$425] true)
+assume (= [$auto$async2sync.cc:107:execute$431] true)
+assume (= [$auto$async2sync.cc:107:execute$437] true)
+assume (= [$auto$async2sync.cc:107:execute$443] true)
+assume (= [$auto$async2sync.cc:107:execute$449] true)
+assume (= [$auto$async2sync.cc:107:execute$455] true)
+assume (= [$auto$async2sync.cc:107:execute$461] true)
+assume (= [$auto$async2sync.cc:116:execute$423] true)
+assume (= [$auto$async2sync.cc:116:execute$429] true)
+assume (= [$auto$async2sync.cc:116:execute$435] true)
+assume (= [$auto$async2sync.cc:116:execute$441] true)
+assume (= [$auto$async2sync.cc:116:execute$447] true)
+assume (= [$auto$async2sync.cc:116:execute$453] true)
+assume (= [$auto$async2sync.cc:116:execute$459] true)
+assume (= [$auto$async2sync.cc:116:execute$465] true)
+assume (= [$past$aalu_fifo.v:45$4$0] false)
+assume (= [_witness_.anyinit_procdff_372] true)
+assume (= [_witness_.anyinit_procdff_373] true)
+assume (= [_witness_.anyinit_procdff_374] #b000)
+assume (= [_witness_.anyinit_procdff_375] #b000)
+assume (= [_witness_.anyinit_procdff_376] #b011)
+assume (= [f_valid] true)
+assume (= [level] #b011)
+assume (= [rd] #b11)
+assume (= [wr] #b00)
+assume (= (select [f_queue] #b00) #b1111111110100111)
+assume (= (select [f_queue] #b01) #b0100010000000100)
+assume (= (select [f_queue] #b10) #b0111111100100111)
+assume (= (select [f_queue] #b11) #b1111110000100100)
+assume (= (select [mem] #b11) #b1111111110100111)
+assume (= (select [mem] #b00) #b0100010000000100)
+assume (= (select [mem] #b01) #b0111111100100111)
+assume (= (select [mem] #b10) #b0100010000000100)
+
+state 0
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 1
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] false)
+assume (= [rst] false)
+assume (= [wdata] #b1111111111111010)
+
+state 2
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] false)
+assume (= [rst] false)
+assume (= [wdata] #b1111111111111011)
+
+state 3
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] false)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 4
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b1111111111111111)
+
+state 5
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] false)
+assume (= [rst] false)
+assume (= [wdata] #b1111111111111111)
+
+state 6
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0111111100100111)
+
+state 7
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 8
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] false)
+assume (= [rst] false)
+assume (= [wdata] #b1111111101111111)
+
+state 9
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] false)
+assume (= [rst] false)
+assume (= [wdata] #b1111111111111111)
+
+state 10
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0111111100100111)
+
+state 11
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] false)
+assume (= [rst] false)
+assume (= [wdata] #b1111111111111111)
+
+state 12
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 13
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0111111100100111)
+
+state 14
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 15
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0111111100100111)
+
+state 16
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] false)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 17
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 18
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0111111100100111)
+
+state 19
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 20
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 21
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 22
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 23
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 24
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 25
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 26
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 27
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 28
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 29
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 30
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 31
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 32
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 33
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 34
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 35
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 36
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] false)
+assume (= [rst] false)
+assume (= [wdata] #b1111111111111111)
+
+state 37
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 38
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 39
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 40
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 41
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 42
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 43
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 44
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000100)
+
+state 45
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100010000000111)
+
+state 46
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0100000000000111)
+
+state 47
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] false)
+assume (= [rst] true)
+assume (= [wdata] #b0000000000000000)
+
+state 48
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] false)
+assume (= [rst] true)
+assume (= [wdata] #b0000000000000000)

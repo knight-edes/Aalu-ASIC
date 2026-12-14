@@ -1,0 +1,17 @@
+[options]
+mode bmc
+depth 24
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -formal -sv aalu_fifo.v aalu_clkdiv.v aalu_edge.v aalu_toolkit.v aalu_engine.v
+prep -top aalu_engine
+
+[files]
+aalu_fifo.v
+aalu_clkdiv.v
+aalu_edge.v
+aalu_toolkit.v
+aalu_engine.v

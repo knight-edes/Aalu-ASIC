@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-15T01:55:57" hostname="MSI" package="aalu_engine" id="0" name="default" tests="88" errors="0" failures="0" time="0" skipped="61">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:607.3-607.59" time="0" type="ASSERT" location="aalu_engine.v:607.3-607.59" id="_witness_.check_aalu_engine_v_607_assert_1654">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:608.3-608.41" time="0" type="ASSERT" location="aalu_engine.v:608.3-608.41" id="_witness_.check_aalu_engine_v_608_assert_1658">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:609.3-609.32" time="0" type="ASSERT" location="aalu_engine.v:609.3-609.32" id="_witness_.check_aalu_engine_v_609_assert_1662">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:609.34-609.63" time="0" type="ASSERT" location="aalu_engine.v:609.34-609.63" id="_witness_.check_aalu_engine_v_609_assert_1665">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:610.3-610.33" time="0" type="ASSERT" location="aalu_engine.v:610.3-610.33" id="_witness_.check_aalu_engine_v_610_assert_1668">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:611.18-611.73" time="0" type="ASSERT" location="aalu_engine.v:611.18-611.73" id="_witness_.check_aalu_engine_v_611_assert_1672">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:612.25-612.50" time="0" type="ASSERT" location="aalu_engine.v:612.25-612.50" id="_witness_.check_aalu_engine_v_612_assert_1681">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:614.4-614.53" time="0" type="ASSERT" location="aalu_engine.v:614.4-614.53" id="_witness_.check_aalu_engine_v_614_assert_1685">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:615.4-615.79" time="0" type="ASSERT" location="aalu_engine.v:615.4-615.79" id="_witness_.check_aalu_engine_v_615_assert_1695">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:617.19-617.52" time="0" type="ASSERT" location="aalu_engine.v:617.19-617.52" id="_witness_.check_aalu_engine_v_617_assert_1705">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:618.31-618.91" time="0" type="ASSERT" location="aalu_engine.v:618.31-618.91" id="_witness_.check_aalu_engine_v_618_assert_1709">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:619.28-619.62" time="0" type="ASSERT" location="aalu_engine.v:619.28-619.62" id="_witness_.check_aalu_engine_v_619_assert_1713">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:621.35-621.56" time="0" type="ASSERT" location="aalu_engine.v:621.35-621.56" id="_witness_.check_aalu_engine_v_621_assert_1717">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:622.32-622.104" time="0" type="ASSERT" location="aalu_engine.v:622.32-622.104" id="_witness_.check_aalu_engine_v_622_assert_1719">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:622.106-622.166" time="0" type="ASSERT" location="aalu_engine.v:622.106-622.166" id="_witness_.check_aalu_engine_v_622_assert_1727">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:623.28-623.71" time="0" type="ASSERT" location="aalu_engine.v:623.28-623.71" id="_witness_.check_aalu_engine_v_623_assert_1731">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:624.54-624.82" time="0" type="ASSERT" location="aalu_engine.v:624.54-624.82" id="_witness_.check_aalu_engine_v_624_assert_1734">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:625.54-625.82" time="0" type="ASSERT" location="aalu_engine.v:625.54-625.82" id="_witness_.check_aalu_engine_v_625_assert_1736">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:626.59-626.80" time="0" type="ASSERT" location="aalu_engine.v:626.59-626.80" id="_witness_.check_aalu_engine_v_626_assert_1738">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:627.61-627.139" time="0" type="ASSERT" location="aalu_engine.v:627.61-627.139" id="_witness_.check_aalu_engine_v_627_assert_1740">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine at aalu_engine.v:628.51-628.123" time="0" type="ASSERT" location="aalu_engine.v:628.51-628.123" id="_witness_.check_aalu_engine_v_628_assert_1745">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:630.3-630.27" time="0" type="COVER" location="aalu_engine.v:630.3-630.27" id="_witness_.check_aalu_engine_v_630_cover_1753" tracefile="engine_0\trace11.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:630.29-630.62" time="0" type="COVER" location="aalu_engine.v:630.29-630.62" id="_witness_.check_aalu_engine_v_630_cover_1755" tracefile="engine_0\trace12.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:631.3-631.38" time="0" type="COVER" location="aalu_engine.v:631.3-631.38" id="_witness_.check_aalu_engine_v_631_cover_1758" tracefile="engine_0\trace19.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:631.40-631.54" time="0" type="COVER" location="aalu_engine.v:631.40-631.54" id="_witness_.check_aalu_engine_v_631_cover_1762" tracefile="engine_0\trace19.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:632.3-632.17" time="0" type="COVER" location="aalu_engine.v:632.3-632.17" id="_witness_.check_aalu_engine_v_632_cover_1763" tracefile="engine_0\trace21.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:632.19-632.33" time="0" type="COVER" location="aalu_engine.v:632.19-632.33" id="_witness_.check_aalu_engine_v_632_cover_1764" tracefile="engine_0\trace22.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:637.36-637.76" time="0" type="COVER" location="aalu_engine.v:637.36-637.76" id="_witness_.check_aalu_engine_v_637_cover_1806" tracefile="engine_0\trace10.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:637.36-637.76" time="0" type="COVER" location="aalu_engine.v:637.36-637.76" id="_witness_.check_aalu_engine_v_637_cover_1811" tracefile="engine_0\trace9.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:637.36-637.76" time="0" type="COVER" location="aalu_engine.v:637.36-637.76" id="_witness_.check_aalu_engine_v_637_cover_1816" tracefile="engine_0\trace8.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:637.36-637.76" time="0" type="COVER" location="aalu_engine.v:637.36-637.76" id="_witness_.check_aalu_engine_v_637_cover_1821" tracefile="engine_0\trace7.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:637.36-637.76" time="0" type="COVER" location="aalu_engine.v:637.36-637.76" id="_witness_.check_aalu_engine_v_637_cover_1826" tracefile="engine_0\trace6.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:637.36-637.76" time="0" type="COVER" location="aalu_engine.v:637.36-637.76" id="_witness_.check_aalu_engine_v_637_cover_1831" tracefile="engine_0\trace5.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:637.36-637.76" time="0" type="COVER" location="aalu_engine.v:637.36-637.76" id="_witness_.check_aalu_engine_v_637_cover_1836" tracefile="engine_0\trace4.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine at aalu_engine.v:637.36-637.76" time="0" type="COVER" location="aalu_engine.v:637.36-637.76" id="_witness_.check_aalu_engine_v_637_cover_1841" tracefile="engine_0\trace3.vcd">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/rx_fifo at aalu_fifo.v:41.3-41.25" time="0" type="ASSERT" location="aalu_fifo.v:41.3-41.25" id="_witness_.check_aalu_fifo_v_41_assert_1918">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/rx_fifo at aalu_fifo.v:42.3-42.35" time="0" type="ASSERT" location="aalu_fifo.v:42.3-42.35" id="_witness_.check_aalu_fifo_v_42_assert_1920">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/rx_fifo at aalu_fifo.v:43.14-43.32" time="0" type="ASSERT" location="aalu_fifo.v:43.14-43.32" id="_witness_.check_aalu_fifo_v_43_assert_1924">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/rx_fifo at aalu_fifo.v:44.8-44.35" time="0" type="ASSERT" location="aalu_fifo.v:44.8-44.35" id="_witness_.check_aalu_fifo_v_44_assert_1926">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/rx_fifo at aalu_fifo.v:45.28-45.46" time="0" type="ASSERT" location="aalu_fifo.v:45.28-45.46" id="_witness_.check_aalu_fifo_v_45_assert_1929">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/rx_fifo at aalu_fifo.v:47.11-47.42" time="0" type="ASSERT" location="aalu_fifo.v:47.11-47.42" id="_witness_.check_aalu_fifo_v_47_assert_1931">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/rx_fifo at aalu_fifo.v:48.11-48.42" time="0" type="ASSERT" location="aalu_fifo.v:48.11-48.42" id="_witness_.check_aalu_fifo_v_48_assert_1934">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/rx_fifo at aalu_fifo.v:49.13-49.42" time="0" type="ASSERT" location="aalu_fifo.v:49.13-49.42" id="_witness_.check_aalu_fifo_v_49_assert_1937">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/rx_fifo at aalu_fifo.v:51.3-51.14" time="0" type="COVER" location="aalu_fifo.v:51.3-51.14" id="_witness_.check_aalu_fifo_v_51_cover_1939" tracefile="engine_0\trace22.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/rx_fifo at aalu_fifo.v:51.16-51.43" time="0" type="COVER" location="aalu_fifo.v:51.16-51.43" id="_witness_.check_aalu_fifo_v_51_cover_1940" tracefile="engine_0\trace2.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/rx_fifo at aalu_fifo.v:52.3-52.58" time="0" type="COVER" location="aalu_fifo.v:52.3-52.58" id="_witness_.check_aalu_fifo_v_52_cover_1942" tracefile="engine_0\trace15.vcd">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/tx_fifo at aalu_fifo.v:41.3-41.25" time="0" type="ASSERT" location="aalu_fifo.v:41.3-41.25" id="_witness_.check_aalu_fifo_v_41_assert_1918">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/tx_fifo at aalu_fifo.v:42.3-42.35" time="0" type="ASSERT" location="aalu_fifo.v:42.3-42.35" id="_witness_.check_aalu_fifo_v_42_assert_1920">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/tx_fifo at aalu_fifo.v:43.14-43.32" time="0" type="ASSERT" location="aalu_fifo.v:43.14-43.32" id="_witness_.check_aalu_fifo_v_43_assert_1924">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/tx_fifo at aalu_fifo.v:44.8-44.35" time="0" type="ASSERT" location="aalu_fifo.v:44.8-44.35" id="_witness_.check_aalu_fifo_v_44_assert_1926">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/tx_fifo at aalu_fifo.v:45.28-45.46" time="0" type="ASSERT" location="aalu_fifo.v:45.28-45.46" id="_witness_.check_aalu_fifo_v_45_assert_1929">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/tx_fifo at aalu_fifo.v:47.11-47.42" time="0" type="ASSERT" location="aalu_fifo.v:47.11-47.42" id="_witness_.check_aalu_fifo_v_47_assert_1931">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/tx_fifo at aalu_fifo.v:48.11-48.42" time="0" type="ASSERT" location="aalu_fifo.v:48.11-48.42" id="_witness_.check_aalu_fifo_v_48_assert_1934">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/tx_fifo at aalu_fifo.v:49.13-49.42" time="0" type="ASSERT" location="aalu_fifo.v:49.13-49.42" id="_witness_.check_aalu_fifo_v_49_assert_1937">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/tx_fifo at aalu_fifo.v:51.3-51.14" time="0" type="COVER" location="aalu_fifo.v:51.3-51.14" id="_witness_.check_aalu_fifo_v_51_cover_1939" tracefile="engine_0\trace21.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/tx_fifo at aalu_fifo.v:51.16-51.43" time="0" type="COVER" location="aalu_fifo.v:51.16-51.43" id="_witness_.check_aalu_fifo_v_51_cover_1940" tracefile="engine_0\trace1.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/tx_fifo at aalu_fifo.v:52.3-52.58" time="0" type="COVER" location="aalu_fifo.v:52.3-52.58" id="_witness_.check_aalu_fifo_v_52_cover_1942" tracefile="engine_0\trace14.vcd">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/divider at aalu_clkdiv.v:31.2-31.21" time="0" type="ASSERT" location="aalu_clkdiv.v:31.2-31.21" id="_witness_.check_aalu_clkdiv_v_31_assert_191">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/divider at aalu_clkdiv.v:33.34-33.64" time="0" type="ASSERT" location="aalu_clkdiv.v:33.34-33.64" id="_witness_.check_aalu_clkdiv_v_33_assert_194">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/divider at aalu_clkdiv.v:34.41-34.70" time="0" type="ASSERT" location="aalu_clkdiv.v:34.41-34.70" id="_witness_.check_aalu_clkdiv_v_34_assert_198">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/divider at aalu_clkdiv.v:34.72-34.97" time="0" type="ASSERT" location="aalu_clkdiv.v:34.72-34.97" id="_witness_.check_aalu_clkdiv_v_34_assert_200">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/divider at aalu_clkdiv.v:35.31-35.49" time="0" type="ASSERT" location="aalu_clkdiv.v:35.31-35.49" id="_witness_.check_aalu_clkdiv_v_35_assert_202">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/divider at aalu_clkdiv.v:35.51-35.100" time="0" type="ASSERT" location="aalu_clkdiv.v:35.51-35.100" id="_witness_.check_aalu_clkdiv_v_35_assert_204">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/divider at aalu_clkdiv.v:36.14-36.49" time="0" type="ASSERT" location="aalu_clkdiv.v:36.14-36.49" id="_witness_.check_aalu_clkdiv_v_36_assert_208">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/divider at aalu_clkdiv.v:36.51-36.76" time="0" type="ASSERT" location="aalu_clkdiv.v:36.51-36.76" id="_witness_.check_aalu_clkdiv_v_36_assert_211">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/divider at aalu_clkdiv.v:37.77-37.95" time="0" type="ASSERT" location="aalu_clkdiv.v:37.77-37.95" id="_witness_.check_aalu_clkdiv_v_37_assert_217">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/divider at aalu_clkdiv.v:38.3-38.31" time="0" type="COVER" location="aalu_clkdiv.v:38.3-38.31" id="_witness_.check_aalu_clkdiv_v_38_cover_219" tracefile="engine_0\trace0.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/divider at aalu_clkdiv.v:38.33-38.57" time="0" type="COVER" location="aalu_clkdiv.v:38.33-38.57" id="_witness_.check_aalu_clkdiv_v_38_cover_222" tracefile="engine_0\trace13.vcd">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/toolkit at aalu_toolkit.v:59.2-59.31" time="0" type="ASSERT" location="aalu_toolkit.v:59.2-59.31" id="_witness_.check_aalu_toolkit_v_59_assert_2205">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/toolkit at aalu_toolkit.v:61.25-61.66" time="0" type="ASSERT" location="aalu_toolkit.v:61.25-61.66" id="_witness_.check_aalu_toolkit_v_61_assert_2207">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/toolkit at aalu_toolkit.v:61.68-61.155" time="0" type="ASSERT" location="aalu_toolkit.v:61.68-61.155" id="_witness_.check_aalu_toolkit_v_61_assert_2209">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/toolkit at aalu_toolkit.v:62.55-62.83" time="0" type="ASSERT" location="aalu_toolkit.v:62.55-62.83" id="_witness_.check_aalu_toolkit_v_62_assert_2226">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/toolkit at aalu_toolkit.v:62.85-62.116" time="0" type="ASSERT" location="aalu_toolkit.v:62.85-62.116" id="_witness_.check_aalu_toolkit_v_62_assert_2228">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/toolkit at aalu_toolkit.v:63.32-63.74" time="0" type="ASSERT" location="aalu_toolkit.v:63.32-63.74" id="_witness_.check_aalu_toolkit_v_63_assert_2232">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/toolkit at aalu_toolkit.v:64.32-64.74" time="0" type="ASSERT" location="aalu_toolkit.v:64.32-64.74" id="_witness_.check_aalu_toolkit_v_64_assert_2237">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/toolkit at aalu_toolkit.v:65.3-65.80" time="0" type="ASSERT" location="aalu_toolkit.v:65.3-65.80" id="_witness_.check_aalu_toolkit_v_65_assert_2240">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/toolkit at aalu_toolkit.v:66.3-66.20" time="0" type="COVER" location="aalu_toolkit.v:66.3-66.20" id="_witness_.check_aalu_toolkit_v_66_cover_2247" tracefile="engine_0\trace20.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/toolkit at aalu_toolkit.v:66.22-66.52" time="0" type="COVER" location="aalu_toolkit.v:66.22-66.52" id="_witness_.check_aalu_toolkit_v_66_cover_2248" tracefile="engine_0\trace18.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/toolkit at aalu_toolkit.v:66.54-66.84" time="0" type="COVER" location="aalu_toolkit.v:66.54-66.84" id="_witness_.check_aalu_toolkit_v_66_cover_2251" tracefile="engine_0\trace17.vcd">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/edge_unit at aalu_edge.v:32.19-32.71" time="0" type="ASSERT" location="aalu_edge.v:32.19-32.71" id="_witness_.check_aalu_edge_v_32_assert_2027">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/edge_unit at aalu_edge.v:34.4-34.30" time="0" type="ASSERT" location="aalu_edge.v:34.4-34.30" id="_witness_.check_aalu_edge_v_34_assert_2035">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/edge_unit at aalu_edge.v:36.5-36.44" time="0" type="ASSERT" location="aalu_edge.v:36.5-36.44" id="_witness_.check_aalu_edge_v_36_assert_2037">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/edge_unit at aalu_edge.v:37.29-37.49" time="0" type="ASSERT" location="aalu_edge.v:37.29-37.49" id="_witness_.check_aalu_edge_v_37_assert_2040">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/edge_unit at aalu_edge.v:39.5-39.34" time="0" type="ASSERT" location="aalu_edge.v:39.5-39.34" id="_witness_.check_aalu_edge_v_39_assert_2042">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/edge_unit at aalu_edge.v:40.5-40.56" time="0" type="ASSERT" location="aalu_edge.v:40.5-40.56" id="_witness_.check_aalu_edge_v_40_assert_2044">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_engine/edge_unit at aalu_edge.v:42.36-42.74" time="0" type="ASSERT" location="aalu_edge.v:42.36-42.74" id="_witness_.check_aalu_edge_v_42_assert_2049">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/edge_unit at aalu_edge.v:44.3-44.14" time="0" type="COVER" location="aalu_edge.v:44.3-44.14" id="_witness_.check_aalu_edge_v_44_cover_2052" tracefile="engine_0\trace16.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_engine/edge_unit at aalu_edge.v:44.16-44.48" time="0" type="COVER" location="aalu_edge.v:44.16-44.48" id="_witness_.check_aalu_edge_v_44_cover_2053" tracefile="engine_0\trace16.vcd">
+</testcase>
+<system-out>SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine'.
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\staged\aalu_fifo.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine\src\aalu_fifo.v'.
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\staged\aalu_clkdiv.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine\src\aalu_clkdiv.v'.
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\staged\aalu_edge.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine\src\aalu_edge.v'.
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\staged\aalu_toolkit.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine\src\aalu_toolkit.v'.
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\staged\aalu_engine.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine\src\aalu_engine.v'.
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: smtbmc boolector
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  1:55:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] base: finished (returncode=0)
+SBY  1:55:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  1:55:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] prep: finished (returncode=0)
+SBY  1:55:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] smt2: finished (returncode=0)
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine&amp; yosys-smtbmc -s boolector --presat --unroll -c --noprogress -t 24  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2&quot;
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Solver: boolector
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Reached cover statement in step 2 at aalu_engine.divider: aalu_clkdiv.v:38.3-38.31 (_witness_.check_aalu_clkdiv_v_38_cover_219)
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Reached cover statement in step 2 at aalu_engine.tx_fifo: aalu_fifo.v:51.16-51.43 (_witness_.check_aalu_fifo_v_51_cover_1940)
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Reached cover statement in step 2 at aalu_engine.rx_fifo: aalu_fifo.v:51.16-51.43 (_witness_.check_aalu_fifo_v_51_cover_1940)
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1841)
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1836)
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1831)
+SBY  1:55:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1826)
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1821)
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace7.smtc
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Checking cover reachability in step 2..
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1816)
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace8.vcd
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace8.smtc
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Checking cover reachability in step 2..
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1811)
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace9.vcd
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace9.smtc
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Checking cover reachability in step 2..
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1806)
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace10.vcd
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace10.smtc
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Checking cover reachability in step 2..
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:630.3-630.27 (_witness_.check_aalu_engine_v_630_cover_1753)
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace11.smtc
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Checking cover reachability in step 2..
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:630.29-630.62 (_witness_.check_aalu_engine_v_630_cover_1755)
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace12.vcd
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace12.smtc
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace12.yw
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Checking cover reachability in step 2..
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Checking cover reachability in step 3..
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Reached cover statement in step 3 at aalu_engine.divider: aalu_clkdiv.v:38.33-38.57 (_witness_.check_aalu_clkdiv_v_38_cover_222)
+SBY  1:55:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace13.vcd
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace13.smtc
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace13.yw
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Checking cover reachability in step 3..
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Reached cover statement in step 3 at aalu_engine.tx_fifo: aalu_fifo.v:52.3-52.58 (_witness_.check_aalu_fifo_v_52_cover_1942)
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace14.vcd
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace14.smtc
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace14.yw
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Checking cover reachability in step 3..
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Reached cover statement in step 3 at aalu_engine.rx_fifo: aalu_fifo.v:52.3-52.58 (_witness_.check_aalu_fifo_v_52_cover_1942)
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace15.vcd
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace15_tb.v
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace15.smtc
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace15.yw
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Checking cover reachability in step 3..
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Reached cover statement in step 3 at aalu_engine.edge_unit: aalu_edge.v:44.3-44.14 (_witness_.check_aalu_edge_v_44_cover_2052)
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Reached cover statement in step 3 at aalu_engine.edge_unit: aalu_edge.v:44.16-44.48 (_witness_.check_aalu_edge_v_44_cover_2053)
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace16.vcd
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace16_tb.v
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace16.smtc
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace16.yw
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Checking cover reachability in step 3..
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Reached cover statement in step 3 at aalu_engine.toolkit: aalu_toolkit.v:66.54-66.84 (_witness_.check_aalu_toolkit_v_66_cover_2251)
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace17.vcd
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace17_tb.v
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace17.smtc
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace17.yw
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Checking cover reachability in step 3..
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Reached cover statement in step 3 at aalu_engine.toolkit: aalu_toolkit.v:66.22-66.52 (_witness_.check_aalu_toolkit_v_66_cover_2248)
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace18.vcd
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace18_tb.v
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace18.smtc
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace18.yw
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Checking cover reachability in step 3..
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Reached cover statement in step 3 at aalu_engine: aalu_engine.v:631.3-631.38 (_witness_.check_aalu_engine_v_631_cover_1758)
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Reached cover statement in step 3 at aalu_engine: aalu_engine.v:631.40-631.54 (_witness_.check_aalu_engine_v_631_cover_1762)
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace19.vcd
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace19_tb.v
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace19.smtc
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace19.yw
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Checking cover reachability in step 3..
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Checking cover reachability in step 4..
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Reached cover statement in step 4 at aalu_engine.toolkit: aalu_toolkit.v:66.3-66.20 (_witness_.check_aalu_toolkit_v_66_cover_2247)
+SBY  1:55:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace20.vcd
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace20_tb.v
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace20.smtc
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace20.yw
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Checking cover reachability in step 4..
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Checking cover reachability in step 5..
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Checking cover reachability in step 6..
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Reached cover statement in step 6 at aalu_engine: aalu_engine.v:632.3-632.17 (_witness_.check_aalu_engine_v_632_cover_1763)
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Reached cover statement in step 6 at aalu_engine.tx_fifo: aalu_fifo.v:51.3-51.14 (_witness_.check_aalu_fifo_v_51_cover_1939)
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace21.vcd
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Writing trace to Verilog testbench: engine_0/trace21_tb.v
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Writing trace to constraints file: engine_0/trace21.smtc
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Writing trace to Yosys witness file: engine_0/trace21.yw
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Checking cover reachability in step 6..
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Reached cover statement in step 6 at aalu_engine: aalu_engine.v:632.19-632.33 (_witness_.check_aalu_engine_v_632_cover_1764)
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Reached cover statement in step 6 at aalu_engine.rx_fifo: aalu_fifo.v:51.3-51.14 (_witness_.check_aalu_fifo_v_51_cover_1939)
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Writing trace to VCD file: engine_0/trace22.vcd
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Writing trace to Verilog testbench: engine_0/trace22_tb.v
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Writing trace to constraints file: engine_0/trace22.smtc
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Writing trace to Yosys witness file: engine_0/trace22.yw
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: ##   0:00:03  Status: passed
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: finished (returncode=0)
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] engine_0: Status returned by engine: pass
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:05 (5)
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary: Elapsed process time unvailable on Windows
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary: engine_0 (smtbmc boolector) returned pass
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine\engine_0\trace0.vcd
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary:   reached cover statement aalu_engine.divider._witness_.check_aalu_clkdiv_v_38_cover_219 at aalu_clkdiv.v:38.3-38.31 step 2
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine\engine_0\trace1.vcd
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary:   reached cover statement aalu_engine.tx_fifo._witness_.check_aalu_fifo_v_51_cover_1940 at aalu_fifo.v:51.16-51.43 step 2
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine\engine_0\trace10.vcd
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary:   reached cover statement aalu_engine._witness_.check_aalu_engine_v_637_cover_1806 at aalu_engine.v:637.36-637.76 step 2
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine\engine_0\trace11.vcd
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary:   reached cover statement aalu_engine._witness_.check_aalu_engine_v_630_cover_1753 at aalu_engine.v:630.3-630.27 step 2
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine\engine_0\trace12.vcd
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary:   reached cover statement aalu_engine._witness_.check_aalu_engine_v_630_cover_1755 at aalu_engine.v:630.29-630.62 step 2
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary: and 18 further traces
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] summary: see C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine/PASS for a complete summary
+SBY  1:55:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_engine] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

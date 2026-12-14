@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-15T01:55:51" hostname="MSI" package="aalu_edge" id="0" name="default" tests="9" errors="0" failures="0" time="0" skipped="7">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_edge at aalu_edge.v:32.19-32.71" time="0" type="ASSERT" location="aalu_edge.v:32.19-32.71" id="_witness_.check_aalu_edge_v_32_assert_39">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_edge at aalu_edge.v:34.4-34.30" time="0" type="ASSERT" location="aalu_edge.v:34.4-34.30" id="_witness_.check_aalu_edge_v_34_assert_47">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_edge at aalu_edge.v:36.5-36.44" time="0" type="ASSERT" location="aalu_edge.v:36.5-36.44" id="_witness_.check_aalu_edge_v_36_assert_49">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_edge at aalu_edge.v:37.29-37.49" time="0" type="ASSERT" location="aalu_edge.v:37.29-37.49" id="_witness_.check_aalu_edge_v_37_assert_52">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_edge at aalu_edge.v:39.5-39.34" time="0" type="ASSERT" location="aalu_edge.v:39.5-39.34" id="_witness_.check_aalu_edge_v_39_assert_54">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_edge at aalu_edge.v:40.5-40.56" time="0" type="ASSERT" location="aalu_edge.v:40.5-40.56" id="_witness_.check_aalu_edge_v_40_assert_56">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_edge at aalu_edge.v:42.36-42.74" time="0" type="ASSERT" location="aalu_edge.v:42.36-42.74" id="_witness_.check_aalu_edge_v_42_assert_61">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_edge at aalu_edge.v:44.3-44.14" time="0" type="COVER" location="aalu_edge.v:44.3-44.14" id="_witness_.check_aalu_edge_v_44_cover_64" tracefile="engine_0\trace0.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_edge at aalu_edge.v:44.16-44.48" time="0" type="COVER" location="aalu_edge.v:44.16-44.48" id="_witness_.check_aalu_edge_v_44_cover_65" tracefile="engine_0\trace0.vcd">
+</testcase>
+<system-out>SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge'.
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\staged\aalu_edge.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge\src\aalu_edge.v'.
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: smtbmc boolector
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] base: finished (returncode=0)
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] prep: finished (returncode=0)
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] smt2: finished (returncode=0)
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge&amp; yosys-smtbmc -s boolector --presat --unroll -c --noprogress -t 24  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2&quot;
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Solver: boolector
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Reached cover statement in step 3 at aalu_edge: aalu_edge.v:44.3-44.14 (_witness_.check_aalu_edge_v_44_cover_64)
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Reached cover statement in step 3 at aalu_edge: aalu_edge.v:44.16-44.48 (_witness_.check_aalu_edge_v_44_cover_65)
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  1:55:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: ##   0:00:00  Status: passed
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: finished (returncode=0)
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] engine_0: Status returned by engine: pass
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] summary: Elapsed process time unvailable on Windows
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] summary: engine_0 (smtbmc boolector) returned pass
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge\engine_0\trace0.vcd
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] summary:   reached cover statement aalu_edge._witness_.check_aalu_edge_v_44_cover_64 at aalu_edge.v:44.3-44.14 step 3
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] summary:   reached cover statement aalu_edge._witness_.check_aalu_edge_v_44_cover_65 at aalu_edge.v:44.16-44.48 step 3
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_edge] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

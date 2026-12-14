@@ -1,0 +1,25 @@
+{
+  "format": "Yosys Witness Trace",
+  "generator": "smtbmc",
+  "clocks": [
+    {"path": ["\\clk"], "edge": "posedge", "offset": 0}
+  ],
+  "signals": [
+    {"path": ["\\clk"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\mode"], "width": 2, "offset": 0, "init_only": false},
+    {"path": ["\\period_mode"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\pin"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\read_stamp"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\rst"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\counter"], "width": 16, "offset": 0, "init_only": true},
+    {"path": ["\\flag"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\prev"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\stamp"], "width": 16, "offset": 0, "init_only": true}
+  ],
+  "steps": [
+    {"bits": "00000000000000000000000000000000001000000"},
+    {"bits": "0010010"},
+    {"bits": "0100110"},
+    {"bits": "0000000"}
+  ]
+}

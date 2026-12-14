@@ -1,0 +1,13 @@
+[options]
+mode bmc
+depth 24
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -formal -sv aalu_edge.v
+prep -top aalu_edge
+
+[files]
+aalu_edge.v

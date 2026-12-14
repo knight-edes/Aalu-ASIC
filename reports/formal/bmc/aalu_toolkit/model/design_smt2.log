@@ -1,0 +1,71 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_toolkit'. Setting top module to aalu_toolkit.
+
+2.1. Analyzing design hierarchy..
+Top module:  \aalu_toolkit
+
+2.2. Analyzing design hierarchy..
+Top module:  \aalu_toolkit
+Removed 0 unused modules.
+Module aalu_toolkit directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== aalu_toolkit ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      174 wires
+      480 wire bits
+       43 public wires
+      231 public wire bits
+       38 ports
+      161 port bits
+      177 cells
+        2   $add
+       18   $and
+        9   $anyinit
+        8   $assert
+        2   $assume
+       14   $eq
+       14   $ff
+       16   $le
+        9   $logic_and
+        7   $logic_not
+        2   $logic_or
+       49   $mux
+        2   $ne
+        4   $not
+        1   $shiftx
+        1   $shl
+        1   $shr
+        1   $sub
+       17   $xor
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module aalu_toolkit.
+
+End of script. Logfile hash: e1a2028125
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 11% 2x write_smt2 (0 sec), 11% 2x read_rtlil (0 sec), ...

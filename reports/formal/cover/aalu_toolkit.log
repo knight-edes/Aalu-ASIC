@@ -1,0 +1,45 @@
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit'.
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\staged\aalu_toolkit.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit\src\aalu_toolkit.v'.
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: smtbmc boolector
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] base: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] base: finished (returncode=0)
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] prep: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit/model& yosys -ql design_prep.log design_prep.ys"
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] prep: finished (returncode=0)
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] smt2: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit/model& yosys -ql design_smt2.log design_smt2.ys"
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] smt2: finished (returncode=0)
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit& yosys-smtbmc -s boolector --presat --unroll -c --noprogress -t 24  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Solver: boolector
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Reached cover statement in step 3 at aalu_toolkit: aalu_toolkit.v:66.54-66.84 (_witness_.check_aalu_toolkit_v_66_cover_182)
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Reached cover statement in step 3 at aalu_toolkit: aalu_toolkit.v:66.3-66.20 (_witness_.check_aalu_toolkit_v_66_cover_178)
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Reached cover statement in step 3 at aalu_toolkit: aalu_toolkit.v:66.22-66.52 (_witness_.check_aalu_toolkit_v_66_cover_179)
+SBY  1:55:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: ##   0:00:00  Status: passed
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: finished (returncode=0)
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] engine_0: Status returned by engine: pass
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] summary: Elapsed process time unvailable on Windows
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] summary: engine_0 (smtbmc boolector) returned pass
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit\engine_0\trace0.vcd
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] summary:   reached cover statement aalu_toolkit._witness_.check_aalu_toolkit_v_66_cover_182 at aalu_toolkit.v:66.54-66.84 step 3
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit\engine_0\trace1.vcd
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] summary:   reached cover statement aalu_toolkit._witness_.check_aalu_toolkit_v_66_cover_178 at aalu_toolkit.v:66.3-66.20 step 3
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit\engine_0\trace2.vcd
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] summary:   reached cover statement aalu_toolkit._witness_.check_aalu_toolkit_v_66_cover_179 at aalu_toolkit.v:66.22-66.52 step 3
+SBY  1:55:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\aalu_toolkit] DONE (PASS, rc=0)
