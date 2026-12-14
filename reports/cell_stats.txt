@@ -1,0 +1,32 @@
+
+16. Printing statistics.
+
+=== aalu_engine ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     5161 wires
+     6945 wire bits
+      245 public wires
+     1343 public wire bits
+       62 ports
+      346 port bits
+     5829 cells
+      389   $_ANDNOT_
+     1269   $_AND_
+      144   $_DFFE_PP_
+       42   $_DFF_P_
+      686   $_MUX_
+     1966   $_NAND_
+      252   $_NOR_
+      104   $_NOT_
+      166   $_ORNOT_
+      431   $_OR_
+      121   $_SDFFE_PP0P_
+        1   $_SDFFE_PP1P_
+       41   $_SDFF_PP0_
+        2   $_SDFF_PP1_
+      123   $_XNOR_
+       87   $_XOR_
+        5   $scopeinfo
+

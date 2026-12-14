@@ -1,0 +1,8 @@
+source_files:
+  # Existing top-level and other source files
+
+  - "aalu_engine.v"
+  - "aalu_fifo.v"
+  - "aalu_clkdiv.v"
+  - "aalu_toolkit.v"
+  - "aalu_edge.v"
