@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-15T16:11:04" hostname="MSI" package="aalu_engine" id="0" name="default" tests="1" errors="1" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="ERROR"/>
+</properties>
+<testcase classname="default" name="default" time="0">
+<error type="ERROR"/>
+</testcase>
+<system-out>SBY 16:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine'.
+SBY 16:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\staged\aalu_fifo.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine\src\aalu_fifo.v'.
+SBY 16:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\staged\aalu_clkdiv.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine\src\aalu_clkdiv.v'.
+SBY 16:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\staged\aalu_edge.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine\src\aalu_edge.v'.
+SBY 16:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\staged\aalu_toolkit.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine\src\aalu_toolkit.v'.
+SBY 16:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\staged\aalu_engine.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine\src\aalu_engine.v'.
+SBY 16:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] engine_0: abc pdr
+SBY 16:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 16:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] base: finished (returncode=0)
+SBY 16:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 16:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] prep: finished (returncode=0)
+SBY 16:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine\model&amp; yosys -ql design_aiger.log design_aiger.ys&quot;
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clk like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\rst like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\flush like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\en like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\restart like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\div_restart like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [2] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [3] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [4] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [5] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [6] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [7] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [8] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [9] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [10] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [11] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [12] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [13] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [14] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_init [15] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [2] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [3] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [4] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [5] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [6] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [7] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [8] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [9] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [10] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [11] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [12] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [13] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [14] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_poly [15] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_len_m1 [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_len_m1 [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_len_m1 [2] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_len_m1 [3] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\crc_align like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\line_mode [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\line_mode [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\stuff_limit [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\stuff_limit [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\stuff_limit [2] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\stuff_mode like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\stuff_pol like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [2] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [3] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [4] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [5] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [6] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [7] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [8] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [9] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [10] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [11] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [12] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [13] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [14] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_int [15] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_frac [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_frac [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_frac [2] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_frac [3] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_frac [4] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_frac [5] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_frac [6] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\clkdiv_frac [7] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\jmp_sel [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\out_base [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\out_base [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\set_base [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\set_base [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\set_base [2] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\sideset_base [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\sideset_base [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\sideset_base [2] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\sideset_count [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\sideset_count [2] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\in_base [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\edge_period like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\edge_mode [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\edge_mode [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_push like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [0] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [1] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [2] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [3] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [4] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [5] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [6] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [7] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [8] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [9] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [10] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [11] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [12] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [13] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [14] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\tx_wdata [15] like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating undriven bit aalu_engine.\rx_pop like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: Warning: Treating a total of 107 undriven bits in aalu_engine like $anyseq.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: ERROR: Design contains 'x' or 'z' bits. Use 'setundef' to replace those constants.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: finished (returncode=1)
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] aig: task failed. ERROR.
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:09 (9)
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] summary: Elapsed process time unvailable on Windows
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] summary: engine_0 (abc pdr) did not return a status
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] summary: engine_0 did not produce any traces
+SBY 16:11:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_161052_212497_engine_pdr_d24\aalu_engine] DONE (ERROR, rc=16)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

@@ -1,0 +1,4 @@
+]633;E;{     yosys -V\x3b     sby --version\x3b     python --version\x3b     git rev-parse HEAD\x3b } > formal/toolchain/versions.txt 2>&1;55d76742-1c0a-4fbb-8817-56e214b466b1]633;CYosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+SBY v0.71-7-gb21f778
+Python 3.12.1
+d541bd32ac93c4cc013d807c60ec753946d01909

@@ -1,0 +1,396 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_aiger.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_fifo'. Setting top module to aalu_fifo.
+
+2.1. Analyzing design hierarchy..
+Top module:  \aalu_fifo
+
+2.2. Analyzing design hierarchy..
+Top module:  \aalu_fifo
+Removed 0 unused modules.
+Module aalu_fifo directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing SETUNDEF pass (replace undef values with defined constants).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_fifo.
+<suppressed ~22 debug messages>
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_fifo'.
+Computing hashes of 118 cells of `\aalu_fifo'.
+Finding duplicate cells in `\aalu_fifo'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_fifo..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~44 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_fifo.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_fifo'.
+Computing hashes of 118 cells of `\aalu_fifo'.
+Finding duplicate cells in `\aalu_fifo'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $pmux $procmux$363 in front of them:
+        $aalu_fifo.v:27$sub$54
+        $aalu_fifo.v:26$add$53
+
+6.7. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 1-bit at position 0 on $auto$async2sync.cc:118:execute$456 ($ff) from module aalu_fifo.
+
+6.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_fifo..
+Removed 0 unused cells and 13 unused wires.
+<suppressed ~1 debug messages>
+
+6.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_fifo.
+<suppressed ~2 debug messages>
+
+6.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_fifo..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~46 debug messages>
+
+6.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_fifo.
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:247:merge_operators$573:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:3336:Pmux$574
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3336:Pmux$574 [1]
+      New connections: { $auto$rtlil.cc:3336:Pmux$574 [2] $auto$rtlil.cc:3336:Pmux$574 [0] } = { $auto$rtlil.cc:3336:Pmux$574 [1] 1'1 }
+    New ctrl vector for $pmux cell $procmux$363: $auto$opt_reduce.cc:137:opt_pmux$577
+  Optimizing cells in module \aalu_fifo.
+Performed a total of 2 changes.
+
+6.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_fifo'.
+Computing hashes of 118 cells of `\aalu_fifo'.
+Finding duplicate cells in `\aalu_fifo'.
+Removed a total of 0 cells.
+
+6.14. Executing OPT_SHARE pass.
+
+6.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_fifo..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+6.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_fifo.
+<suppressed ~1 debug messages>
+
+6.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_fifo..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~44 debug messages>
+
+6.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_fifo.
+Performed a total of 0 changes.
+
+6.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_fifo'.
+Computing hashes of 118 cells of `\aalu_fifo'.
+Finding duplicate cells in `\aalu_fifo'.
+Removed a total of 0 cells.
+
+6.22. Executing OPT_SHARE pass.
+
+6.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_fifo..
+
+6.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_fifo.
+
+6.26. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing TECHMAP pass (map to technology primitives).
+
+7.1. Executing Verilog-2005 frontend: C:\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+7.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $mux.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $logic_not.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $ff.
+Using extmapper simplemap for cells of type $logic_and.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$175e67c02b86e96b1288b9dc100122520d7240d8\_90_alu for cells of type $alu.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$bfceb922395790c0ce92e9f9b5b428d4fc72cc30\_90_alu for cells of type $alu.
+Using template $paramod$1a9b2adc0e90ccf2d22dba8d72430d10741e65ed\_90_alu for cells of type $alu.
+Using template $paramod$ba698a254f9a5947e85cbe7beae6b161eefc5386\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using extmapper simplemap for cells of type $or.
+No more expansions possible.
+<suppressed ~746 debug messages>
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_fifo.
+<suppressed ~215 debug messages>
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_fifo'.
+Computing hashes of 412 cells of `\aalu_fifo'.
+Finding duplicate cells in `\aalu_fifo'.
+Computing hashes of 396 cells of `\aalu_fifo'.
+Finding duplicate cells in `\aalu_fifo'.
+Computing hashes of 395 cells of `\aalu_fifo'.
+Finding duplicate cells in `\aalu_fifo'.
+<suppressed ~51 debug messages>
+Removed a total of 17 cells.
+
+8.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_fifo..
+Removed 12 unused cells and 369 unused wires.
+<suppressed ~14 debug messages>
+
+8.5. Finished fast OPT passes.
+
+9. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \f_queue in module \aalu_fifo:
+  created 4 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 12 $mux cells.
+  write interface: 16 write mux blocks.
+Mapping memory \mem in module \aalu_fifo:
+  created 4 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 3 $mux cells.
+  write interface: 4 write mux blocks.
+
+10. Executing FORMALFF pass.
+
+11. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1545 ($and).
+Mapping aalu_fifo.$memory\mem$wrmux[2][0][0]$1543 ($mux).
+Mapping aalu_fifo.$memory\mem$wren[2][0][0]$1541 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1539 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1537 ($eq).
+Mapping aalu_fifo.$memory\mem$wrmux[1][0][0]$1535 ($mux).
+Mapping aalu_fifo.$memory\mem$wren[1][0][0]$1533 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1531 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1529 ($eq).
+Mapping aalu_fifo.$memory\mem$wrmux[0][0][0]$1527 ($mux).
+Mapping aalu_fifo.$memory\mem$wren[0][0][0]$1525 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1523 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1521 ($eq).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1519 ($eq).
+Mapping aalu_fifo.$memory\mem$rdmux[0][1][1]$1516 ($mux).
+Mapping aalu_fifo.$memory\mem$rdmux[0][1][0]$1513 ($mux).
+Mapping aalu_fifo.$memory\mem$rdmux[0][0][0]$1510 ($mux).
+Mapping aalu_fifo.$memory\mem$wren[3][0][0]$1547 ($and).
+Mapping aalu_fifo.$memory\f_queue$wren[3][3][0]$1498 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1496 ($and).
+Mapping aalu_fifo.$memory\f_queue$wrmux[3][2][0]$1494 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[3][2][0]$1492 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1490 ($and).
+Mapping aalu_fifo.$memory\f_queue$wrmux[3][1][0]$1488 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[3][1][0]$1486 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1484 ($and).
+Mapping aalu_fifo.$memory\f_queue$wrmux[3][0][0]$1482 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[3][0][0]$1480 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1478 ($and).
+Mapping aalu_fifo.$memory\f_queue$wrmux[2][3][0]$1476 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[2][3][0]$1474 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1472 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1470 ($eq).
+Mapping aalu_fifo.$memory\f_queue$wrmux[2][2][0]$1468 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[2][2][0]$1466 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1464 ($and).
+Mapping aalu_fifo.$memory\f_queue$wrmux[2][1][0]$1462 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[2][1][0]$1460 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1458 ($and).
+Mapping aalu_fifo.$memory\f_queue$wrmux[2][0][0]$1456 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[2][0][0]$1454 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1452 ($and).
+Mapping aalu_fifo.$memory\f_queue$wrmux[1][3][0]$1450 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[1][3][0]$1448 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1446 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1444 ($eq).
+Mapping aalu_fifo.$memory\f_queue$wrmux[1][2][0]$1442 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[1][2][0]$1440 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1438 ($and).
+Mapping aalu_fifo.$memory\f_queue$wrmux[1][1][0]$1436 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[1][1][0]$1434 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1432 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1430 ($eq).
+Mapping aalu_fifo.$memory\f_queue$wrmux[1][0][0]$1428 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[1][0][0]$1426 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1424 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1422 ($eq).
+Mapping aalu_fifo.$memory\f_queue$wrmux[0][3][0]$1420 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[0][3][0]$1418 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1416 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1414 ($eq).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1412 ($eq).
+Mapping aalu_fifo.$memory\f_queue$wrmux[0][2][0]$1410 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[0][2][0]$1408 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1406 ($and).
+Mapping aalu_fifo.$memory\f_queue$wrmux[0][1][0]$1404 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[0][1][0]$1402 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1400 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1398 ($eq).
+Mapping aalu_fifo.$memory\f_queue$wrmux[0][0][0]$1396 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wren[0][0][0]$1394 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:100:addr_decode$1392 ($and).
+Mapping aalu_fifo.$auto$memory_map.cc:95:addr_decode$1390 ($eq).
+Mapping aalu_fifo.$memory\f_queue$rdmux[3][1][1]$1387 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[3][1][0]$1384 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[3][0][0]$1381 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[2][1][1]$1378 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[2][1][0]$1375 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[2][0][0]$1372 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[1][1][1]$1369 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[1][1][0]$1366 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[1][0][0]$1363 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[0][1][1]$1360 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[0][1][0]$1357 ($mux).
+Mapping aalu_fifo.$memory\f_queue$rdmux[0][0][0]$1354 ($mux).
+Mapping aalu_fifo.$memory\f_queue$wrmux[3][3][0]$1500 ($mux).
+Mapping aalu_fifo.$memory\mem$wrmux[3][0][0]$1549 ($mux).
+
+12. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+13. Executing SETUNDEF pass (replace undef values with defined constants).
+
+14. Executing AIGMAP pass (map logic to AIG).
+Module aalu_fifo: replaced 854 cells with 5813 new cells, skipped 162 cells.
+  replaced 3 cell types:
+     750 $_MUX_
+      55 $_OR_
+      49 $_XOR_
+  not replaced 7 cell types:
+      60 $_AND_
+      16 $_FF_
+      44 $_NOT_
+      16 $anyinit
+      16 $anyseq
+       8 $assert
+       2 $assume
+
+15. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_fifo..
+Removed 3 unused cells and 398 unused wires.
+<suppressed ~4 debug messages>
+
+16. Printing statistics.
+
+=== aalu_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     5722 wires
+     6329 wire bits
+       40 public wires
+      339 public wire bits
+        6 ports
+       21 port bits
+     5972 cells
+     2512   $_AND_
+       16   $_FF_
+     3405   $_NOT_
+       16   $anyinit
+       13   $anyseq
+        8   $assert
+        2   $assume
+
+17. Executing AIGER backend.
+
+End of script. Logfile hash: 2076e9b9a3
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 2% 11x opt_expr (0 sec), 2% 8x opt_merge (0 sec), ...

@@ -1,0 +1,293 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: aalu_clkdiv.v
+Parsing formal SystemVerilog input from `aalu_clkdiv.v' to AST representation.
+Generating RTLIL representation for module `\aalu_clkdiv'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \aalu_clkdiv
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \aalu_clkdiv
+Removed 0 unused modules.
+Module aalu_clkdiv directly or indirectly contains formal properties -> setting "keep" attribute.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 3 switch rules as full_case in process $aalu_clkdiv.v:28$proc$32 in module aalu_clkdiv.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 18 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\aalu_clkdiv.$aalu_clkdiv.v:27$proc$86'.
+  Set init value: \f_valid = 1'0
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~6 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\aalu_clkdiv.$aalu_clkdiv.v:27$proc$86'.
+Creating decoders for process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+     1/11: $aalu_clkdiv.v:38$cover$78_EN
+     2/11: $aalu_clkdiv.v:38$cover$75_EN
+     3/11: $aalu_clkdiv.v:37$assert$73_EN
+     4/11: $aalu_clkdiv.v:36$assert$67_EN
+     5/11: $aalu_clkdiv.v:36$assert$64_EN
+     6/11: $aalu_clkdiv.v:35$assert$60_EN
+     7/11: $aalu_clkdiv.v:35$assert$58_EN
+     8/11: $aalu_clkdiv.v:34$assert$56_EN
+     9/11: $aalu_clkdiv.v:34$assert$54_EN
+    10/11: $aalu_clkdiv.v:33$assert$50_EN
+    11/11: $aalu_clkdiv.v:30$assume$46_EN
+Creating decoders for process `\aalu_clkdiv.$aalu_clkdiv.v:20$proc$29'.
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\aalu_clkdiv.\f_valid' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$162' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:33$1$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$163' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:34$2$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$164' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:34$3$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$165' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:34$4$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$166' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:35$5$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$167' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:35$6$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$168' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:35$7$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$169' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:36$8$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$170' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:36$9$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$171' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:37$10$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$172' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:37$11$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$173' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:37$12$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+  created $dff cell `$procdff$174' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.\count' using process `\aalu_clkdiv.$aalu_clkdiv.v:20$proc$29'.
+  created $dff cell `$procdff$175' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.\acc' using process `\aalu_clkdiv.$aalu_clkdiv.v:20$proc$29'.
+  created $dff cell `$procdff$176' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.\tick_ge' using process `\aalu_clkdiv.$aalu_clkdiv.v:20$proc$29'.
+  created $dff cell `$procdff$177' with positive edge clock.
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `aalu_clkdiv.$aalu_clkdiv.v:27$proc$86'.
+Found and cleaned up 6 empty switches in `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+Removing empty process `aalu_clkdiv.$aalu_clkdiv.v:28$proc$32'.
+Removing empty process `aalu_clkdiv.$aalu_clkdiv.v:20$proc$29'.
+Cleaned up 6 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_clkdiv.
+<suppressed ~8 debug messages>
+
+2.3. Executing FUTURE pass.
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_clkdiv.
+
+2.5. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_clkdiv...
+Found and reported 0 problems.
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_clkdiv..
+Removed 1 unused cells and 65 unused wires.
+<suppressed ~2 debug messages>
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_clkdiv.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 103 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 98 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+<suppressed ~15 debug messages>
+Removed a total of 5 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_clkdiv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~51 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_clkdiv.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 98 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 94 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 91 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 88 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 86 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+<suppressed ~36 debug messages>
+Removed a total of 12 cells.
+
+2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_clkdiv..
+Removed 0 unused cells and 17 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_clkdiv.
+
+2.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_clkdiv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~35 debug messages>
+
+2.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_clkdiv.
+Performed a total of 0 changes.
+
+2.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 86 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Removed a total of 0 cells.
+
+2.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_clkdiv..
+
+2.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_clkdiv.
+
+2.7.14. Finished fast OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 23 bits (of 32) from port B of cell aalu_clkdiv.$aalu_clkdiv.v:35$mod$62 ($mod).
+Removed top 1 bits (of 9) from port A of cell aalu_clkdiv.$aalu_clkdiv.v:12$add$13 ($add).
+Removed top 1 bits (of 9) from port B of cell aalu_clkdiv.$aalu_clkdiv.v:12$add$13 ($add).
+Removed top 1 bits (of 9) from port Y of cell aalu_clkdiv.$aalu_clkdiv.v:12$add$13 ($add).
+Removed top 1 bits (of 9) from port A of cell aalu_clkdiv.$aalu_clkdiv.v:18$add$25 ($add).
+Removed top 1 bits (of 9) from port B of cell aalu_clkdiv.$aalu_clkdiv.v:18$add$25 ($add).
+Removed top 23 bits (of 32) from port Y of cell aalu_clkdiv.$aalu_clkdiv.v:35$add$61 ($add).
+Removed top 16 bits (of 17) from port B of cell aalu_clkdiv.$aalu_clkdiv.v:36$add$65 ($add).
+Removed top 15 bits (of 16) from port B of cell aalu_clkdiv.$aalu_clkdiv.v:37$eq$69 ($eq).
+Removed top 23 bits (of 32) from wire aalu_clkdiv.$aalu_clkdiv.v:35$add$61_Y.
+Removed top 1 bits (of 9) from wire aalu_clkdiv.sum.
+
+2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_clkdiv..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_clkdiv.
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 86 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Removed a total of 0 cells.
+
+2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_clkdiv..
+
+2.11.4. Finished fast OPT passes.
+
+2.12. Executing SORT pass.
+
+2.13. Printing statistics.
+
+=== aalu_clkdiv ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       81 wires
+      427 wire bits
+       17 public wires
+      116 public wire bits
+        8 ports
+       30 port bits
+       86 cells
+        6   $add
+       12   $check
+       16   $dff
+        7   $eq
+        1   $ge
+        6   $logic_and
+        6   $logic_not
+        3   $logic_or
+        1   $mod
+       25   $mux
+        2   $reduce_bool
+        1   $sub
+
+2.14. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_clkdiv...
+Found and reported 0 problems.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_clkdiv'. Setting top module to aalu_clkdiv.
+
+3.1. Analyzing design hierarchy..
+Top module:  \aalu_clkdiv
+
+3.2. Analyzing design hierarchy..
+Top module:  \aalu_clkdiv
+Removed 0 unused modules.
+Module aalu_clkdiv directly or indirectly contains formal properties -> setting "keep" attribute.
+
+4. Executing jny backend.
+
+5. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: b74c93cd2d
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 3% 6x opt_expr (0 sec), 3% 5x opt_clean (0 sec), ...

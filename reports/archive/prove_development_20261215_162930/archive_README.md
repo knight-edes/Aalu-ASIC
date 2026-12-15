@@ -1,0 +1,1 @@
+This folder contains all the failed unbounded proof reports. I haven't deleted them in case we might need this debugging process later. The latest passed proof reports are in formal/prove.

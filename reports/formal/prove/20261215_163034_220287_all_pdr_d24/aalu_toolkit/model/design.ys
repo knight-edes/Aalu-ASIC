@@ -1,0 +1,9 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_163034_220287_all_pdr_d24\aalu_toolkit/src/
+read_verilog -formal -sv aalu_toolkit.v
+prep -top aalu_toolkit
+setundef -anyseq
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

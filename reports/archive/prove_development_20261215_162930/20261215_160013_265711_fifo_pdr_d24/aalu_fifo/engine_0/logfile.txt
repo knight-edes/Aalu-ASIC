@@ -1,0 +1,168 @@
+======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+Cannot open file "abc.rc".
+Cannot open file "..\abc.rc".
+Cannot open file "..\..\abc.rc".
+Warning: The last 2 outputs are interpreted as constraints.
+VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 259. MonoCNF = no. SkipGen = no. SolveAll = no.
+Proved output 1 in frame 0 (trivial).
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 7                                                                 1     7      0.03 sec  T/O =  0  PRV =  1
+2 : 0 10 14                                                             3    22      0.05 sec  T/O =  0  PRV =  1
+Proved output 2 in frame 2.
+3 : 0 10 38 34 ~5                                                        4    71      0.09 sec  T/O =  0  PRV =  2
+3 : 0 10 55 74 ~5                                                        2    81      0.11 sec  T/O =  0  PRV =  2
+4 : 0 10 43 76 34 ~23                                                    4    99      0.16 sec  T/O =  0  PRV =  2
+4 : 0 10 43 109 68 ~23                                                   4   110      0.20 sec  T/O =  0  PRV =  2
+4 : 0 10 43 138 103 ~23                                                  4   112      0.23 sec  T/O =  0  PRV =  2
+4 : 0 10 43 145 122 ~23                                                  2   112      0.25 sec  T/O =  0  PRV =  2
+5 : 0 10 42 112 129 23 ~27                                               5   115      0.31 sec  T/O =  0  PRV =  2
+Timing out on output 3 in frame 5 (retrying in next anytime pass).
+5 : 0 10 42 112 129 29 ~27                                               2   115      0.31 sec  T/O =  1  PRV =  2
+6 : 0 10 42 112 115 30 11 ~35                                            3   115      0.34 sec  T/O =  1  PRV =  2
+Proved output 0 in frame 6.
+Proved output 4 in frame 6.
+Proved output 6 in frame 6.
+Proved output 7 in frame 6.
+7 : 0 10 42 112 115 24 1 7 ~45                                           2   115      0.36 sec  T/O =  1  PRV =  6
+Proved output 5 in frame 7.
+8 : 0 10 42 112 115 24 0 0 -5 ~52                                0   115      0.39 sec  T/O =  1  PRV =  7
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 298 ~47                                                            0     0      0.04 sec  T/O =  0  PRV =  7
+2 : 0 10 288 ~47                                                         0     0      0.04 sec  T/O =  0  PRV =  7
+3 : 0 10 42 246 ~47                                                      0     0      0.04 sec  T/O =  0  PRV =  7
+4 : 0 10 42 112 134 ~47                                                  0     0      0.05 sec  T/O =  0  PRV =  7
+5 : 0 10 42 112 128 61 ~47                                               5    52      0.12 sec  T/O =  0  PRV =  7
+5 : 0 10 42 112 137 107 ~47                                              4    68      0.15 sec  T/O =  0  PRV =  7
+5 : 0 10 42 112 171 139 ~47                                              4    90      0.20 sec  T/O =  0  PRV =  7
+5 : 0 10 42 112 204 173 ~47                                              4   100      0.26 sec  T/O =  0  PRV =  7
+5 : 0 10 42 112 212 180 ~47                                              4   100      0.27 sec  T/O =  0  PRV =  7
+Timing out on output 3 in frame 5 (retrying in next anytime pass).
+5 : 0 10 42 112 212 180 ~47                                              0   100      0.27 sec  T/O =  1  PRV =  7
+6 : 0 10 42 112 157 200 -5 ~47                                   0   100      0.31 sec  T/O =  1  PRV =  7
+All outputs solved or timed out in frame 6.
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 516 ~47                                                            0     0      0.05 sec  T/O =  0  PRV =  7
+2 : 0 10 506 ~47                                                         0     0      0.05 sec  T/O =  0  PRV =  7
+3 : 0 10 42 464 ~47                                                      0     0      0.06 sec  T/O =  0  PRV =  7
+4 : 0 10 42 112 352 ~47                                                  0     0      0.06 sec  T/O =  0  PRV =  7
+5 : 0 10 42 112 167 206 ~47                                              4    23      0.10 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 164 234 31 ~47                                           8    61      0.19 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 164 256 69 ~47                                           5    79      0.23 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 165 287 99 ~47                                           5    95      0.28 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 165 318 133 ~47                                          6   105      0.34 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 165 349 166 ~47                                          7   118      0.38 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 165 378 202 ~47                                          5   124      0.43 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 165 408 235 ~47                                          5   128      0.49 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 165 427 263 ~47                                          5   129      0.53 sec  T/O =  0  PRV =  7
+Timing out on output 3 in frame 6 (retrying in next anytime pass).
+6 : 0 10 42 112 165 427 263 ~47                                          0   129      0.53 sec  T/O =  1  PRV =  7
+7 : 0 10 42 112 164 234 352 19 ~47                                       0   129      0.66 sec  T/O =  1  PRV =  7
+All outputs solved or timed out in frame 7.
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 933 ~47                                                            0     0      0.11 sec  T/O =  0  PRV =  7
+2 : 0 10 923 ~47                                                         0     0      0.12 sec  T/O =  0  PRV =  7
+3 : 0 10 42 881 ~47                                                      0     0      0.12 sec  T/O =  0  PRV =  7
+4 : 0 10 42 112 769 ~47                                                  0     0      0.13 sec  T/O =  0  PRV =  7
+5 : 0 10 42 112 164 605 ~47                                              0     0      0.14 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 164 263 403 ~47                                          5    39      0.24 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 164 290 439 ~47                                          5    60      0.28 sec  T/O =  0  PRV =  7
+6 : 0 10 42 112 164 301 451 ~47                                          2    67      0.30 sec  T/O =  0  PRV =  7
+7 : 0 10 42 112 164 266 446 72 ~47                                       5    89      0.50 sec  T/O =  0  PRV =  7
+7 : 0 10 42 112 164 268 459 114 ~47                                      5   101      0.55 sec  T/O =  0  PRV =  7
+7 : 0 10 42 112 164 268 462 163 ~47                                      3   101      0.60 sec  T/O =  0  PRV =  7
+7 : 0 10 42 112 164 269 471 175 ~47                                      5   105      0.61 sec  T/O =  0  PRV =  7
+8 : 0 10 42 112 164 270 396 252 36 ~47                                  11   108      0.79 sec  T/O =  0  PRV =  7
+8 : 0 10 42 112 164 271 404 274 68 ~47                                   7   116      0.84 sec  T/O =  0  PRV =  7
+8 : 0 10 42 112 164 274 417 293 96 ~47                                   9   124      0.88 sec  T/O =  0  PRV =  7
+8 : 0 10 42 112 164 275 421 317 133 ~47                                 11   125      0.92 sec  T/O =  0  PRV =  7
+8 : 0 10 42 112 164 277 427 341 165 ~47                                  7   126      0.97 sec  T/O =  0  PRV =  7
+8 : 0 10 42 112 164 279 440 361 195 ~47                                  7   129      1.01 sec  T/O =  0  PRV =  7
+8 : 0 10 42 112 164 280 451 384 225 ~47                                 12   130      1.11 sec  T/O =  0  PRV =  7
+8 : 0 10 42 112 164 281 461 406 261 ~47                                 10   131      1.21 sec  T/O =  0  PRV =  7
+8 : 0 10 42 112 164 281 462 418 282 ~47                                  7   131      1.26 sec  T/O =  0  PRV =  7
+Timing out on output 3 in frame 8 (retrying in next anytime pass).
+8 : 0 10 42 112 164 281 462 418 282 ~47                                  0   131      1.26 sec  T/O =  1  PRV =  7
+9 : 0 10 42 112 164 281 335 289 101 218 ~108                             0   131      1.63 sec  T/O =  1  PRV =  7
+All outputs solved or timed out in frame 9.
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 720 ~220                                                           0     0      0.53 sec  T/O =  0  PRV =  7
+2 : 0 9 711 ~220                                                         0     0      0.53 sec  T/O =  0  PRV =  7
+3 : 0 9 7 704 ~220                                                       0     0      0.54 sec  T/O =  0  PRV =  7
+4 : 0 9 7 3 701 ~220                                                     0     0      0.55 sec  T/O =  0  PRV =  7
+5 : 0 9 7 3 4 697 ~220                                                   0     0      0.55 sec  T/O =  0  PRV =  7
+6 : 0 9 7 3 4 40 657 ~220                                                0     0      0.56 sec  T/O =  0  PRV =  7
+7 : 0 9 7 3 4 40 242 415 ~220                                            0     0      0.60 sec  T/O =  0  PRV =  7
+8 : 0 9 7 3 4 40 254 261 206 ~220                                        7    39      0.81 sec  T/O =  0  PRV =  7
+8 : 0 9 7 3 4 40 266 281 240 ~220                                        5    59      0.94 sec  T/O =  0  PRV =  7
+8 : 0 9 7 3 4 40 278 302 272 ~220                                        7    79      1.06 sec  T/O =  0  PRV =  7
+8 : 0 9 7 3 4 42 283 310 315 ~220                                        6    85      1.16 sec  T/O =  0  PRV =  7
+8 : 0 9 7 3 4 46 301 324 342 ~220                                        7    90      1.26 sec  T/O =  0  PRV =  7
+8 : 0 9 7 3 4 50 314 341 371 ~220                                        9    95      1.35 sec  T/O =  0  PRV =  7
+8 : 0 9 7 3 4 52 327 357 403 ~220                                        7    98      1.44 sec  T/O =  0  PRV =  7
+8 : 0 9 7 3 4 56 335 376 438 ~220                                        5    98      1.55 sec  T/O =  0  PRV =  7
+8 : 0 9 7 3 4 56 335 397 466 ~220                                        2   102      1.64 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 343 215 276 ~257                                    7   109      2.15 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 359 228 314 ~257                                    7   114      2.19 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 370 247 347 ~257                                    8   118      2.22 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 382 261 385 ~257                                    7   119      2.27 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 396 277 419 ~257                                    7   124      2.33 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 411 287 458 ~257                                    7   126      2.38 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 428 301 490 ~257                                    7   130      2.44 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 442 314 528 ~257                                    7   132      2.50 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 453 333 563 ~257                                    7   135      2.56 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 464 348 600 ~257                                    7   136      2.62 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 473 365 637 ~257                                    7   137      2.68 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 56 205 475 366 647 ~257                                    7   137      2.70 sec  T/O =  0  PRV =  7
+Timing out on output 3 in frame 9 (retrying in next anytime pass).
+9 : 0 9 7 3 4 56 205 475 366 647 ~257                                    0   137      2.70 sec  T/O =  1  PRV =  7
+10 : 0 9 7 3 4 56 184 262 190 304 238 ~511                                0   137      2.96 sec  T/O =  1  PRV =  7
+All outputs solved or timed out in frame 10.
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 632 ~621                                                           0     0      0.33 sec  T/O =  0  PRV =  7
+2 : 0 9 623 ~621                                                         0     0      0.33 sec  T/O =  0  PRV =  7
+3 : 0 9 7 616 ~621                                                       0     0      0.34 sec  T/O =  0  PRV =  7
+4 : 0 9 7 3 613 ~621                                                     0     0      0.34 sec  T/O =  0  PRV =  7
+5 : 0 9 7 3 4 609 ~621                                                   0     0      0.35 sec  T/O =  0  PRV =  7
+6 : 0 9 7 3 4 3 606 ~621                                                 0     0      0.35 sec  T/O =  0  PRV =  7
+7 : 0 9 7 3 4 3 22 584 ~621                                              0     0      0.36 sec  T/O =  0  PRV =  7
+8 : 0 9 7 3 4 3 22 103 481 ~621                                          0     0      0.38 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 3 22 110 164 364 ~621                                      6    49      0.47 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 3 22 124 171 403 ~621                                      6    63      0.53 sec  T/O =  0  PRV =  7
+9 : 0 9 7 3 4 3 22 126 174 435 ~621                                      4    71      0.57 sec  T/O =  0  PRV =  7
+10 : 0 9 7 3 4 3 15 92 168 276 138 ~618                                   5    89      0.75 sec  T/O =  0  PRV =  7
+10 : 0 9 7 3 4 3 15 98 171 286 178 ~618                                   5    99      0.80 sec  T/O =  0  PRV =  7
+10 : 0 9 7 3 4 3 15 105 173 296 219 ~618                                  5   112      0.84 sec  T/O =  0  PRV =  7
+10 : 0 9 7 3 4 3 15 111 173 307 260 ~618                                  6   119      0.90 sec  T/O =  0  PRV =  7
+10 : 0 9 7 3 4 3 15 112 175 315 296 ~618                                  6   122      0.94 sec  T/O =  0  PRV =  7
+11 : 0 9 7 3 4 3 15 90 65 195 243 86 ~768                                 6   125      1.17 sec  T/O =  0  PRV =  7
+11 : 0 9 7 3 4 3 15 91 65 195 256 129 ~768                                5   127      1.23 sec  T/O =  0  PRV =  7
+11 : 0 9 7 3 4 3 15 92 65 195 271 171 ~768                                5   128      1.29 sec  T/O =  0  PRV =  7
+11 : 0 9 7 3 4 3 15 92 65 195 277 194 ~768                                5   129      1.32 sec  T/O =  0  PRV =  7
+12 : 0 9 7 3 4 3 15 89 37 101 196 55 30 ~973                              5   130      1.52 sec  T/O =  0  PRV =  7
+12 : 0 9 7 3 4 3 15 89 37 101 202 61 74 ~973                              5   134      1.59 sec  T/O =  0  PRV =  7
+12 : 0 9 7 3 4 3 15 89 37 101 206 71 118 ~973                             5   134      1.63 sec  T/O =  0  PRV =  7
+12 : 0 9 7 3 4 3 15 89 37 101 212 83 157 ~973                             5   136      1.68 sec  T/O =  0  PRV =  7
+12 : 0 9 7 3 4 3 15 89 37 101 217 94 200 ~973                             5   137      1.72 sec  T/O =  0  PRV =  7
+12 : 0 9 7 3 4 3 15 89 37 101 222 104 241 ~973                            5   137      1.77 sec  T/O =  0  PRV =  7
+12 : 0 9 7 3 4 3 15 89 37 101 227 116 283 ~973                            5   138      1.81 sec  T/O =  0  PRV =  7
+12 : 0 9 7 3 4 3 15 89 37 101 227 125 309 ~973                            3   138      1.86 sec  T/O =  0  PRV =  7
+13 : 0 9 7 3 4 3 15 89 0 0 0 0 0 122 ~1356                                0   138      1.98 sec  T/O =  0  PRV =  7
+Proved output 3 in frame 2103641344 (converged).
+Block =   45  Oblig =  7141  Clause =  4402  Call = 60847 (sat=73.1%)  Cex =   0  Start = 183
+SAT solving =     5.11 sec ( 63.20 %)
+unsat     =     0.60 sec (  7.42 %)
+sat       =     4.51 sec ( 55.78 %)
+Generalize  =     3.32 sec ( 41.02 %)
+Push clause =     1.83 sec ( 22.64 %)
+Ternary sim =     0.16 sec (  1.98 %)
+Containment =     0.05 sec (  0.57 %)
+CNF compute =     0.20 sec (  2.49 %)
+Refinement  =     0.00 sec (  0.00 %)
+TOTAL       =     8.09 sec (100.00 %)
+Property proved.  Time =     8.11 sec
+Counter-example is not available.

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-15T16:02:16" hostname="MSI" package="aalu_edge" id="0" name="default" tests="1" errors="0" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="default" time="0">
+</testcase>
+<system-out>SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge'.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\staged\aalu_edge.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge\src\aalu_edge.v'.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: abc pdr
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] base: finished (returncode=0)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] prep: finished (returncode=0)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] aig: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge\model&amp; yosys -ql design_aiger.log design_aiger.ys&quot;
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] aig: finished (returncode=0)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge&amp; yosys-abc -c &quot;read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw&quot;&quot;
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: ======== ABC command line &quot;read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw&quot;
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Cannot open file &quot;abc.rc&quot;.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Cannot open file &quot;..\abc.rc&quot;.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Cannot open file &quot;..\..\abc.rc&quot;.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 239. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: 1 : 0 6                                                                 1     6      0.01 sec  T/O =  0  PRV =  0
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: 2 : 0 6 176                                                             2   103      0.04 sec  T/O =  0  PRV =  0
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: 2 : 0 6 226                                                             2   103      0.05 sec  T/O =  0  PRV =  0
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: 2 : 0 6 276                                                             2   103      0.06 sec  T/O =  0  PRV =  0
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: 2 : 0 6 326                                                             2   103      0.07 sec  T/O =  0  PRV =  0
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: 2 : 0 6 376                                                             2   103      0.07 sec  T/O =  0  PRV =  0
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: 2 : 0 6 400                                                             2   104      0.08 sec  T/O =  0  PRV =  0
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Proved output 0 in frame 2.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Proved output 1 in frame 2.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Proved output 2 in frame 2.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Proved output 3 in frame 2.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Proved output 4 in frame 2.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Proved output 5 in frame 2.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Proved output 6 in frame 2.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: 3 : 0 6 0 0 ~400                                                         0   104      0.09 sec  T/O =  0  PRV =  7
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Block =   13  Oblig =   799  Clause =   406  Call =  2637 (sat=68.6%)  Cex =   0  Start =   7
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: SAT solving =     0.04 sec ( 37.86 %)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: unsat     =     0.00 sec (  1.94 %)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: sat       =     0.04 sec ( 35.92 %)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Generalize  =     0.06 sec ( 56.31 %)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Push clause =     0.00 sec (  0.00 %)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Ternary sim =     0.02 sec ( 18.45 %)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Containment =     0.00 sec (  0.00 %)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: CNF compute =     0.00 sec (  2.91 %)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: TOTAL       =     0.10 sec (100.00 %)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Property proved.  Time =     0.10 sec
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Counter-example is not available.
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: finished (returncode=0)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] engine_0: Status returned by engine: PASS
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] summary: Elapsed process time unvailable on Windows
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] summary: engine_0 (abc pdr) returned PASS
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] summary: engine_0 did not produce any traces
+SBY 16:02:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\20261215_160215_803001_edge_pdr_d24\aalu_edge] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

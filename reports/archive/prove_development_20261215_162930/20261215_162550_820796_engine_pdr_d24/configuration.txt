@@ -1,0 +1,6 @@
+Mode: prove
+Module: engine
+Backend: pdr
+Engine: abc pdr
+Depth: 24
+Timeout: 600 seconds

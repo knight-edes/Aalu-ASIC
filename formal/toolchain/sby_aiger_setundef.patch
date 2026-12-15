@@ -1,0 +1,13 @@
+--- /c/oss-cad-suite/share/yosys/python3/sby_core.py.bak	2026-12-15 16:21:31.606825000 +0530
++++ /c/oss-cad-suite/share/yosys/python3/sby_core.py	2026-12-15 16:24:56.152964100 +0530
+@@ -1277,6 +1277,10 @@
+                 print("formalff -clk2ff -ff2anyinit", file=f)
+                 print("simplemap", file=f)
+                 print("dffunmap", file=f)
++
++                # Resolve undefined bits introduced during technology mapping.
++                print("setundef -undriven -anyseq", file=f)
++
+                 print("aigmap", file=f)
+                 print("opt_clean", file=f)
+                 print("stat", file=f)
