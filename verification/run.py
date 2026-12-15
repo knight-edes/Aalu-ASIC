@@ -4,8 +4,9 @@ from pathlib import Path
 from cocotb_tools.runner import get_runner, get_results
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument('--module',choices=['all','fifo','clkdiv','edge','toolkit','engine'],default='all'); p.add_argument('--seed',type=int,default=42); p.add_argument('--cycles',type=int,default=5000); p.add_argument('--isa',action='store_true'); a=p.parse_args()
-    if a.isa and a.module!='engine': p.error('--isa requires --module engine')
+    p=argparse.ArgumentParser(); p.add_argument('--module',choices=['all','fifo','clkdiv','edge','toolkit','engine'],default='all'); p.add_argument('--seed',type=int,default=42); p.add_argument('--cycles',type=int,default=5000); p.add_argument('--isa',action='store_true'); p.add_argument('--advanced',action='store_true'); a=p.parse_args()
+    if a.isa and a.advanced: p.error('choose one suite')
+    if (a.isa or a.advanced) and a.module!='engine': p.error('--isa requires --module engine')
     stamp=datetime.now().strftime('%Y%m%d_%H%M%S_%f')
     if a.cycles<1: p.error('cycles must be positive')
     here=Path(__file__).resolve().parent; root=here.parent
@@ -21,7 +22,7 @@ def main():
             timescale=("1ns", "1ps"),
             )
         os.environ['AALU_COVERAGE_FILE']=str(build/'isa_coverage.json')
-        result=runner.test(hdl_toplevel=top,test_module=('test_isa' if a.isa else 'test_engine') if name=='engine' else 'test_modules',test_dir=here,build_dir=build,results_xml=str(build/'results.xml'))
+        result=runner.test(hdl_toplevel=top,test_module=('test_advanced' if a.advanced else 'test_isa' if a.isa else 'test_engine') if name=='engine' else 'test_modules',test_dir=here,build_dir=build,results_xml=str(build/'results.xml'))
         total,failed=get_results(result)
         if not total or failed: raise SystemExit(f'{top}: {failed}/{total} failed')
         print(f'{top}: PASS ({total} tests)')

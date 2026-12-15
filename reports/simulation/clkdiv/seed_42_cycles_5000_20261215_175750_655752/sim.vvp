@@ -1,0 +1,138 @@
+#! 
+:ivl_version "14.0 (devel)" "(s20260301-1548-gda458dc92-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\OSS-CA~1\lib\ivl\system.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\va_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2009.vpi";
+S_00000244df47e130 .scope package, "$unit" "$unit" 2 1;
+ .timescale -9 -12;
+S_00000244df3b0f40 .scope module, "aalu_clkdiv" "aalu_clkdiv" 3 2;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /INPUT 1 "rst";
+    .port_info 2 /INPUT 1 "en";
+    .port_info 3 /INPUT 1 "restart";
+    .port_info 4 /INPUT 1 "div_restart";
+    .port_info 5 /INPUT 16 "div_int";
+    .port_info 6 /INPUT 8 "div_frac";
+    .port_info 7 /OUTPUT 1 "tick";
+o00000244df3c2758 .functor BUFZ 1, c4<z>; HiZ drive
+L_00000244df47ece0 .functor AND 1, o00000244df3c2758, v00000244df410dc0_0, C4<1>, C4<1>;
+o00000244df3c27e8 .functor BUFZ 1, c4<z>; HiZ drive
+o00000244df3c2728 .functor BUFZ 1, c4<z>; HiZ drive
+L_00000244df47ea30 .functor OR 1, o00000244df3c27e8, o00000244df3c2728, C4<0>, C4<0>;
+L_00000244df47e4a0 .functor OR 1, o00000244df3c27e8, o00000244df3c2728, C4<0>, C4<0>;
+L_00000244df411db8 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v00000244df3b11a0_0 .net/2u *"_ivl_0", 0 0, L_00000244df411db8;  1 drivers
+v00000244df3b86f0_0 .net *"_ivl_13", L_00000244df47ea30;  1 drivers
+L_00000244df411e48 .functor BUFT 1, C4<00000000000000000>, C4<0>, C4<0>, C4<0>;
+v00000244df3b87a0_0 .net/2u *"_ivl_14", 16 0, L_00000244df411e48;  1 drivers
+L_00000244df411e90 .functor BUFT 1, C4<00000000000000000>, C4<0>, C4<0>, C4<0>;
+v00000244df3b8850_0 .net/2u *"_ivl_16", 16 0, L_00000244df411e90;  1 drivers
+L_00000244df411ed8 .functor BUFT 1, C4<00000000000000001>, C4<0>, C4<0>, C4<0>;
+v00000244df3b8900_0 .net/2u *"_ivl_18", 16 0, L_00000244df411ed8;  1 drivers
+v00000244df3b89b0_0 .net *"_ivl_2", 8 0, L_00000244df3ae060;  1 drivers
+v00000244df3b8a60_0 .net *"_ivl_20", 16 0, L_00000244df3ae100;  1 drivers
+v00000244df3b8b10_0 .net *"_ivl_22", 16 0, L_00000244df3aece0;  1 drivers
+v00000244df3b8bc0_0 .net *"_ivl_24", 16 0, L_00000244df3ae1a0;  1 drivers
+v00000244df40f3b0_0 .net *"_ivl_26", 16 0, L_00000244df3ae600;  1 drivers
+v00000244df40f670_0 .net *"_ivl_31", L_00000244df47e4a0;  1 drivers
+L_00000244df411f20 .functor BUFT 1, C4<00000000>, C4<0>, C4<0>, C4<0>;
+v00000244df40f9e0_0 .net/2u *"_ivl_32", 7 0, L_00000244df411f20;  1 drivers
+v00000244df40ed80_0 .net *"_ivl_35", 7 0, L_00000244df3ae7e0;  1 drivers
+v00000244df40fa90_0 .net *"_ivl_36", 7 0, L_00000244df3ae560;  1 drivers
+v00000244df40f460_0 .net *"_ivl_38", 7 0, L_00000244df3ae2e0;  1 drivers
+L_00000244df411e00 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v00000244df40f510_0 .net/2u *"_ivl_4", 0 0, L_00000244df411e00;  1 drivers
+L_00000244df411f68 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v00000244df40f0f0_0 .net/2u *"_ivl_42", 0 0, L_00000244df411f68;  1 drivers
+v00000244df40f720_0 .net *"_ivl_44", 8 0, L_00000244df3aea60;  1 drivers
+L_00000244df411fb0 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v00000244df40fb40_0 .net/2u *"_ivl_46", 0 0, L_00000244df411fb0;  1 drivers
+v00000244df40ecd0_0 .net *"_ivl_48", 8 0, L_00000244df3aec40;  1 drivers
+v00000244df40eee0_0 .net *"_ivl_52", 31 0, L_00000244df46bab0;  1 drivers
+L_00000244df411ff8 .functor BUFT 1, C4<0000000000000000>, C4<0>, C4<0>, C4<0>;
+v00000244df40f7d0_0 .net *"_ivl_55", 15 0, L_00000244df411ff8;  1 drivers
+L_00000244df412040 .functor BUFT 1, C4<00000000000000000000000000000000>, C4<0>, C4<0>, C4<0>;
+v00000244df40ef90_0 .net/2u *"_ivl_56", 31 0, L_00000244df412040;  1 drivers
+v00000244df40f250_0 .net *"_ivl_58", L_00000244df46caf0;  1 drivers
+v00000244df40f930_0 .net *"_ivl_6", 8 0, L_00000244df3aee20;  1 drivers
+L_00000244df412088 .functor BUFT 1, C4<10000000000000000>, C4<0>, C4<0>, C4<0>;
+v00000244df40f300_0 .net/2u *"_ivl_60", 16 0, L_00000244df412088;  1 drivers
+L_00000244df4120d0 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v00000244df40f5c0_0 .net/2u *"_ivl_62", 0 0, L_00000244df4120d0;  1 drivers
+v00000244df40f880_0 .net *"_ivl_64", 16 0, L_00000244df46c410;  1 drivers
+v00000244df40ee30_0 .net *"_ivl_66", 16 0, L_00000244df46bdd0;  1 drivers
+v00000244df40f040_0 .net *"_ivl_69", 0 0, L_00000244df46b290;  1 drivers
+v00000244df40f1a0_0 .net *"_ivl_70", 16 0, L_00000244df46be70;  1 drivers
+L_00000244df412118 .functor BUFT 1, C4<0000000000000000>, C4<0>, C4<0>, C4<0>;
+v00000244df4118c0_0 .net *"_ivl_73", 15 0, L_00000244df412118;  1 drivers
+v00000244df410e70_0 .var "acc", 7 0;
+v00000244df411970_0 .net "acc_n", 7 0, L_00000244df3ae880;  1 drivers
+o00000244df3c2638 .functor BUFZ 1, c4<z>; HiZ drive
+v00000244df410160_0 .net "clk", o00000244df3c2638;  0 drivers
+v00000244df411080_0 .var "count", 16 0;
+v00000244df411340_0 .net "count_n", 16 0, L_00000244df3ae240;  1 drivers
+o00000244df3c26c8 .functor BUFZ 8, c4<zzzzzzzz>; HiZ drive
+v00000244df411ce0_0 .net "div_frac", 7 0, o00000244df3c26c8;  0 drivers
+o00000244df3c26f8 .functor BUFZ 16, c4<zzzzzzzzzzzzzzzz>; HiZ drive
+v00000244df411130_0 .net "div_int", 15 0, o00000244df3c26f8;  0 drivers
+v00000244df411290_0 .net "div_restart", o00000244df3c2728;  0 drivers
+v00000244df411b80_0 .net "en", o00000244df3c2758;  0 drivers
+v00000244df4111e0_0 .net "period_n", 16 0, L_00000244df46c050;  1 drivers
+o00000244df3c27b8 .functor BUFZ 1, c4<z>; HiZ drive
+v00000244df4113f0_0 .net "restart", o00000244df3c27b8;  0 drivers
+v00000244df4114a0_0 .net "rst", o00000244df3c27e8;  0 drivers
+v00000244df411550_0 .net "sum", 8 0, L_00000244df3aeba0;  1 drivers
+v00000244df410840_0 .net "sum_n", 8 0, L_00000244df3aed80;  1 drivers
+v00000244df40fdf0_0 .net "tick", L_00000244df47ece0;  1 drivers
+v00000244df410dc0_0 .var "tick_ge";
+E_00000244df3b0360 .event posedge, v00000244df410160_0;
+L_00000244df3ae060 .concat [ 8 1 0 0], v00000244df410e70_0, L_00000244df411db8;
+L_00000244df3aee20 .concat [ 8 1 0 0], o00000244df3c26c8, L_00000244df411e00;
+L_00000244df3aeba0 .arith/sum 9, L_00000244df3ae060, L_00000244df3aee20;
+L_00000244df3ae100 .arith/sum 17, v00000244df411080_0, L_00000244df411ed8;
+L_00000244df3aece0 .functor MUXZ 17, v00000244df411080_0, L_00000244df3ae100, o00000244df3c2758, C4<>;
+L_00000244df3ae1a0 .functor MUXZ 17, L_00000244df3aece0, L_00000244df411e90, L_00000244df47ece0, C4<>;
+L_00000244df3ae600 .functor MUXZ 17, L_00000244df3ae1a0, v00000244df411080_0, o00000244df3c27b8, C4<>;
+L_00000244df3ae240 .functor MUXZ 17, L_00000244df3ae600, L_00000244df411e48, L_00000244df47ea30, C4<>;
+L_00000244df3ae7e0 .part L_00000244df3aeba0, 0, 8;
+L_00000244df3ae560 .functor MUXZ 8, v00000244df410e70_0, L_00000244df3ae7e0, L_00000244df47ece0, C4<>;
+L_00000244df3ae2e0 .functor MUXZ 8, L_00000244df3ae560, v00000244df410e70_0, o00000244df3c27b8, C4<>;
+L_00000244df3ae880 .functor MUXZ 8, L_00000244df3ae2e0, L_00000244df411f20, L_00000244df47e4a0, C4<>;
+L_00000244df3aea60 .concat [ 8 1 0 0], L_00000244df3ae880, L_00000244df411f68;
+L_00000244df3aec40 .concat [ 8 1 0 0], o00000244df3c26c8, L_00000244df411fb0;
+L_00000244df3aed80 .arith/sum 9, L_00000244df3aea60, L_00000244df3aec40;
+L_00000244df46bab0 .concat [ 16 16 0 0], o00000244df3c26f8, L_00000244df411ff8;
+L_00000244df46caf0 .cmp/eq 32, L_00000244df46bab0, L_00000244df412040;
+L_00000244df46c410 .concat [ 16 1 0 0], o00000244df3c26f8, L_00000244df4120d0;
+L_00000244df46bdd0 .functor MUXZ 17, L_00000244df46c410, L_00000244df412088, L_00000244df46caf0, C4<>;
+L_00000244df46b290 .part L_00000244df3aed80, 8, 1;
+L_00000244df46be70 .concat [ 1 16 0 0], L_00000244df46b290, L_00000244df412118;
+L_00000244df46c050 .arith/sum 17, L_00000244df46bdd0, L_00000244df46be70;
+    .scope S_00000244df3b0f40;
+T_0 ;
+    %wait E_00000244df3b0360;
+    %load/vec4 v00000244df411340_0;
+    %assign/vec4 v00000244df411080_0, 0;
+    %load/vec4 v00000244df411970_0;
+    %assign/vec4 v00000244df410e70_0, 0;
+    %load/vec4 v00000244df4111e0_0;
+    %subi 1, 0, 17;
+    %load/vec4 v00000244df411340_0;
+    %cmp/u;
+    %flag_or 5, 4;
+    %flag_get/vec4 5;
+    %assign/vec4 v00000244df410dc0_0, 0;
+    %jmp T_0;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    "C:\Users\mayan\Desktop\Aalu-ASIC\src\aalu_clkdiv.v";

@@ -1,0 +1,21 @@
+{
+  "planned": 14,
+  "passed": 14,
+  "hits": [
+    "wait_0_0",
+    "wait_0_1",
+    "wait_1_0",
+    "wait_1_1",
+    "autopush_full",
+    "autopull_empty",
+    "irq_handshake",
+    "delay",
+    "forced_disabled",
+    "redirect",
+    "restart_flush",
+    "crc8_known_answer",
+    "stuff_rx",
+    "nrzi_rx"
+  ],
+  "missing": []
+}
