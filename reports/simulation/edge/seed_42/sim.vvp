@@ -1,0 +1,127 @@
+#! 
+:ivl_version "14.0 (devel)" "(s20260301-1548-gda458dc92-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\OSS-CA~1\lib\ivl\system.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\va_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2009.vpi";
+S_0000023526eee130 .scope package, "$unit" "$unit" 2 1;
+ .timescale -9 -12;
+S_0000023526eed940 .scope module, "aalu_edge" "aalu_edge" 3 2;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /INPUT 1 "rst";
+    .port_info 2 /INPUT 1 "pin";
+    .port_info 3 /INPUT 1 "period_mode";
+    .port_info 4 /INPUT 1 "read_stamp";
+    .port_info 5 /INPUT 2 "mode";
+    .port_info 6 /OUTPUT 16 "stamp";
+    .port_info 7 /OUTPUT 1 "flag";
+P_0000023526eee390 .param/l "DATA_WIDTH" 0 3 2, +C4<00000000000000000000000000010000>;
+P_0000023526eee3c8 .param/l "EDGE_BOTH" 1 3 8, C4<11>;
+P_0000023526eee400 .param/l "EDGE_FALL" 1 3 8, C4<10>;
+P_0000023526eee438 .param/l "EDGE_RISE" 1 3 8, C4<01>;
+o0000023526f423c8 .functor BUFZ 1, c4<z>; HiZ drive
+L_0000023526f39460 .functor AND 1, L_0000023526eee660, o0000023526f423c8, C4<1>, C4<1>;
+L_0000023526eee910 .functor AND 1, L_0000023526f39460, L_0000023526eeeba0, C4<1>, C4<1>;
+L_0000023526fd2a40 .functor AND 1, L_0000023526fd2900, L_0000023526fd29a0, C4<1>, C4<1>;
+L_0000023526fd2ac0 .functor AND 1, L_0000023526fd2a40, v0000023526f89900_0, C4<1>, C4<1>;
+L_0000023526fd2b40 .functor OR 1, L_0000023526eee910, L_0000023526fd2ac0, C4<0>, C4<0>;
+L_0000023526fd2c60 .functor XOR 1, o0000023526f423c8, v0000023526f89900_0, C4<0>, C4<0>;
+L_0000023526fd2ce0 .functor AND 1, L_0000023526fd2bc0, L_0000023526fd2c60, C4<1>, C4<1>;
+L_0000023526fd2d60 .functor OR 1, L_0000023526fd2b40, L_0000023526fd2ce0, C4<0>, C4<0>;
+L_0000023526f8a0e8 .functor BUFT 1, C4<01>, C4<0>, C4<0>, C4<0>;
+v0000023526eee480_0 .net/2u *"_ivl_0", 1 0, L_0000023526f8a0e8;  1 drivers
+L_0000023526f8a130 .functor BUFT 1, C4<10>, C4<0>, C4<0>, C4<0>;
+v0000023526f38ee0_0 .net/2u *"_ivl_10", 1 0, L_0000023526f8a130;  1 drivers
+v0000023526f38f90_0 .net *"_ivl_12", L_0000023526fd2900;  1 drivers
+v0000023526f39040_0 .net *"_ivl_15", L_0000023526fd29a0;  1 drivers
+v0000023526f390f0_0 .net *"_ivl_17", L_0000023526fd2a40;  1 drivers
+v0000023526f391a0_0 .net *"_ivl_19", L_0000023526fd2ac0;  1 drivers
+v0000023526f39250_0 .net *"_ivl_2", L_0000023526eee660;  1 drivers
+v0000023526f39300_0 .net *"_ivl_21", L_0000023526fd2b40;  1 drivers
+L_0000023526f8a178 .functor BUFT 1, C4<11>, C4<0>, C4<0>, C4<0>;
+v0000023526f393b0_0 .net/2u *"_ivl_22", 1 0, L_0000023526f8a178;  1 drivers
+v0000023526f88c50_0 .net *"_ivl_24", L_0000023526fd2bc0;  1 drivers
+v0000023526f88d00_0 .net *"_ivl_26", 0 0, L_0000023526fd2c60;  1 drivers
+v0000023526f88db0_0 .net *"_ivl_29", L_0000023526fd2ce0;  1 drivers
+v0000023526f88e60_0 .net *"_ivl_5", L_0000023526f39460;  1 drivers
+v0000023526f88f10_0 .net *"_ivl_7", L_0000023526eeeba0;  1 drivers
+v0000023526f89640_0 .net *"_ivl_9", L_0000023526eee910;  1 drivers
+o0000023526f422a8 .functor BUFZ 1, c4<z>; HiZ drive
+v0000023526f89850_0 .net "clk", o0000023526f422a8;  0 drivers
+v0000023526f894e0_0 .var "counter", 15 0;
+v0000023526f89c70_0 .var "flag";
+v0000023526f89e80_0 .net "hit", L_0000023526fd2d60;  1 drivers
+o0000023526f42368 .functor BUFZ 2, c4<zz>; HiZ drive
+v0000023526f897a0_0 .net "mode", 1 0, o0000023526f42368;  0 drivers
+o0000023526f42398 .functor BUFZ 1, c4<z>; HiZ drive
+v0000023526f89d20_0 .net "period_mode", o0000023526f42398;  0 drivers
+v0000023526f892d0_0 .net "pin", o0000023526f423c8;  0 drivers
+v0000023526f89900_0 .var "prev";
+o0000023526f42428 .functor BUFZ 1, c4<z>; HiZ drive
+v0000023526f89010_0 .net "read_stamp", o0000023526f42428;  0 drivers
+o0000023526f42458 .functor BUFZ 1, c4<z>; HiZ drive
+v0000023526f89220_0 .net "rst", o0000023526f42458;  0 drivers
+v0000023526f89590_0 .var "stamp", 15 0;
+E_0000023526f299e0 .event posedge, v0000023526f89850_0;
+L_0000023526eee660 .cmp/eq 2, o0000023526f42368, L_0000023526f8a0e8;
+L_0000023526eeeba0 .reduce/nor v0000023526f89900_0;
+L_0000023526fd2900 .cmp/eq 2, o0000023526f42368, L_0000023526f8a130;
+L_0000023526fd29a0 .reduce/nor o0000023526f423c8;
+L_0000023526fd2bc0 .cmp/eq 2, o0000023526f42368, L_0000023526f8a178;
+    .scope S_0000023526eed940;
+T_0 ;
+    %wait E_0000023526f299e0;
+    %load/vec4 v0000023526f89220_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %pushi/vec4 0, 0, 16;
+    %assign/vec4 v0000023526f894e0_0, 0;
+    %pushi/vec4 0, 0, 16;
+    %assign/vec4 v0000023526f89590_0, 0;
+    %pushi/vec4 0, 0, 1;
+    %assign/vec4 v0000023526f89c70_0, 0;
+    %pushi/vec4 0, 0, 1;
+    %assign/vec4 v0000023526f89900_0, 0;
+    %jmp T_0.1;
+T_0.0 ;
+    %load/vec4 v0000023526f892d0_0;
+    %assign/vec4 v0000023526f89900_0, 0;
+    %load/vec4 v0000023526f894e0_0;
+    %addi 1, 0, 16;
+    %assign/vec4 v0000023526f894e0_0, 0;
+    %load/vec4 v0000023526f89e80_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.2, 8;
+    %load/vec4 v0000023526f894e0_0;
+    %assign/vec4 v0000023526f89590_0, 0;
+    %pushi/vec4 1, 0, 1;
+    %assign/vec4 v0000023526f89c70_0, 0;
+    %load/vec4 v0000023526f89d20_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.4, 8;
+    %pushi/vec4 1, 0, 16;
+    %assign/vec4 v0000023526f894e0_0, 0;
+T_0.4 ;
+    %jmp T_0.3;
+T_0.2 ;
+    %load/vec4 v0000023526f89010_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.6, 8;
+    %pushi/vec4 0, 0, 1;
+    %assign/vec4 v0000023526f89c70_0, 0;
+T_0.6 ;
+T_0.3 ;
+T_0.1 ;
+    %jmp T_0;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    "C:\Users\mayan\Desktop\Aalu-ASIC\src\aalu_edge.v";
