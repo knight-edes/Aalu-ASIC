@@ -1,0 +1,41 @@
+initial
+assume (= [$auto$async2sync.cc:107:execute$234] false)
+assume (= [$auto$async2sync.cc:116:execute$232] true)
+assume (= [$auto$async2sync.cc:116:execute$238] true)
+assume (= [counter] #b0000000000000000)
+assume (= [f_valid] false)
+assume (= [flag] false)
+assume (= [prev] false)
+assume (= [stamp] #b0000000000000000)
+
+state 0
+assume (= [clk] false)
+assume (= [mode] #b00)
+assume (= [period_mode] false)
+assume (= [pin] false)
+assume (= [read_stamp] false)
+assume (= [rst] true)
+
+state 1
+assume (= [clk] false)
+assume (= [mode] #b01)
+assume (= [period_mode] false)
+assume (= [pin] true)
+assume (= [read_stamp] false)
+assume (= [rst] false)
+
+state 2
+assume (= [clk] false)
+assume (= [mode] #b11)
+assume (= [period_mode] false)
+assume (= [pin] false)
+assume (= [read_stamp] true)
+assume (= [rst] false)
+
+state 3
+assume (= [clk] false)
+assume (= [mode] #b00)
+assume (= [period_mode] false)
+assume (= [pin] false)
+assume (= [read_stamp] false)
+assume (= [rst] false)

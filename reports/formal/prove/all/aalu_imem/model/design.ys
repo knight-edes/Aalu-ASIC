@@ -1,0 +1,9 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_imem/src/
+read_verilog -formal -sv aalu_imem.v
+prep -top aalu_imem
+setundef -anyseq
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

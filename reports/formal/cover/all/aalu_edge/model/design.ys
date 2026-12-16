@@ -1,0 +1,8 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_edge/src/
+read_verilog -formal -sv aalu_edge.v
+prep -top aalu_edge
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

@@ -1,0 +1,7 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+Elapsed process time unvailable on Windows
+engine_0 (smtbmc boolector) returned pass
+cover trace: engine_0\trace0.vcd
+cover trace: engine_0\trace0.yw
+  reached cover statement aalu_edge._witness_.check_aalu_edge_v_44_cover_64 at aalu_edge.v:44.3-44.14 step 3
+  reached cover statement aalu_edge._witness_.check_aalu_edge_v_44_cover_65 at aalu_edge.v:44.16-44.48 step 3

@@ -1,0 +1,150 @@
+##   0:00:00  Solver: boolector
+##   0:00:00  Checking cover reachability in step 0..
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at aalu_engine.divider: aalu_clkdiv.v:38.3-38.31 (_witness_.check_aalu_clkdiv_v_38_cover_219)
+##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at aalu_engine.tx_fifo: aalu_fifo.v:51.16-51.43 (_witness_.check_aalu_fifo_v_51_cover_1940)
+##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at aalu_engine.rx_fifo: aalu_fifo.v:51.16-51.43 (_witness_.check_aalu_fifo_v_51_cover_1940)
+##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1841)
+##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1836)
+##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1831)
+##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1826)
+##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1821)
+##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace7.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace7.yw
+##   0:00:01  Checking cover reachability in step 2..
+##   0:00:01  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1816)
+##   0:00:01  Writing trace to VCD file: engine_0/trace8.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace8.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace8.yw
+##   0:00:01  Checking cover reachability in step 2..
+##   0:00:01  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1811)
+##   0:00:01  Writing trace to VCD file: engine_0/trace9.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace9.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace9.yw
+##   0:00:01  Checking cover reachability in step 2..
+##   0:00:01  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:637.36-637.76 (_witness_.check_aalu_engine_v_637_cover_1806)
+##   0:00:01  Writing trace to VCD file: engine_0/trace10.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace10.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace10.yw
+##   0:00:01  Checking cover reachability in step 2..
+##   0:00:01  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:630.3-630.27 (_witness_.check_aalu_engine_v_630_cover_1753)
+##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace11.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace11.yw
+##   0:00:01  Checking cover reachability in step 2..
+##   0:00:01  Reached cover statement in step 2 at aalu_engine: aalu_engine.v:630.29-630.62 (_witness_.check_aalu_engine_v_630_cover_1755)
+##   0:00:01  Writing trace to VCD file: engine_0/trace12.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace12.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace12.yw
+##   0:00:01  Checking cover reachability in step 2..
+##   0:00:01  Checking cover reachability in step 3..
+##   0:00:01  Reached cover statement in step 3 at aalu_engine.divider: aalu_clkdiv.v:38.33-38.57 (_witness_.check_aalu_clkdiv_v_38_cover_222)
+##   0:00:01  Writing trace to VCD file: engine_0/trace13.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace13.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace13.yw
+##   0:00:01  Checking cover reachability in step 3..
+##   0:00:01  Reached cover statement in step 3 at aalu_engine.tx_fifo: aalu_fifo.v:52.3-52.58 (_witness_.check_aalu_fifo_v_52_cover_1942)
+##   0:00:01  Writing trace to VCD file: engine_0/trace14.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace14.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace14.yw
+##   0:00:01  Checking cover reachability in step 3..
+##   0:00:01  Reached cover statement in step 3 at aalu_engine.rx_fifo: aalu_fifo.v:52.3-52.58 (_witness_.check_aalu_fifo_v_52_cover_1942)
+##   0:00:01  Writing trace to VCD file: engine_0/trace15.vcd
+##   0:00:02  Writing trace to Verilog testbench: engine_0/trace15_tb.v
+##   0:00:02  Writing trace to constraints file: engine_0/trace15.smtc
+##   0:00:02  Writing trace to Yosys witness file: engine_0/trace15.yw
+##   0:00:02  Checking cover reachability in step 3..
+##   0:00:02  Reached cover statement in step 3 at aalu_engine.edge_unit: aalu_edge.v:44.3-44.14 (_witness_.check_aalu_edge_v_44_cover_2052)
+##   0:00:02  Reached cover statement in step 3 at aalu_engine.edge_unit: aalu_edge.v:44.16-44.48 (_witness_.check_aalu_edge_v_44_cover_2053)
+##   0:00:02  Writing trace to VCD file: engine_0/trace16.vcd
+##   0:00:02  Writing trace to Verilog testbench: engine_0/trace16_tb.v
+##   0:00:02  Writing trace to constraints file: engine_0/trace16.smtc
+##   0:00:02  Writing trace to Yosys witness file: engine_0/trace16.yw
+##   0:00:02  Checking cover reachability in step 3..
+##   0:00:02  Reached cover statement in step 3 at aalu_engine.toolkit: aalu_toolkit.v:66.54-66.84 (_witness_.check_aalu_toolkit_v_66_cover_2251)
+##   0:00:02  Writing trace to VCD file: engine_0/trace17.vcd
+##   0:00:02  Writing trace to Verilog testbench: engine_0/trace17_tb.v
+##   0:00:02  Writing trace to constraints file: engine_0/trace17.smtc
+##   0:00:02  Writing trace to Yosys witness file: engine_0/trace17.yw
+##   0:00:02  Checking cover reachability in step 3..
+##   0:00:02  Reached cover statement in step 3 at aalu_engine.toolkit: aalu_toolkit.v:66.22-66.52 (_witness_.check_aalu_toolkit_v_66_cover_2248)
+##   0:00:02  Writing trace to VCD file: engine_0/trace18.vcd
+##   0:00:02  Writing trace to Verilog testbench: engine_0/trace18_tb.v
+##   0:00:02  Writing trace to constraints file: engine_0/trace18.smtc
+##   0:00:02  Writing trace to Yosys witness file: engine_0/trace18.yw
+##   0:00:02  Checking cover reachability in step 3..
+##   0:00:02  Reached cover statement in step 3 at aalu_engine: aalu_engine.v:631.3-631.38 (_witness_.check_aalu_engine_v_631_cover_1758)
+##   0:00:02  Reached cover statement in step 3 at aalu_engine: aalu_engine.v:631.40-631.54 (_witness_.check_aalu_engine_v_631_cover_1762)
+##   0:00:02  Writing trace to VCD file: engine_0/trace19.vcd
+##   0:00:02  Writing trace to Verilog testbench: engine_0/trace19_tb.v
+##   0:00:02  Writing trace to constraints file: engine_0/trace19.smtc
+##   0:00:02  Writing trace to Yosys witness file: engine_0/trace19.yw
+##   0:00:02  Checking cover reachability in step 3..
+##   0:00:02  Checking cover reachability in step 4..
+##   0:00:02  Reached cover statement in step 4 at aalu_engine.toolkit: aalu_toolkit.v:66.3-66.20 (_witness_.check_aalu_toolkit_v_66_cover_2247)
+##   0:00:02  Writing trace to VCD file: engine_0/trace20.vcd
+##   0:00:02  Writing trace to Verilog testbench: engine_0/trace20_tb.v
+##   0:00:02  Writing trace to constraints file: engine_0/trace20.smtc
+##   0:00:02  Writing trace to Yosys witness file: engine_0/trace20.yw
+##   0:00:02  Checking cover reachability in step 4..
+##   0:00:02  Checking cover reachability in step 5..
+##   0:00:02  Checking cover reachability in step 6..
+##   0:00:02  Reached cover statement in step 6 at aalu_engine: aalu_engine.v:632.19-632.33 (_witness_.check_aalu_engine_v_632_cover_1764)
+##   0:00:02  Reached cover statement in step 6 at aalu_engine.rx_fifo: aalu_fifo.v:51.3-51.14 (_witness_.check_aalu_fifo_v_51_cover_1939)
+##   0:00:02  Writing trace to VCD file: engine_0/trace21.vcd
+##   0:00:03  Writing trace to Verilog testbench: engine_0/trace21_tb.v
+##   0:00:03  Writing trace to constraints file: engine_0/trace21.smtc
+##   0:00:03  Writing trace to Yosys witness file: engine_0/trace21.yw
+##   0:00:03  Checking cover reachability in step 6..
+##   0:00:03  Reached cover statement in step 6 at aalu_engine: aalu_engine.v:632.3-632.17 (_witness_.check_aalu_engine_v_632_cover_1763)
+##   0:00:03  Reached cover statement in step 6 at aalu_engine.tx_fifo: aalu_fifo.v:51.3-51.14 (_witness_.check_aalu_fifo_v_51_cover_1939)
+##   0:00:03  Writing trace to VCD file: engine_0/trace22.vcd
+##   0:00:03  Writing trace to Verilog testbench: engine_0/trace22_tb.v
+##   0:00:03  Writing trace to constraints file: engine_0/trace22.smtc
+##   0:00:03  Writing trace to Yosys witness file: engine_0/trace22.yw
+##   0:00:03  Status: passed

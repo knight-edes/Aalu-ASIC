@@ -19,7 +19,6 @@ import subprocess
 import sys
 import hashlib
 
-from datetime import datetime
 
 
 # --------------------------------------------------
@@ -57,6 +56,7 @@ ap.add_argument(
         "edge",
         "toolkit",
         "engine",
+        "imem", "irq", "pinmux",
     ],
 )
 
@@ -124,6 +124,7 @@ names = [
     "edge",
     "toolkit",
     "engine",
+    "imem", "irq", "pinmux",
 ]
 
 selected = (
@@ -133,30 +134,15 @@ selected = (
 
 
 # --------------------------------------------------
-# Unique report directory
+# Report directory (latest run per module and mode)
 # --------------------------------------------------
 
-timestamp = datetime.now().strftime(
-    "%Y%m%d_%H%M%S_%f"
-)
-
-run_name = (
-    f"{timestamp}_{a.module}_"
-    f"{a.backend}_d{a.depth}"
-)
-
-out = (
-    root
-    / "reports"
-    / "formal"
-    / a.mode
-    / run_name
-)
-
-out.mkdir(parents=True, exist_ok=False)
-
+out = root / "reports" / "formal" / a.mode / a.module
+out.mkdir(parents=True, exist_ok=True)
 stage = out / "staged"
-stage.mkdir()
+stage.mkdir(exist_ok=True)
+# Do not retain a stale summary if this run fails during setup.
+(out / "summary.txt").unlink(missing_ok=True)
 
 
 # --------------------------------------------------
@@ -187,7 +173,7 @@ print(f"Reports: {out}\n")
 
 hashes = []
 
-for n in names:
+for n in (names[:5] if a.module == "engine" else selected):
 
     name = "aalu_" + n
 
@@ -254,7 +240,7 @@ for n in selected:
     if n == "engine":
         files = [
             "aalu_" + x + ".v"
-            for x in names
+            for x in names[:5]
         ]
     else:
         files = [top + ".v"]

@@ -1,0 +1,43 @@
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux'.
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\staged\aalu_pinmux.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux\src\aalu_pinmux.v'.
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: smtbmc boolector
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] base: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] base: finished (returncode=0)
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] prep: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux/model& yosys -ql design_prep.log design_prep.ys"
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] prep: finished (returncode=0)
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] smt2: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux/model& yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] smt2: finished (returncode=0)
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux& yosys-smtbmc -s boolector --presat --unroll -c --noprogress -t 24  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Solver: boolector
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_pinmux: aalu_pinmux.v:77.5-77.59 (_witness_.check_aalu_pinmux_v_77_cover_95)
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_pinmux: aalu_pinmux.v:76.5-76.48 (_witness_.check_aalu_pinmux_v_76_cover_91)
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_pinmux: aalu_pinmux.v:75.5-75.51 (_witness_.check_aalu_pinmux_v_75_cover_87)
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 21:17:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: ##   0:00:00  Status: passed
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: finished (returncode=0)
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] engine_0: Status returned by engine: pass
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] summary: Elapsed process time unvailable on Windows
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] summary: engine_0 (smtbmc boolector) returned pass
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux\engine_0\trace0.vcd
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] summary:   reached cover statement aalu_pinmux._witness_.check_aalu_pinmux_v_77_cover_95 at aalu_pinmux.v:77.5-77.59 step 1
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux\engine_0\trace1.vcd
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] summary:   reached cover statement aalu_pinmux._witness_.check_aalu_pinmux_v_76_cover_91 at aalu_pinmux.v:76.5-76.48 step 1
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux\engine_0\trace2.vcd
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] summary:   reached cover statement aalu_pinmux._witness_.check_aalu_pinmux_v_75_cover_87 at aalu_pinmux.v:75.5-75.51 step 1
+SBY 21:17:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux] DONE (PASS, rc=0)

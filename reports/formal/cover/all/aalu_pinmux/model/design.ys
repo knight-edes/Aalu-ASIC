@@ -1,0 +1,8 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_pinmux/src/
+read_verilog -formal -sv aalu_pinmux.v
+prep -top aalu_pinmux
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

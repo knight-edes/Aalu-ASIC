@@ -1,0 +1,6 @@
+Mode: bmc
+Module: pinmux
+Backend: smtbmc
+Engine: smtbmc boolector
+Depth: 24
+Timeout: 600 seconds

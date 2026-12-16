@@ -1,0 +1,2923 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: aalu_fifo.v
+Parsing formal SystemVerilog input from `aalu_fifo.v' to AST representation.
+Generating RTLIL representation for module `\aalu_fifo'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: aalu_clkdiv.v
+Parsing formal SystemVerilog input from `aalu_clkdiv.v' to AST representation.
+Generating RTLIL representation for module `\aalu_clkdiv'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: aalu_edge.v
+Parsing formal SystemVerilog input from `aalu_edge.v' to AST representation.
+Generating RTLIL representation for module `\aalu_edge'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: aalu_toolkit.v
+Parsing formal SystemVerilog input from `aalu_toolkit.v' to AST representation.
+Generating RTLIL representation for module `\aalu_toolkit'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: aalu_engine.v
+Parsing formal SystemVerilog input from `aalu_engine.v' to AST representation.
+Generating RTLIL representation for module `\aalu_engine'.
+Successfully finished Verilog frontend.
+
+6. Executing PREP pass.
+
+6.1. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1.1. Analyzing design hierarchy..
+Top module:  \aalu_engine
+Used module:     \aalu_fifo
+Used module:     \aalu_clkdiv
+Used module:     \aalu_edge
+Used module:     \aalu_toolkit
+Parameter \DATA_WIDTH = 16
+Parameter \DEPTH = 4
+
+6.1.2. Executing AST frontend in derive mode using pre-parsed AST for module `\aalu_fifo'.
+Parameter \DATA_WIDTH = 16
+Parameter \DEPTH = 4
+Generating RTLIL representation for module `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Parameter \DATA_WIDTH = 16
+Parameter \DEPTH = 4
+Found cached RTLIL representation for module `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Parameter \DATA_WIDTH = 16
+
+6.1.3. Executing AST frontend in derive mode using pre-parsed AST for module `\aalu_edge'.
+Parameter \DATA_WIDTH = 16
+Generating RTLIL representation for module `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Parameter \DATA_WIDTH = 16
+
+6.1.4. Executing AST frontend in derive mode using pre-parsed AST for module `\aalu_toolkit'.
+Parameter \DATA_WIDTH = 16
+Generating RTLIL representation for module `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+
+6.1.5. Analyzing design hierarchy..
+Top module:  \aalu_engine
+Used module:     $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+Used module:     \aalu_clkdiv
+Used module:     $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:     $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+
+6.1.6. Analyzing design hierarchy..
+Top module:  \aalu_engine
+Used module:     $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+Used module:     \aalu_clkdiv
+Used module:     $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:     $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+Removing unused module `\aalu_toolkit'.
+Removing unused module `\aalu_edge'.
+Removing unused module `\aalu_fifo'.
+Removed 3 unused modules.
+Module aalu_engine directly or indirectly contains formal properties -> setting "keep" attribute.
+Module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000 directly or indirectly contains formal properties -> setting "keep" attribute.
+Module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000 directly or indirectly contains formal properties -> setting "keep" attribute.
+Module aalu_clkdiv directly or indirectly contains formal properties -> setting "keep" attribute.
+Module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6.2. Executing PROC pass (convert processes to netlists).
+
+6.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 5 switch rules as full_case in process $aalu_engine.v:544$proc$1600 in module aalu_engine.
+Removed 6 dead cases from process $aalu_engine.v:269$proc$660 in module aalu_engine.
+Marked 99 switch rules as full_case in process $aalu_engine.v:269$proc$660 in module aalu_engine.
+Marked 16 switch rules as full_case in process $aalu_toolkit.v:51$proc$2119 in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Marked 1 switch rules as full_case in process $aalu_toolkit.v:37$proc$2117 in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Marked 2 switch rules as full_case in process $aalu_edge.v:28$proc$2014 in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Marked 2 switch rules as full_case in process $aalu_edge.v:14$proc$2012 in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Marked 3 switch rules as full_case in process $aalu_clkdiv.v:28$proc$176 in module aalu_clkdiv.
+Marked 6 switch rules as full_case in process $aalu_fifo.v:37$proc$1899 in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Marked 3 switch rules as full_case in process $aalu_fifo.v:20$proc$1868 in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Removed a total of 6 dead cases.
+
+6.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 24 redundant assignments.
+Promoted 228 assignments to connections.
+
+6.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\aalu_engine.$aalu_engine.v:602$proc$1845'.
+  Set init value: \f_valid = 1'0
+Found init rule in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:48$proc$2255'.
+  Set init value: \f_valid = 1'0
+Found init rule in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:27$proc$2070'.
+  Set init value: \f_valid = 1'0
+Found init rule in `\aalu_clkdiv.$aalu_clkdiv.v:27$proc$230'.
+  Set init value: \f_valid = 1'0
+Found init rule in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:34$proc$1988'.
+  Set init value: \f_valid = 1'0
+
+6.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+6.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~181 debug messages>
+
+6.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\aalu_engine.$aalu_engine.v:602$proc$1845'.
+Creating decoders for process `\aalu_engine.$aalu_engine.v:637$proc$1840'.
+     1/1: $aalu_engine.v:637$cover$1841_EN
+Creating decoders for process `\aalu_engine.$aalu_engine.v:637$proc$1835'.
+     1/1: $aalu_engine.v:637$cover$1836_EN
+Creating decoders for process `\aalu_engine.$aalu_engine.v:637$proc$1830'.
+     1/1: $aalu_engine.v:637$cover$1831_EN
+Creating decoders for process `\aalu_engine.$aalu_engine.v:637$proc$1825'.
+     1/1: $aalu_engine.v:637$cover$1826_EN
+Creating decoders for process `\aalu_engine.$aalu_engine.v:637$proc$1820'.
+     1/1: $aalu_engine.v:637$cover$1821_EN
+Creating decoders for process `\aalu_engine.$aalu_engine.v:637$proc$1815'.
+     1/1: $aalu_engine.v:637$cover$1816_EN
+Creating decoders for process `\aalu_engine.$aalu_engine.v:637$proc$1810'.
+     1/1: $aalu_engine.v:637$cover$1811_EN
+Creating decoders for process `\aalu_engine.$aalu_engine.v:637$proc$1805'.
+     1/1: $aalu_engine.v:637$cover$1806_EN
+Creating decoders for process `\aalu_engine.$aalu_engine.v:182$proc$1796'.
+Creating decoders for process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+     1/28: $aalu_engine.v:632$cover$1764_EN
+     2/28: $aalu_engine.v:632$cover$1763_EN
+     3/28: $aalu_engine.v:631$cover$1762_EN
+     4/28: $aalu_engine.v:631$cover$1758_EN
+     5/28: $aalu_engine.v:630$cover$1755_EN
+     6/28: $aalu_engine.v:630$cover$1753_EN
+     7/28: $aalu_engine.v:628$assert$1745_EN
+     8/28: $aalu_engine.v:627$assert$1740_EN
+     9/28: $aalu_engine.v:626$assert$1738_EN
+    10/28: $aalu_engine.v:625$assert$1736_EN
+    11/28: $aalu_engine.v:624$assert$1734_EN
+    12/28: $aalu_engine.v:623$assert$1731_EN
+    13/28: $aalu_engine.v:622$assert$1727_EN
+    14/28: $aalu_engine.v:622$assert$1719_EN
+    15/28: $aalu_engine.v:621$assert$1717_EN
+    16/28: $aalu_engine.v:619$assert$1713_EN
+    17/28: $aalu_engine.v:618$assert$1709_EN
+    18/28: $aalu_engine.v:617$assert$1705_EN
+    19/28: $aalu_engine.v:615$assert$1695_EN
+    20/28: $aalu_engine.v:614$assert$1685_EN
+    21/28: $aalu_engine.v:612$assert$1681_EN
+    22/28: $aalu_engine.v:611$assert$1672_EN
+    23/28: $aalu_engine.v:610$assert$1668_EN
+    24/28: $aalu_engine.v:609$assert$1665_EN
+    25/28: $aalu_engine.v:609$assert$1662_EN
+    26/28: $aalu_engine.v:608$assert$1658_EN
+    27/28: $aalu_engine.v:607$assert$1654_EN
+    28/28: $aalu_engine.v:605$assume$1653_EN
+Creating decoders for process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+     1/14: $0\ir[15:0]
+     2/14: $0\irq_hold[0:0]
+     3/14: $0\exec_pend[0:0]
+     4/14: $0\delay_cnt[4:0]
+     5/14: $0\osr_cnt[4:0]
+     6/14: $0\isr_cnt[4:0]
+     7/14: $0\osr[15:0]
+     8/14: $0\isr[15:0]
+     9/14: $0\y[15:0]
+    10/14: $0\x[15:0]
+    11/14: $0\refetch[0:0]
+    12/14: $0\pc[4:0]
+    13/14: $0\pins_oe[7:0]
+    14/14: $0\pins_out[7:0]
+Creating decoders for process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+     1/676: $4\exec_load[0:0]
+     2/676: $8\exec_val[15:0]
+     3/676: $4\exec_pend_n[0:0]
+     4/676: $4\pc_n[4:0]
+     5/676: $3\pc_n[4:0]
+     6/676: $2\pc_n[4:0]
+     7/676: $1\pc_n[4:0]
+     8/676: $3\exec_load[0:0]
+     9/676: $3\exec_pend_n[0:0]
+    10/676: $3\delay_n[4:0]
+    11/676: $2\exec_pend_n[0:0]
+    12/676: $2\delay_n[4:0]
+    13/676: $2\exec_load[0:0]
+    14/676: $31\pins_oe_n[7:0]
+    15/676: $4$bitselwrite$pos$aalu_engine.v:507$559[31:0]$1559
+    16/676: $4$bitselwrite$pos$aalu_engine.v:508$560[31:0]$1560
+    17/676: $40\pins_out_n[7:0]
+    18/676: $3$bitselwrite$pos$aalu_engine.v:508$560[31:0]$1558
+    19/676: $3$bitselwrite$pos$aalu_engine.v:507$559[31:0]$1557
+    20/676: $30\pins_oe_n[7:0]
+    21/676: $39\pins_out_n[7:0]
+    22/676: $29\pins_oe_n[7:0]
+    23/676: $4$bitselwrite$pos$aalu_engine.v:507$557[31:0]$1536
+    24/676: $4$bitselwrite$pos$aalu_engine.v:508$558[31:0]$1537
+    25/676: $38\pins_out_n[7:0]
+    26/676: $3$bitselwrite$pos$aalu_engine.v:508$558[31:0]$1535
+    27/676: $3$bitselwrite$pos$aalu_engine.v:507$557[31:0]$1534
+    28/676: $28\pins_oe_n[7:0]
+    29/676: $37\pins_out_n[7:0]
+    30/676: $27\pins_oe_n[7:0]
+    31/676: $4$bitselwrite$pos$aalu_engine.v:507$555[31:0]$1513
+    32/676: $4$bitselwrite$pos$aalu_engine.v:508$556[31:0]$1514
+    33/676: $36\pins_out_n[7:0]
+    34/676: $3$bitselwrite$pos$aalu_engine.v:508$556[31:0]$1512
+    35/676: $3$bitselwrite$pos$aalu_engine.v:507$555[31:0]$1511
+    36/676: $26\pins_oe_n[7:0]
+    37/676: $35\pins_out_n[7:0]
+    38/676: $25\pins_oe_n[7:0]
+    39/676: $4$bitselwrite$pos$aalu_engine.v:507$553[31:0]$1490
+    40/676: $4$bitselwrite$pos$aalu_engine.v:508$554[31:0]$1491
+    41/676: $34\pins_out_n[7:0]
+    42/676: $3$bitselwrite$pos$aalu_engine.v:508$554[31:0]$1489
+    43/676: $3$bitselwrite$pos$aalu_engine.v:507$553[31:0]$1488
+    44/676: $24\pins_oe_n[7:0]
+    45/676: $33\pins_out_n[7:0]
+    46/676: $23\pins_oe_n[7:0]
+    47/676: $4$bitselwrite$pos$aalu_engine.v:507$551[31:0]$1467
+    48/676: $4$bitselwrite$pos$aalu_engine.v:508$552[31:0]$1468
+    49/676: $32\pins_out_n[7:0]
+    50/676: $3$bitselwrite$pos$aalu_engine.v:508$552[31:0]$1466
+    51/676: $3$bitselwrite$pos$aalu_engine.v:507$551[31:0]$1465
+    52/676: $22\pins_oe_n[7:0]
+    53/676: $31\pins_out_n[7:0]
+    54/676: $9\i[31:0]
+    55/676: $2$bitselwrite$pos$aalu_engine.v:508$560[31:0]$1463
+    56/676: $2$bitselwrite$pos$aalu_engine.v:507$559[31:0]$1462
+    57/676: $21\pins_oe_n[7:0]
+    58/676: $30\pins_out_n[7:0]
+    59/676: $2$bitselwrite$pos$aalu_engine.v:508$558[31:0]$1461
+    60/676: $2$bitselwrite$pos$aalu_engine.v:507$557[31:0]$1460
+    61/676: $2$bitselwrite$pos$aalu_engine.v:508$556[31:0]$1459
+    62/676: $2$bitselwrite$pos$aalu_engine.v:507$555[31:0]$1458
+    63/676: $2$bitselwrite$pos$aalu_engine.v:508$554[31:0]$1457
+    64/676: $2$bitselwrite$pos$aalu_engine.v:507$553[31:0]$1456
+    65/676: $2$bitselwrite$pos$aalu_engine.v:508$552[31:0]$1455
+    66/676: $2$bitselwrite$pos$aalu_engine.v:507$551[31:0]$1454
+    67/676: $14\line_n[0:0]
+    68/676: $6\err_n[0:0]
+    69/676: $12\last_n[0:0]
+    70/676: $12\run_n[3:0]
+    71/676: $13\crc_n[15:0]
+    72/676: $20\pins_oe_n[7:0]
+    73/676: $4$bitselwrite$pos$aalu_engine.v:492$550[31:0]$1443
+    74/676: $19\pins_oe_n[7:0]
+    75/676: $4$bitselwrite$pos$aalu_engine.v:492$549[31:0]$1432
+    76/676: $18\pins_oe_n[7:0]
+    77/676: $4$bitselwrite$pos$aalu_engine.v:492$548[31:0]$1421
+    78/676: $17\pins_oe_n[7:0]
+    79/676: $4$bitselwrite$pos$aalu_engine.v:492$547[31:0]$1410
+    80/676: $16\pins_oe_n[7:0]
+    81/676: $4$bitselwrite$pos$aalu_engine.v:492$546[31:0]$1399
+    82/676: $29\pins_out_n[7:0]
+    83/676: $4$bitselwrite$pos$aalu_engine.v:488$545[31:0]$1388
+    84/676: $28\pins_out_n[7:0]
+    85/676: $4$bitselwrite$pos$aalu_engine.v:488$544[31:0]$1377
+    86/676: $27\pins_out_n[7:0]
+    87/676: $4$bitselwrite$pos$aalu_engine.v:488$543[31:0]$1366
+    88/676: $26\pins_out_n[7:0]
+    89/676: $4$bitselwrite$pos$aalu_engine.v:488$542[31:0]$1355
+    90/676: $25\pins_out_n[7:0]
+    91/676: $4$bitselwrite$pos$aalu_engine.v:488$541[31:0]$1344
+    92/676: $8\i[31:0]
+    93/676: $3$bitselwrite$pos$aalu_engine.v:488$545[31:0]$1337
+    94/676: $24\pins_out_n[7:0]
+    95/676: $3$bitselwrite$pos$aalu_engine.v:488$544[31:0]$1336
+    96/676: $3$bitselwrite$pos$aalu_engine.v:488$543[31:0]$1335
+    97/676: $3$bitselwrite$pos$aalu_engine.v:488$542[31:0]$1334
+    98/676: $3$bitselwrite$pos$aalu_engine.v:488$541[31:0]$1333
+    99/676: $3$bitselwrite$pos$aalu_engine.v:492$550[31:0]$1342
+   100/676: $3$bitselwrite$pos$aalu_engine.v:492$549[31:0]$1341
+   101/676: $3$bitselwrite$pos$aalu_engine.v:492$548[31:0]$1340
+   102/676: $3$bitselwrite$pos$aalu_engine.v:492$547[31:0]$1339
+   103/676: $3$bitselwrite$pos$aalu_engine.v:492$546[31:0]$1338
+   104/676: $15\pins_oe_n[7:0]
+   105/676: $9\y_n[15:0]
+   106/676: $9\x_n[15:0]
+   107/676: $13\line_n[0:0]
+   108/676: $5\err_n[0:0]
+   109/676: $11\last_n[0:0]
+   110/676: $11\run_n[3:0]
+   111/676: $3\line_en_n[0:0]
+   112/676: $3\stuff_en_n[0:0]
+   113/676: $3\crc_en_n[0:0]
+   114/676: $12\crc_n[15:0]
+   115/676: $19\stall[0:0]
+   116/676: $6\irq_hold_n[0:0]
+   117/676: $18\stall[0:0]
+   118/676: $5\irq_hold_n[0:0]
+   119/676: $17\stall[0:0]
+   120/676: $4\irq_hold_n[0:0]
+   121/676: $4\irq_set[7:0]
+   122/676: $4$bitselwrite$pos$aalu_engine.v:477$540[2:0]$1324
+   123/676: $5\irq_clr[7:0]
+   124/676: $3$bitselwrite$pos$aalu_engine.v:475$539[2:0]$1314
+   125/676: $3$bitselwrite$pos$aalu_engine.v:477$540[2:0]$1315
+   126/676: $16\stall[0:0]
+   127/676: $3\irq_hold_n[0:0]
+   128/676: $3\irq_set[7:0]
+   129/676: $23\pins_out_n[7:0]
+   130/676: $4$bitselwrite$pos$aalu_engine.v:463$538[31:0]$1303
+   131/676: $22\pins_out_n[7:0]
+   132/676: $4$bitselwrite$pos$aalu_engine.v:463$537[31:0]$1292
+   133/676: $21\pins_out_n[7:0]
+   134/676: $4$bitselwrite$pos$aalu_engine.v:463$536[31:0]$1281
+   135/676: $20\pins_out_n[7:0]
+   136/676: $4$bitselwrite$pos$aalu_engine.v:463$535[31:0]$1270
+   137/676: $19\pins_out_n[7:0]
+   138/676: $4$bitselwrite$pos$aalu_engine.v:463$534[31:0]$1259
+   139/676: $18\pins_out_n[7:0]
+   140/676: $4$bitselwrite$pos$aalu_engine.v:463$533[31:0]$1248
+   141/676: $17\pins_out_n[7:0]
+   142/676: $4$bitselwrite$pos$aalu_engine.v:463$532[31:0]$1237
+   143/676: $16\pins_out_n[7:0]
+   144/676: $4$bitselwrite$pos$aalu_engine.v:463$531[31:0]$1226
+   145/676: $7\i[31:0]
+   146/676: $3$bitselwrite$pos$aalu_engine.v:463$538[31:0]$1224
+   147/676: $15\pins_out_n[7:0]
+   148/676: $3$bitselwrite$pos$aalu_engine.v:463$537[31:0]$1223
+   149/676: $3$bitselwrite$pos$aalu_engine.v:463$536[31:0]$1222
+   150/676: $3$bitselwrite$pos$aalu_engine.v:463$535[31:0]$1221
+   151/676: $3$bitselwrite$pos$aalu_engine.v:463$534[31:0]$1220
+   152/676: $3$bitselwrite$pos$aalu_engine.v:463$533[31:0]$1219
+   153/676: $3$bitselwrite$pos$aalu_engine.v:463$532[31:0]$1218
+   154/676: $3$bitselwrite$pos$aalu_engine.v:463$531[31:0]$1217
+   155/676: $7\jtarget[4:0]
+   156/676: $7\redirect[0:0]
+   157/676: $9\osr_cnt_n[4:0]
+   158/676: $14\isr_cnt_n[4:0]
+   159/676: $7\exec_val[15:0]
+   160/676: $9\osr_n[15:0]
+   161/676: $14\isr_n[15:0]
+   162/676: $8\y_n[15:0]
+   163/676: $8\x_n[15:0]
+   164/676: $11\crc_n[15:0]
+   165/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [15]
+   166/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [13]
+   167/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [12]
+   168/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [11]
+   169/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [10]
+   170/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [9]
+   171/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [8]
+   172/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [7]
+   173/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [6]
+   174/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [5]
+   175/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [4]
+   176/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [3]
+   177/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [2]
+   178/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [1]
+   179/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [0]
+   180/676: $3\bitrev$func$aalu_engine.v:458$530.res[15:0]$1214 [14]
+   181/676: $3\bitrev$func$aalu_engine.v:458$530.k[31:0]$1215
+   182/676: $9\src[15:0]
+   183/676: $3\bitrev$func$aalu_engine.v:458$530.v[15:0]$1213
+   184/676: $3\bitrev$func$aalu_engine.v:458$530.$result[15:0]$1212
+   185/676: $8\src[15:0]
+   186/676: $15\stall[0:0]
+   187/676: $8\osr_cnt_n[4:0]
+   188/676: $8\osr_n[15:0]
+   189/676: $14\stall[0:0]
+   190/676: $7\osr_cnt_n[4:0]
+   191/676: $7\osr_n[15:0]
+   192/676: $8\do_pop[0:0]
+   193/676: $13\stall[0:0]
+   194/676: $7\do_pop[0:0]
+   195/676: $6\osr_cnt_n[4:0]
+   196/676: $6\osr_n[15:0]
+   197/676: $12\stall[0:0]
+   198/676: $13\isr_cnt_n[4:0]
+   199/676: $13\isr_n[15:0]
+   200/676: $11\stall[0:0]
+   201/676: $12\isr_cnt_n[4:0]
+   202/676: $12\isr_n[15:0]
+   203/676: $8\push_val[15:0]
+   204/676: $8\do_push[0:0]
+   205/676: $10\stall[0:0]
+   206/676: $7\push_val[15:0]
+   207/676: $7\do_push[0:0]
+   208/676: $11\isr_cnt_n[4:0]
+   209/676: $11\isr_n[15:0]
+   210/676: $9\stall[0:0]
+   211/676: $6\push_val[15:0]
+   212/676: $6\do_push[0:0]
+   213/676: $10\isr_cnt_n[4:0]
+   214/676: $10\isr_n[15:0]
+   215/676: $6\do_pop[0:0]
+   216/676: $5\osr_cnt_n[4:0]
+   217/676: $5\osr_n[15:0]
+   218/676: $14\pins_oe_n[7:0]
+   219/676: $7$bitselwrite$pos$aalu_engine.v:414$529[31:0]$1194
+   220/676: $13\pins_oe_n[7:0]
+   221/676: $7$bitselwrite$pos$aalu_engine.v:414$528[31:0]$1183
+   222/676: $12\pins_oe_n[7:0]
+   223/676: $7$bitselwrite$pos$aalu_engine.v:414$527[31:0]$1172
+   224/676: $11\pins_oe_n[7:0]
+   225/676: $7$bitselwrite$pos$aalu_engine.v:414$526[31:0]$1161
+   226/676: $10\pins_oe_n[7:0]
+   227/676: $7$bitselwrite$pos$aalu_engine.v:414$525[31:0]$1150
+   228/676: $9\pins_oe_n[7:0]
+   229/676: $7$bitselwrite$pos$aalu_engine.v:414$524[31:0]$1139
+   230/676: $8\pins_oe_n[7:0]
+   231/676: $7$bitselwrite$pos$aalu_engine.v:414$523[31:0]$1128
+   232/676: $7\pins_oe_n[7:0]
+   233/676: $7$bitselwrite$pos$aalu_engine.v:414$522[31:0]$1117
+   234/676: $14\pins_out_n[7:0]
+   235/676: $7$bitselwrite$pos$aalu_engine.v:409$521[31:0]$1106
+   236/676: $13\pins_out_n[7:0]
+   237/676: $7$bitselwrite$pos$aalu_engine.v:409$520[31:0]$1095
+   238/676: $12\pins_out_n[7:0]
+   239/676: $7$bitselwrite$pos$aalu_engine.v:409$519[31:0]$1084
+   240/676: $11\pins_out_n[7:0]
+   241/676: $7$bitselwrite$pos$aalu_engine.v:409$518[31:0]$1073
+   242/676: $10\pins_out_n[7:0]
+   243/676: $7$bitselwrite$pos$aalu_engine.v:409$517[31:0]$1062
+   244/676: $9\pins_out_n[7:0]
+   245/676: $7$bitselwrite$pos$aalu_engine.v:409$516[31:0]$1051
+   246/676: $8\pins_out_n[7:0]
+   247/676: $7$bitselwrite$pos$aalu_engine.v:409$515[31:0]$1040
+   248/676: $7\pins_out_n[7:0]
+   249/676: $7$bitselwrite$pos$aalu_engine.v:409$514[31:0]$1029
+   250/676: $6\i[31:0]
+   251/676: $6$bitselwrite$pos$aalu_engine.v:409$521[31:0]$1019
+   252/676: $6\pins_out_n[7:0]
+   253/676: $6$bitselwrite$pos$aalu_engine.v:409$520[31:0]$1018
+   254/676: $6$bitselwrite$pos$aalu_engine.v:409$519[31:0]$1017
+   255/676: $6$bitselwrite$pos$aalu_engine.v:409$518[31:0]$1016
+   256/676: $6$bitselwrite$pos$aalu_engine.v:409$517[31:0]$1015
+   257/676: $6$bitselwrite$pos$aalu_engine.v:409$516[31:0]$1014
+   258/676: $6$bitselwrite$pos$aalu_engine.v:409$515[31:0]$1013
+   259/676: $6$bitselwrite$pos$aalu_engine.v:409$514[31:0]$1012
+   260/676: $6$bitselwrite$pos$aalu_engine.v:414$529[31:0]$1027
+   261/676: $6$bitselwrite$pos$aalu_engine.v:414$528[31:0]$1026
+   262/676: $6$bitselwrite$pos$aalu_engine.v:414$527[31:0]$1025
+   263/676: $6$bitselwrite$pos$aalu_engine.v:414$526[31:0]$1024
+   264/676: $6$bitselwrite$pos$aalu_engine.v:414$525[31:0]$1023
+   265/676: $6$bitselwrite$pos$aalu_engine.v:414$524[31:0]$1022
+   266/676: $6$bitselwrite$pos$aalu_engine.v:414$523[31:0]$1021
+   267/676: $6$bitselwrite$pos$aalu_engine.v:414$522[31:0]$1020
+   268/676: $6\jtarget[4:0]
+   269/676: $6\redirect[0:0]
+   270/676: $6\pins_oe_n[7:0]
+   271/676: $9\isr_cnt_n[4:0]
+   272/676: $6\exec_val[15:0]
+   273/676: $9\isr_n[15:0]
+   274/676: $7\y_n[15:0]
+   275/676: $7\x_n[15:0]
+   276/676: $12\line_n[0:0]
+   277/676: $10\crc_n[15:0]
+   278/676: $10\last_n[0:0]
+   279/676: $10\run_n[3:0]
+   280/676: $5\pins_out_n[7:0]
+   281/676: $5$bitselwrite$pos$aalu_engine.v:405$513[2:0]$988
+   282/676: $11\line_n[0:0]
+   283/676: $5\lvl[0:0]
+   284/676: $9\crc_n[15:0]
+   285/676: $9\last_n[0:0]
+   286/676: $9\run_n[3:0]
+   287/676: $6\b[0:0]
+   288/676: $5$bitselwrite$pos$aalu_engine.v:414$529[31:0]$1004
+   289/676: $5$bitselwrite$pos$aalu_engine.v:414$528[31:0]$1003
+   290/676: $5$bitselwrite$pos$aalu_engine.v:414$527[31:0]$1002
+   291/676: $5$bitselwrite$pos$aalu_engine.v:414$526[31:0]$1001
+   292/676: $5$bitselwrite$pos$aalu_engine.v:414$525[31:0]$1000
+   293/676: $5$bitselwrite$pos$aalu_engine.v:414$524[31:0]$999
+   294/676: $5$bitselwrite$pos$aalu_engine.v:414$523[31:0]$998
+   295/676: $5$bitselwrite$pos$aalu_engine.v:414$522[31:0]$997
+   296/676: $5$bitselwrite$pos$aalu_engine.v:409$521[31:0]$996
+   297/676: $5$bitselwrite$pos$aalu_engine.v:409$520[31:0]$995
+   298/676: $5$bitselwrite$pos$aalu_engine.v:409$519[31:0]$994
+   299/676: $5$bitselwrite$pos$aalu_engine.v:409$518[31:0]$993
+   300/676: $5$bitselwrite$pos$aalu_engine.v:409$517[31:0]$992
+   301/676: $5$bitselwrite$pos$aalu_engine.v:409$516[31:0]$991
+   302/676: $5$bitselwrite$pos$aalu_engine.v:409$515[31:0]$990
+   303/676: $5$bitselwrite$pos$aalu_engine.v:409$514[31:0]$989
+   304/676: $5\jtarget[4:0]
+   305/676: $5\redirect[0:0]
+   306/676: $5\pins_oe_n[7:0]
+   307/676: $8\isr_cnt_n[4:0]
+   308/676: $5\exec_val[15:0]
+   309/676: $8\isr_n[15:0]
+   310/676: $6\y_n[15:0]
+   311/676: $6\x_n[15:0]
+   312/676: $5\i[31:0]
+   313/676: $8\sh[15:0]
+   314/676: $5\data[15:0]
+   315/676: $5\lomask$func$aalu_engine.v:386$511.$result[15:0]$968
+   316/676: $5\lomask$func$aalu_engine.v:386$511.n[4:0]$969
+   317/676: $4$bitselwrite$pos$aalu_engine.v:414$529[31:0]$967
+   318/676: $4$bitselwrite$pos$aalu_engine.v:414$528[31:0]$966
+   319/676: $4$bitselwrite$pos$aalu_engine.v:414$527[31:0]$965
+   320/676: $4$bitselwrite$pos$aalu_engine.v:414$526[31:0]$964
+   321/676: $4$bitselwrite$pos$aalu_engine.v:414$525[31:0]$963
+   322/676: $4$bitselwrite$pos$aalu_engine.v:414$524[31:0]$962
+   323/676: $4$bitselwrite$pos$aalu_engine.v:414$523[31:0]$961
+   324/676: $4$bitselwrite$pos$aalu_engine.v:414$522[31:0]$960
+   325/676: $4$bitselwrite$pos$aalu_engine.v:409$521[31:0]$959
+   326/676: $4$bitselwrite$pos$aalu_engine.v:409$520[31:0]$958
+   327/676: $4$bitselwrite$pos$aalu_engine.v:409$519[31:0]$957
+   328/676: $4$bitselwrite$pos$aalu_engine.v:409$518[31:0]$956
+   329/676: $4$bitselwrite$pos$aalu_engine.v:409$517[31:0]$955
+   330/676: $4$bitselwrite$pos$aalu_engine.v:409$516[31:0]$954
+   331/676: $4$bitselwrite$pos$aalu_engine.v:409$515[31:0]$953
+   332/676: $4$bitselwrite$pos$aalu_engine.v:409$514[31:0]$952
+   333/676: $4$bitselwrite$pos$aalu_engine.v:405$513[2:0]$951
+   334/676: $4\lvl[0:0]
+   335/676: $4\jtarget[4:0]
+   336/676: $4\redirect[0:0]
+   337/676: $4\pins_oe_n[7:0]
+   338/676: $4\pins_out_n[7:0]
+   339/676: $7\isr_cnt_n[4:0]
+   340/676: $4\exec_val[15:0]
+   341/676: $7\isr_n[15:0]
+   342/676: $5\y_n[15:0]
+   343/676: $5\x_n[15:0]
+   344/676: $10\line_n[0:0]
+   345/676: $8\last_n[0:0]
+   346/676: $8\run_n[3:0]
+   347/676: $8\crc_n[15:0]
+   348/676: $4\i[31:0]
+   349/676: $5\b[0:0]
+   350/676: $4\osr_cnt_n[4:0]
+   351/676: $4\sat_add$func$aalu_engine.v:393$512.$result[4:0]$947
+   352/676: $4\sat_add$func$aalu_engine.v:393$512.sum[5:0]$950
+   353/676: $4\sat_add$func$aalu_engine.v:393$512.b[4:0]$949
+   354/676: $4\sat_add$func$aalu_engine.v:393$512.a[4:0]$948
+   355/676: $4\osr_n[15:0]
+   356/676: $4\lomask$func$aalu_engine.v:386$511.n[4:0]$946
+   357/676: $4\lomask$func$aalu_engine.v:386$511.$result[15:0]$945
+   358/676: $7\sh[15:0]
+   359/676: $4\data[15:0]
+   360/676: $8\stall[0:0]
+   361/676: $5\k[4:0]
+   362/676: $5\do_pop[0:0]
+   363/676: $7\src[15:0]
+   364/676: $4\k[4:0]
+   365/676: $7\stall[0:0]
+   366/676: $4\do_pop[0:0]
+   367/676: $6\src[15:0]
+   368/676: $9\line_n[0:0]
+   369/676: $3\pins_out_n[7:0]
+   370/676: $3$bitselwrite$pos$aalu_engine.v:377$510[2:0]$910
+   371/676: $8\line_n[0:0]
+   372/676: $3\lvl[0:0]
+   373/676: $7\last_n[0:0]
+   374/676: $7\run_n[3:0]
+   375/676: $4\sbit[0:0]
+   376/676: $3$bitselwrite$pos$aalu_engine.v:414$529[31:0]$933
+   377/676: $3$bitselwrite$pos$aalu_engine.v:414$528[31:0]$932
+   378/676: $3$bitselwrite$pos$aalu_engine.v:414$527[31:0]$931
+   379/676: $3$bitselwrite$pos$aalu_engine.v:414$526[31:0]$930
+   380/676: $3$bitselwrite$pos$aalu_engine.v:414$525[31:0]$929
+   381/676: $3$bitselwrite$pos$aalu_engine.v:414$524[31:0]$928
+   382/676: $3$bitselwrite$pos$aalu_engine.v:414$523[31:0]$927
+   383/676: $3$bitselwrite$pos$aalu_engine.v:414$522[31:0]$926
+   384/676: $3$bitselwrite$pos$aalu_engine.v:409$521[31:0]$925
+   385/676: $3$bitselwrite$pos$aalu_engine.v:409$520[31:0]$924
+   386/676: $3$bitselwrite$pos$aalu_engine.v:409$519[31:0]$923
+   387/676: $3$bitselwrite$pos$aalu_engine.v:409$518[31:0]$922
+   388/676: $3$bitselwrite$pos$aalu_engine.v:409$517[31:0]$921
+   389/676: $3$bitselwrite$pos$aalu_engine.v:409$516[31:0]$920
+   390/676: $3$bitselwrite$pos$aalu_engine.v:409$515[31:0]$919
+   391/676: $3$bitselwrite$pos$aalu_engine.v:409$514[31:0]$918
+   392/676: $3$bitselwrite$pos$aalu_engine.v:405$513[2:0]$917
+   393/676: $3\sat_add$func$aalu_engine.v:393$512.sum[5:0]$916
+   394/676: $3\sat_add$func$aalu_engine.v:393$512.b[4:0]$915
+   395/676: $3\sat_add$func$aalu_engine.v:393$512.a[4:0]$914
+   396/676: $3\sat_add$func$aalu_engine.v:393$512.$result[4:0]$913
+   397/676: $3\lomask$func$aalu_engine.v:386$511.n[4:0]$912
+   398/676: $3\lomask$func$aalu_engine.v:386$511.$result[15:0]$911
+   399/676: $3\k[4:0]
+   400/676: $6\sh[15:0]
+   401/676: $3\data[15:0]
+   402/676: $3\jtarget[4:0]
+   403/676: $3\redirect[0:0]
+   404/676: $6\stall[0:0]
+   405/676: $3\do_pop[0:0]
+   406/676: $3\pins_oe_n[7:0]
+   407/676: $3\osr_cnt_n[4:0]
+   408/676: $6\isr_cnt_n[4:0]
+   409/676: $3\exec_val[15:0]
+   410/676: $3\osr_n[15:0]
+   411/676: $6\isr_n[15:0]
+   412/676: $4\y_n[15:0]
+   413/676: $4\x_n[15:0]
+   414/676: $7\crc_n[15:0]
+   415/676: $5\src[15:0]
+   416/676: $3\i[31:0]
+   417/676: $4\b[0:0]
+   418/676: $7\line_n[0:0]
+   419/676: $6\crc_n[15:0]
+   420/676: $6\last_n[0:0]
+   421/676: $6\run_n[3:0]
+   422/676: $6\line_n[0:0]
+   423/676: $5\crc_n[15:0]
+   424/676: $5\last_n[0:0]
+   425/676: $5\run_n[3:0]
+   426/676: $5\stamp_rd[0:0]
+   427/676: $5\isr_cnt_n[4:0]
+   428/676: $5\isr_n[15:0]
+   429/676: $5\push_val[15:0]
+   430/676: $5\do_push[0:0]
+   431/676: $5\stall[0:0]
+   432/676: $4\push_val[15:0]
+   433/676: $4\stamp_rd[0:0]
+   434/676: $4\do_push[0:0]
+   435/676: $4\isr_cnt_n[4:0]
+   436/676: $4\isr_n[15:0]
+   437/676: $5\line_n[0:0]
+   438/676: $4\last_n[0:0]
+   439/676: $4\run_n[3:0]
+   440/676: $4\crc_n[15:0]
+   441/676: $5\sh[15:0]
+   442/676: $4\sh[15:0]
+   443/676: $4\src[15:0]
+   444/676: $4\line_n[0:0]
+   445/676: $4\err_n[0:0]
+   446/676: $3\line_n[0:0]
+   447/676: $3\last_n[0:0]
+   448/676: $3\run_n[3:0]
+   449/676: $3\err_n[0:0]
+   450/676: $3\sbit[0:0]
+   451/676: $3\sat_add$func$aalu_engine.v:342$509.sum[5:0]$883
+   452/676: $3\sat_add$func$aalu_engine.v:342$509.b[4:0]$882
+   453/676: $3\sat_add$func$aalu_engine.v:342$509.a[4:0]$881
+   454/676: $3\sat_add$func$aalu_engine.v:342$509.$result[4:0]$880
+   455/676: $3\lomask$func$aalu_engine.v:341$508.n[4:0]$879
+   456/676: $3\lomask$func$aalu_engine.v:341$508.$result[15:0]$878
+   457/676: $3\cnt_new[4:0]
+   458/676: $3\sh[15:0]
+   459/676: $4\stall[0:0]
+   460/676: $3\push_val[15:0]
+   461/676: $3\stamp_rd[0:0]
+   462/676: $3\do_push[0:0]
+   463/676: $3\isr_cnt_n[4:0]
+   464/676: $3\isr_n[15:0]
+   465/676: $3\crc_n[15:0]
+   466/676: $3\src[15:0]
+   467/676: $3\b[0:0]
+   468/676: $3\r[0:0]
+   469/676: $4\irq_clr[7:0]
+   470/676: $4$bitselwrite$pos$aalu_engine.v:310$507[2:0]$867
+   471/676: $3\stall[0:0]
+   472/676: $3$bitselwrite$pos$aalu_engine.v:310$507[2:0]$858
+   473/676: $3\irq_clr[7:0]
+   474/676: $3\jump[0:0]
+   475/676: $3\y_n[15:0]
+   476/676: $3\x_n[15:0]
+   477/676: $2\jump[0:0]
+   478/676: $2\y_n[15:0]
+   479/676: $2\x_n[15:0]
+   480/676: $2$bitselwrite$pos$aalu_engine.v:492$550[31:0]$849
+   481/676: $2$bitselwrite$pos$aalu_engine.v:492$549[31:0]$848
+   482/676: $2$bitselwrite$pos$aalu_engine.v:492$548[31:0]$847
+   483/676: $2$bitselwrite$pos$aalu_engine.v:492$547[31:0]$846
+   484/676: $2$bitselwrite$pos$aalu_engine.v:492$546[31:0]$845
+   485/676: $2$bitselwrite$pos$aalu_engine.v:488$545[31:0]$844
+   486/676: $2$bitselwrite$pos$aalu_engine.v:488$544[31:0]$843
+   487/676: $2$bitselwrite$pos$aalu_engine.v:488$543[31:0]$842
+   488/676: $2$bitselwrite$pos$aalu_engine.v:488$542[31:0]$841
+   489/676: $2$bitselwrite$pos$aalu_engine.v:488$541[31:0]$840
+   490/676: $2$bitselwrite$pos$aalu_engine.v:477$540[2:0]$839
+   491/676: $2$bitselwrite$pos$aalu_engine.v:475$539[2:0]$838
+   492/676: $2$bitselwrite$pos$aalu_engine.v:463$538[31:0]$837
+   493/676: $2$bitselwrite$pos$aalu_engine.v:463$537[31:0]$836
+   494/676: $2$bitselwrite$pos$aalu_engine.v:463$536[31:0]$835
+   495/676: $2$bitselwrite$pos$aalu_engine.v:463$535[31:0]$834
+   496/676: $2$bitselwrite$pos$aalu_engine.v:463$534[31:0]$833
+   497/676: $2$bitselwrite$pos$aalu_engine.v:463$533[31:0]$832
+   498/676: $2$bitselwrite$pos$aalu_engine.v:463$532[31:0]$831
+   499/676: $2$bitselwrite$pos$aalu_engine.v:463$531[31:0]$830
+   500/676: $2\bitrev$func$aalu_engine.v:458$530.k[31:0]$829
+   501/676: $2\bitrev$func$aalu_engine.v:458$530.res[15:0]$828
+   502/676: $2\bitrev$func$aalu_engine.v:458$530.v[15:0]$827
+   503/676: $2\bitrev$func$aalu_engine.v:458$530.$result[15:0]$826
+   504/676: $2$bitselwrite$pos$aalu_engine.v:414$529[31:0]$825
+   505/676: $2$bitselwrite$pos$aalu_engine.v:414$528[31:0]$824
+   506/676: $2$bitselwrite$pos$aalu_engine.v:414$527[31:0]$823
+   507/676: $2$bitselwrite$pos$aalu_engine.v:414$526[31:0]$822
+   508/676: $2$bitselwrite$pos$aalu_engine.v:414$525[31:0]$821
+   509/676: $2$bitselwrite$pos$aalu_engine.v:414$524[31:0]$820
+   510/676: $2$bitselwrite$pos$aalu_engine.v:414$523[31:0]$819
+   511/676: $2$bitselwrite$pos$aalu_engine.v:414$522[31:0]$818
+   512/676: $2$bitselwrite$pos$aalu_engine.v:409$521[31:0]$817
+   513/676: $2$bitselwrite$pos$aalu_engine.v:409$520[31:0]$816
+   514/676: $2$bitselwrite$pos$aalu_engine.v:409$519[31:0]$815
+   515/676: $2$bitselwrite$pos$aalu_engine.v:409$518[31:0]$814
+   516/676: $2$bitselwrite$pos$aalu_engine.v:409$517[31:0]$813
+   517/676: $2$bitselwrite$pos$aalu_engine.v:409$516[31:0]$812
+   518/676: $2$bitselwrite$pos$aalu_engine.v:409$515[31:0]$811
+   519/676: $2$bitselwrite$pos$aalu_engine.v:409$514[31:0]$810
+   520/676: $2$bitselwrite$pos$aalu_engine.v:405$513[2:0]$809
+   521/676: $2\sat_add$func$aalu_engine.v:393$512.sum[5:0]$808
+   522/676: $2\sat_add$func$aalu_engine.v:393$512.b[4:0]$807
+   523/676: $2\sat_add$func$aalu_engine.v:393$512.a[4:0]$806
+   524/676: $2\sat_add$func$aalu_engine.v:393$512.$result[4:0]$805
+   525/676: $2\lomask$func$aalu_engine.v:386$511.n[4:0]$804
+   526/676: $2\lomask$func$aalu_engine.v:386$511.$result[15:0]$803
+   527/676: $2$bitselwrite$pos$aalu_engine.v:377$510[2:0]$802
+   528/676: $2\sat_add$func$aalu_engine.v:342$509.sum[5:0]$801
+   529/676: $2\sat_add$func$aalu_engine.v:342$509.b[4:0]$800
+   530/676: $2\sat_add$func$aalu_engine.v:342$509.a[4:0]$799
+   531/676: $2\sat_add$func$aalu_engine.v:342$509.$result[4:0]$798
+   532/676: $2\lomask$func$aalu_engine.v:341$508.n[4:0]$797
+   533/676: $2\lomask$func$aalu_engine.v:341$508.$result[15:0]$796
+   534/676: $2$bitselwrite$pos$aalu_engine.v:310$507[2:0]$795
+   535/676: $2\sbit[0:0]
+   536/676: $2\lvl[0:0]
+   537/676: $2\r[0:0]
+   538/676: $2\cnt_new[4:0]
+   539/676: $2\k[4:0]
+   540/676: $2\sh[15:0]
+   541/676: $2\data[15:0]
+   542/676: $2\jtarget[4:0]
+   543/676: $2\redirect[0:0]
+   544/676: $2\stall[0:0]
+   545/676: $2\push_val[15:0]
+   546/676: $2\stamp_rd[0:0]
+   547/676: $2\do_pop[0:0]
+   548/676: $2\do_push[0:0]
+   549/676: $2\pins_oe_n[7:0]
+   550/676: $2\pins_out_n[7:0]
+   551/676: $2\irq_hold_n[0:0]
+   552/676: $2\osr_cnt_n[4:0]
+   553/676: $2\isr_cnt_n[4:0]
+   554/676: $2\exec_val[15:0]
+   555/676: $2\osr_n[15:0]
+   556/676: $2\isr_n[15:0]
+   557/676: $2\irq_clr[7:0]
+   558/676: $2\irq_set[7:0]
+   559/676: $2\line_n[0:0]
+   560/676: $2\err_n[0:0]
+   561/676: $2\last_n[0:0]
+   562/676: $2\run_n[3:0]
+   563/676: $2\line_en_n[0:0]
+   564/676: $2\stuff_en_n[0:0]
+   565/676: $2\crc_en_n[0:0]
+   566/676: $2\crc_n[15:0]
+   567/676: $2\src[15:0]
+   568/676: $2\i[31:0]
+   569/676: $2\b[0:0]
+   570/676: $1\exec_pend_n[0:0]
+   571/676: $1\delay_n[4:0]
+   572/676: $1\exec_load[0:0]
+   573/676: $1\complete[0:0]
+   574/676: $1$bitselwrite$pos$aalu_engine.v:508$560[31:0]$794
+   575/676: $1$bitselwrite$pos$aalu_engine.v:507$559[31:0]$793
+   576/676: $1$bitselwrite$pos$aalu_engine.v:508$558[31:0]$792
+   577/676: $1$bitselwrite$pos$aalu_engine.v:507$557[31:0]$791
+   578/676: $1$bitselwrite$pos$aalu_engine.v:508$556[31:0]$790
+   579/676: $1$bitselwrite$pos$aalu_engine.v:507$555[31:0]$789
+   580/676: $1$bitselwrite$pos$aalu_engine.v:508$554[31:0]$788
+   581/676: $1$bitselwrite$pos$aalu_engine.v:507$553[31:0]$787
+   582/676: $1$bitselwrite$pos$aalu_engine.v:508$552[31:0]$786
+   583/676: $1$bitselwrite$pos$aalu_engine.v:507$551[31:0]$785
+   584/676: $1\pins_oe_n[7:0]
+   585/676: $1\pins_out_n[7:0]
+   586/676: $1\i[31:0]
+   587/676: $1$bitselwrite$pos$aalu_engine.v:492$550[31:0]$784
+   588/676: $1$bitselwrite$pos$aalu_engine.v:492$549[31:0]$783
+   589/676: $1$bitselwrite$pos$aalu_engine.v:492$548[31:0]$782
+   590/676: $1$bitselwrite$pos$aalu_engine.v:492$547[31:0]$781
+   591/676: $1$bitselwrite$pos$aalu_engine.v:492$546[31:0]$780
+   592/676: $1$bitselwrite$pos$aalu_engine.v:488$545[31:0]$779
+   593/676: $1$bitselwrite$pos$aalu_engine.v:488$544[31:0]$778
+   594/676: $1$bitselwrite$pos$aalu_engine.v:488$543[31:0]$777
+   595/676: $1$bitselwrite$pos$aalu_engine.v:488$542[31:0]$776
+   596/676: $1$bitselwrite$pos$aalu_engine.v:488$541[31:0]$775
+   597/676: $1$bitselwrite$pos$aalu_engine.v:477$540[2:0]$774
+   598/676: $1$bitselwrite$pos$aalu_engine.v:475$539[2:0]$773
+   599/676: $1$bitselwrite$pos$aalu_engine.v:463$538[31:0]$772
+   600/676: $1$bitselwrite$pos$aalu_engine.v:463$537[31:0]$771
+   601/676: $1$bitselwrite$pos$aalu_engine.v:463$536[31:0]$770
+   602/676: $1$bitselwrite$pos$aalu_engine.v:463$535[31:0]$769
+   603/676: $1$bitselwrite$pos$aalu_engine.v:463$534[31:0]$768
+   604/676: $1$bitselwrite$pos$aalu_engine.v:463$533[31:0]$767
+   605/676: $1$bitselwrite$pos$aalu_engine.v:463$532[31:0]$766
+   606/676: $1$bitselwrite$pos$aalu_engine.v:463$531[31:0]$765
+   607/676: $1\bitrev$func$aalu_engine.v:458$530.k[31:0]$764
+   608/676: $1\bitrev$func$aalu_engine.v:458$530.res[15:0]$763
+   609/676: $1\bitrev$func$aalu_engine.v:458$530.v[15:0]$762
+   610/676: $1\bitrev$func$aalu_engine.v:458$530.$result[15:0]$761
+   611/676: $1$bitselwrite$pos$aalu_engine.v:414$529[31:0]$760
+   612/676: $1$bitselwrite$pos$aalu_engine.v:414$528[31:0]$759
+   613/676: $1$bitselwrite$pos$aalu_engine.v:414$527[31:0]$758
+   614/676: $1$bitselwrite$pos$aalu_engine.v:414$526[31:0]$757
+   615/676: $1$bitselwrite$pos$aalu_engine.v:414$525[31:0]$756
+   616/676: $1$bitselwrite$pos$aalu_engine.v:414$524[31:0]$755
+   617/676: $1$bitselwrite$pos$aalu_engine.v:414$523[31:0]$754
+   618/676: $1$bitselwrite$pos$aalu_engine.v:414$522[31:0]$753
+   619/676: $1$bitselwrite$pos$aalu_engine.v:409$521[31:0]$752
+   620/676: $1$bitselwrite$pos$aalu_engine.v:409$520[31:0]$751
+   621/676: $1$bitselwrite$pos$aalu_engine.v:409$519[31:0]$750
+   622/676: $1$bitselwrite$pos$aalu_engine.v:409$518[31:0]$749
+   623/676: $1$bitselwrite$pos$aalu_engine.v:409$517[31:0]$748
+   624/676: $1$bitselwrite$pos$aalu_engine.v:409$516[31:0]$747
+   625/676: $1$bitselwrite$pos$aalu_engine.v:409$515[31:0]$746
+   626/676: $1$bitselwrite$pos$aalu_engine.v:409$514[31:0]$745
+   627/676: $1$bitselwrite$pos$aalu_engine.v:405$513[2:0]$744
+   628/676: $1\sat_add$func$aalu_engine.v:393$512.sum[5:0]$743
+   629/676: $1\sat_add$func$aalu_engine.v:393$512.b[4:0]$742
+   630/676: $1\sat_add$func$aalu_engine.v:393$512.a[4:0]$741
+   631/676: $1\sat_add$func$aalu_engine.v:393$512.$result[4:0]$740
+   632/676: $1\lomask$func$aalu_engine.v:386$511.n[4:0]$739
+   633/676: $1\lomask$func$aalu_engine.v:386$511.$result[15:0]$738
+   634/676: $1$bitselwrite$pos$aalu_engine.v:377$510[2:0]$737
+   635/676: $1\sat_add$func$aalu_engine.v:342$509.sum[5:0]$736
+   636/676: $1\sat_add$func$aalu_engine.v:342$509.b[4:0]$735
+   637/676: $1\sat_add$func$aalu_engine.v:342$509.a[4:0]$734
+   638/676: $1\sat_add$func$aalu_engine.v:342$509.$result[4:0]$733
+   639/676: $1\lomask$func$aalu_engine.v:341$508.n[4:0]$732
+   640/676: $1\lomask$func$aalu_engine.v:341$508.$result[15:0]$731
+   641/676: $1$bitselwrite$pos$aalu_engine.v:310$507[2:0]$730
+   642/676: $1\sbit[0:0]
+   643/676: $1\lvl[0:0]
+   644/676: $1\r[0:0]
+   645/676: $1\cnt_new[4:0]
+   646/676: $1\k[4:0]
+   647/676: $1\sh[15:0]
+   648/676: $1\data[15:0]
+   649/676: $1\jtarget[4:0]
+   650/676: $1\redirect[0:0]
+   651/676: $1\jump[0:0]
+   652/676: $1\stall[0:0]
+   653/676: $1\push_val[15:0]
+   654/676: $1\stamp_rd[0:0]
+   655/676: $1\do_pop[0:0]
+   656/676: $1\do_push[0:0]
+   657/676: $1\irq_hold_n[0:0]
+   658/676: $1\osr_cnt_n[4:0]
+   659/676: $1\isr_cnt_n[4:0]
+   660/676: $1\exec_val[15:0]
+   661/676: $1\osr_n[15:0]
+   662/676: $1\isr_n[15:0]
+   663/676: $1\y_n[15:0]
+   664/676: $1\x_n[15:0]
+   665/676: $1\irq_clr[7:0]
+   666/676: $1\irq_set[7:0]
+   667/676: $1\line_n[0:0]
+   668/676: $1\err_n[0:0]
+   669/676: $1\last_n[0:0]
+   670/676: $1\run_n[3:0]
+   671/676: $1\line_en_n[0:0]
+   672/676: $1\stuff_en_n[0:0]
+   673/676: $1\crc_en_n[0:0]
+   674/676: $1\crc_n[15:0]
+   675/676: $1\src[15:0]
+   676/676: $1\b[0:0]
+Creating decoders for process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:48$proc$2255'.
+Creating decoders for process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:56$proc$2200'.
+     1/11: $aalu_toolkit.v:66$cover$2251_EN
+     2/11: $aalu_toolkit.v:66$cover$2248_EN
+     3/11: $aalu_toolkit.v:66$cover$2247_EN
+     4/11: $aalu_toolkit.v:65$assert$2240_EN
+     5/11: $aalu_toolkit.v:64$assert$2237_EN
+     6/11: $aalu_toolkit.v:63$assert$2232_EN
+     7/11: $aalu_toolkit.v:62$assert$2228_EN
+     8/11: $aalu_toolkit.v:62$assert$2226_EN
+     9/11: $aalu_toolkit.v:61$assert$2209_EN
+    10/11: $aalu_toolkit.v:61$assert$2207_EN
+    11/11: $aalu_toolkit.v:58$assume$2204_EN
+Creating decoders for process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:51$proc$2119'.
+     1/16: $16\f_crc[15:15]
+     2/16: $15\f_crc[14:14]
+     3/16: $14\f_crc[13:13]
+     4/16: $13\f_crc[12:12]
+     5/16: $12\f_crc[11:11]
+     6/16: $11\f_crc[10:10]
+     7/16: $10\f_crc[9:9]
+     8/16: $9\f_crc[8:8]
+     9/16: $8\f_crc[7:7]
+    10/16: $7\f_crc[6:6]
+    11/16: $6\f_crc[5:5]
+    12/16: $5\f_crc[4:4]
+    13/16: $4\f_crc[3:3]
+    14/16: $3\f_crc[2:2]
+    15/16: $2\f_crc[1:1]
+    16/16: $1\f_crc[0:0]
+Creating decoders for process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+     1/8: $0\line_st[0:0]
+     2/8: $0\stuff_err[0:0]
+     3/8: $0\last_bit[0:0]
+     4/8: $0\run[3:0]
+     5/8: $0\line_en[0:0]
+     6/8: $0\stuff_en[0:0]
+     7/8: $0\crc_en[0:0]
+     8/8: $0\crc[15:0]
+Creating decoders for process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:27$proc$2070'.
+Creating decoders for process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+     1/10: $aalu_edge.v:44$cover$2053_EN
+     2/10: $aalu_edge.v:44$cover$2052_EN
+     3/10: $aalu_edge.v:42$assert$2049_EN
+     4/10: $aalu_edge.v:40$assert$2044_EN
+     5/10: $aalu_edge.v:39$assert$2042_EN
+     6/10: $aalu_edge.v:37$assert$2040_EN
+     7/10: $aalu_edge.v:36$assert$2037_EN
+     8/10: $aalu_edge.v:34$assert$2035_EN
+     9/10: $aalu_edge.v:32$assert$2027_EN
+    10/10: $aalu_edge.v:30$assume$2026_EN
+Creating decoders for process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:14$proc$2012'.
+     1/4: $0\prev[0:0]
+     2/4: $0\counter[15:0]
+     3/4: $0\flag[0:0]
+     4/4: $0\stamp[15:0]
+Creating decoders for process `\aalu_clkdiv.$aalu_clkdiv.v:27$proc$230'.
+Creating decoders for process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+     1/11: $aalu_clkdiv.v:38$cover$222_EN
+     2/11: $aalu_clkdiv.v:38$cover$219_EN
+     3/11: $aalu_clkdiv.v:37$assert$217_EN
+     4/11: $aalu_clkdiv.v:36$assert$211_EN
+     5/11: $aalu_clkdiv.v:36$assert$208_EN
+     6/11: $aalu_clkdiv.v:35$assert$204_EN
+     7/11: $aalu_clkdiv.v:35$assert$202_EN
+     8/11: $aalu_clkdiv.v:34$assert$200_EN
+     9/11: $aalu_clkdiv.v:34$assert$198_EN
+    10/11: $aalu_clkdiv.v:33$assert$194_EN
+    11/11: $aalu_clkdiv.v:30$assume$190_EN
+Creating decoders for process `\aalu_clkdiv.$aalu_clkdiv.v:20$proc$173'.
+Creating decoders for process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:34$proc$1988'.
+Creating decoders for process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+     1/32: $2$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1979
+     2/32: $2$memwr$\f_queue$aalu_fifo.v:56$1859_DATA[15:0]$1978
+     3/32: $2$memwr$\f_queue$aalu_fifo.v:56$1859_ADDR[2:0]$1977
+     4/32: $2\f_i[31:0]
+     5/32: $2$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1971
+     6/32: $2$memwr$\f_queue$aalu_fifo.v:55$1858_DATA[15:0]$1970
+     7/32: $2$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1969
+     8/32: $2$memwr$\f_queue$aalu_fifo.v:55$1857_DATA[15:0]$1968
+     9/32: $2$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1967
+    10/32: $2$memwr$\f_queue$aalu_fifo.v:55$1856_DATA[15:0]$1966
+    11/32: $1$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1963
+    12/32: $1$memwr$\f_queue$aalu_fifo.v:56$1859_DATA[15:0]$1962
+    13/32: $1$memwr$\f_queue$aalu_fifo.v:56$1859_ADDR[2:0]$1961
+    14/32: $1$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1960
+    15/32: $1$memwr$\f_queue$aalu_fifo.v:55$1858_DATA[15:0]$1959
+    16/32: $1$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1958
+    17/32: $1$memwr$\f_queue$aalu_fifo.v:55$1857_DATA[15:0]$1957
+    18/32: $1$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1956
+    19/32: $1$memwr$\f_queue$aalu_fifo.v:55$1856_DATA[15:0]$1955
+    20/32: $1\f_i[31:0]
+    21/32: $aalu_fifo.v:52$cover$1942_EN
+    22/32: $aalu_fifo.v:51$cover$1940_EN
+    23/32: $aalu_fifo.v:51$cover$1939_EN
+    24/32: $aalu_fifo.v:49$assert$1937_EN
+    25/32: $aalu_fifo.v:48$assert$1934_EN
+    26/32: $aalu_fifo.v:47$assert$1931_EN
+    27/32: $aalu_fifo.v:45$assert$1929_EN
+    28/32: $aalu_fifo.v:44$assert$1926_EN
+    29/32: $aalu_fifo.v:43$assert$1924_EN
+    30/32: $aalu_fifo.v:42$assert$1920_EN
+    31/32: $aalu_fifo.v:41$assert$1918_EN
+    32/32: $aalu_fifo.v:39$assume$1917_EN
+Creating decoders for process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+     1/17: $2\next_ptr$func$aalu_fifo.v:24$1847.$result[1:0]$1892
+     2/17: $2\next_ptr$func$aalu_fifo.v:24$1847.ptr[1:0]$1893
+     3/17: $2\next_ptr$func$aalu_fifo.v:23$1846.$result[1:0]$1884
+     4/17: $2\next_ptr$func$aalu_fifo.v:23$1846.ptr[1:0]$1885
+     5/17: $2$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1888
+     6/17: $2$memwr$\mem$aalu_fifo.v:23$1855_DATA[15:0]$1887
+     7/17: $2$memwr$\mem$aalu_fifo.v:23$1855_ADDR[1:0]$1886
+     8/17: $1$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1883
+     9/17: $1$memwr$\mem$aalu_fifo.v:23$1855_DATA[15:0]$1882
+    10/17: $1$memwr$\mem$aalu_fifo.v:23$1855_ADDR[1:0]$1881
+    11/17: $1\next_ptr$func$aalu_fifo.v:24$1847.ptr[1:0]$1880
+    12/17: $1\next_ptr$func$aalu_fifo.v:24$1847.$result[1:0]$1879
+    13/17: $1\next_ptr$func$aalu_fifo.v:23$1846.ptr[1:0]$1878
+    14/17: $1\next_ptr$func$aalu_fifo.v:23$1846.$result[1:0]$1877
+    15/17: $0\wr[1:0]
+    16/17: $0\rd[1:0]
+    17/17: $0\level[2:0]
+
+6.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\aalu_engine.\rotr8$func$aalu_engine.v:182$506.$result' from process `\aalu_engine.$aalu_engine.v:182$proc$1796'.
+No latch inferred for signal `\aalu_engine.\b' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\src' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\crc_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\crc_en_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\stuff_en_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\line_en_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\run_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\last_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\err_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\line_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\irq_set' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\irq_clr' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\pc_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\pc_reg_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\refetch_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\x_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\y_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\isr_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\osr_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\exec_val' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\exec_load' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\isr_cnt_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\osr_cnt_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\delay_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\exec_pend_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\irq_hold_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\pins_out_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\pins_oe_n' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\do_push' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\do_pop' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\stamp_rd' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\push_val' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\stall' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\jump' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\redirect' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\complete' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\jtarget' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\data' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\sh' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\k' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\cnt_new' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\r' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\lvl' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `\aalu_engine.\sbit' from process `\aalu_engine.$aalu_engine.v:269$proc$660'.
+No latch inferred for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\f_j' from process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:51$proc$2119'.
+No latch inferred for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\f_crc' from process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:51$proc$2119'.
+
+6.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\aalu_engine.\f_valid' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11652' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:613$561$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11653' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:617$562$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11654' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:618$563$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11655' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:618$564$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11656' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:618$565$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11657' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:619$566$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11658' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:620$567$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11659' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:621$568$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11660' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:621$569$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11661' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:622$570$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11662' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:622$571$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11663' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:622$572$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11664' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:622$573$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11665' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:622$574$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11666' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:622$575$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11667' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:622$576$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11668' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:623$577$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11669' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:623$578$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11670' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:624$579$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11671' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:624$580$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11672' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:625$581$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11673' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:625$582$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11674' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:626$583$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11675' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:626$584$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11676' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:627$585$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11677' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:627$586$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11678' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:627$587$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11679' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:627$588$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11680' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:627$589$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11681' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:628$590$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11682' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:628$591$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11683' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:628$592$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11684' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:628$593$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11685' with positive edge clock.
+Creating register for signal `\aalu_engine.$past$aalu_engine.v:628$594$0' using process `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+  created $dff cell `$procdff$11686' with positive edge clock.
+Creating register for signal `\aalu_engine.\y' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11687' with positive edge clock.
+Creating register for signal `\aalu_engine.\pins_out' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11688' with positive edge clock.
+Creating register for signal `\aalu_engine.\pins_oe' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11689' with positive edge clock.
+Creating register for signal `\aalu_engine.\pc' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11690' with positive edge clock.
+Creating register for signal `\aalu_engine.\ir' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11691' with positive edge clock.
+Creating register for signal `\aalu_engine.\refetch' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11692' with positive edge clock.
+Creating register for signal `\aalu_engine.\x' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11693' with positive edge clock.
+Creating register for signal `\aalu_engine.\isr' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11694' with positive edge clock.
+Creating register for signal `\aalu_engine.\osr' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11695' with positive edge clock.
+Creating register for signal `\aalu_engine.\isr_cnt' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11696' with positive edge clock.
+Creating register for signal `\aalu_engine.\osr_cnt' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11697' with positive edge clock.
+Creating register for signal `\aalu_engine.\delay_cnt' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11698' with positive edge clock.
+Creating register for signal `\aalu_engine.\exec_pend' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11699' with positive edge clock.
+Creating register for signal `\aalu_engine.\irq_hold' using process `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+  created $dff cell `$procdff$11700' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\f_valid' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:56$proc$2200'.
+  created $dff cell `$procdff$11701' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_toolkit.v:61$2071$0' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:56$proc$2200'.
+  created $dff cell `$procdff$11702' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_toolkit.v:61$2072$0' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:56$proc$2200'.
+  created $dff cell `$procdff$11703' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\crc' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+  created $dff cell `$procdff$11704' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\crc_en' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+  created $dff cell `$procdff$11705' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\stuff_en' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+  created $dff cell `$procdff$11706' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\line_en' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+  created $dff cell `$procdff$11707' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\run' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+  created $dff cell `$procdff$11708' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\last_bit' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+  created $dff cell `$procdff$11709' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\stuff_err' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+  created $dff cell `$procdff$11710' with positive edge clock.
+Creating register for signal `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.\line_st' using process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+  created $dff cell `$procdff$11711' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.\f_valid' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11712' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_edge.v:32$1989$0' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11713' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_edge.v:34$1990$0' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11714' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_edge.v:35$1991$0' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11715' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_edge.v:36$1992$0' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11716' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_edge.v:37$1993$0' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11717' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_edge.v:39$1994$0' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11718' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_edge.v:40$1995$0' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11719' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_edge.v:40$1996$0' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11720' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_edge.v:42$1997$0' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11721' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$past$aalu_edge.v:42$1998$0' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+  created $dff cell `$procdff$11722' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.\stamp' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:14$proc$2012'.
+  created $dff cell `$procdff$11723' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.\flag' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:14$proc$2012'.
+  created $dff cell `$procdff$11724' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.\counter' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:14$proc$2012'.
+  created $dff cell `$procdff$11725' with positive edge clock.
+Creating register for signal `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.\prev' using process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:14$proc$2012'.
+  created $dff cell `$procdff$11726' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.\f_valid' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11727' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:33$145$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11728' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:34$146$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11729' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:34$147$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11730' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:34$148$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11731' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:35$149$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11732' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:35$150$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11733' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:35$151$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11734' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:36$152$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11735' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:36$153$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11736' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:37$154$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11737' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:37$155$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11738' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.$past$aalu_clkdiv.v:37$156$0' using process `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+  created $dff cell `$procdff$11739' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.\count' using process `\aalu_clkdiv.$aalu_clkdiv.v:20$proc$173'.
+  created $dff cell `$procdff$11740' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.\acc' using process `\aalu_clkdiv.$aalu_clkdiv.v:20$proc$173'.
+  created $dff cell `$procdff$11741' with positive edge clock.
+Creating register for signal `\aalu_clkdiv.\tick_ge' using process `\aalu_clkdiv.$aalu_clkdiv.v:20$proc$173'.
+  created $dff cell `$procdff$11742' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.\f_valid' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11743' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.\f_i' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11744' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$past$aalu_fifo.v:45$1848$0' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11745' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$past$aalu_fifo.v:46$1849$0' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11746' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$past$aalu_fifo.v:46$1850$0' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11747' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$past$aalu_fifo.v:47$1851$0' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11748' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$past$aalu_fifo.v:48$1852$0' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11749' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$past$aalu_fifo.v:49$1853$0' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11750' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$past$aalu_fifo.v:51$1854$0' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11751' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\f_queue$aalu_fifo.v:55$1856_DATA' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11752' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\f_queue$aalu_fifo.v:55$1856_EN' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11753' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\f_queue$aalu_fifo.v:55$1857_DATA' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11754' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\f_queue$aalu_fifo.v:55$1857_EN' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11755' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\f_queue$aalu_fifo.v:55$1858_DATA' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11756' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\f_queue$aalu_fifo.v:55$1858_EN' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11757' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\f_queue$aalu_fifo.v:56$1859_ADDR' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11758' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\f_queue$aalu_fifo.v:56$1859_DATA' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11759' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\f_queue$aalu_fifo.v:56$1859_EN' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+  created $dff cell `$procdff$11760' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.\level' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+  created $dff cell `$procdff$11761' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.\rd' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+  created $dff cell `$procdff$11762' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.\wr' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+  created $dff cell `$procdff$11763' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.\next_ptr$func$aalu_fifo.v:23$1846.$result' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+  created $dff cell `$procdff$11764' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.\next_ptr$func$aalu_fifo.v:23$1846.ptr' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+  created $dff cell `$procdff$11765' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.\next_ptr$func$aalu_fifo.v:24$1847.$result' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+  created $dff cell `$procdff$11766' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.\next_ptr$func$aalu_fifo.v:24$1847.ptr' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+  created $dff cell `$procdff$11767' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\mem$aalu_fifo.v:23$1855_ADDR' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+  created $dff cell `$procdff$11768' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\mem$aalu_fifo.v:23$1855_DATA' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+  created $dff cell `$procdff$11769' with positive edge clock.
+Creating register for signal `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$memwr$\mem$aalu_fifo.v:23$1855_EN' using process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+  created $dff cell `$procdff$11770' with positive edge clock.
+
+6.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+6.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `aalu_engine.$aalu_engine.v:602$proc$1845'.
+Found and cleaned up 1 empty switch in `\aalu_engine.$aalu_engine.v:637$proc$1840'.
+Removing empty process `aalu_engine.$aalu_engine.v:637$proc$1840'.
+Found and cleaned up 1 empty switch in `\aalu_engine.$aalu_engine.v:637$proc$1835'.
+Removing empty process `aalu_engine.$aalu_engine.v:637$proc$1835'.
+Found and cleaned up 1 empty switch in `\aalu_engine.$aalu_engine.v:637$proc$1830'.
+Removing empty process `aalu_engine.$aalu_engine.v:637$proc$1830'.
+Found and cleaned up 1 empty switch in `\aalu_engine.$aalu_engine.v:637$proc$1825'.
+Removing empty process `aalu_engine.$aalu_engine.v:637$proc$1825'.
+Found and cleaned up 1 empty switch in `\aalu_engine.$aalu_engine.v:637$proc$1820'.
+Removing empty process `aalu_engine.$aalu_engine.v:637$proc$1820'.
+Found and cleaned up 1 empty switch in `\aalu_engine.$aalu_engine.v:637$proc$1815'.
+Removing empty process `aalu_engine.$aalu_engine.v:637$proc$1815'.
+Found and cleaned up 1 empty switch in `\aalu_engine.$aalu_engine.v:637$proc$1810'.
+Removing empty process `aalu_engine.$aalu_engine.v:637$proc$1810'.
+Found and cleaned up 1 empty switch in `\aalu_engine.$aalu_engine.v:637$proc$1805'.
+Removing empty process `aalu_engine.$aalu_engine.v:637$proc$1805'.
+Removing empty process `aalu_engine.$aalu_engine.v:182$proc$1796'.
+Found and cleaned up 17 empty switches in `\aalu_engine.$aalu_engine.v:603$proc$1617'.
+Removing empty process `aalu_engine.$aalu_engine.v:603$proc$1617'.
+Found and cleaned up 6 empty switches in `\aalu_engine.$aalu_engine.v:544$proc$1600'.
+Removing empty process `aalu_engine.$aalu_engine.v:544$proc$1600'.
+Found and cleaned up 99 empty switches in `\aalu_engine.$aalu_engine.v:269$proc$660'.
+Removing empty process `aalu_engine.$aalu_engine.v:269$proc$660'.
+Removing empty process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:48$proc$2255'.
+Found and cleaned up 6 empty switches in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:56$proc$2200'.
+Removing empty process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:56$proc$2200'.
+Found and cleaned up 16 empty switches in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:51$proc$2119'.
+Removing empty process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:51$proc$2119'.
+Found and cleaned up 1 empty switch in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+Removing empty process `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:37$proc$2117'.
+Removing empty process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:27$proc$2070'.
+Found and cleaned up 6 empty switches in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+Removing empty process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:28$proc$2014'.
+Found and cleaned up 4 empty switches in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:14$proc$2012'.
+Removing empty process `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:14$proc$2012'.
+Removing empty process `aalu_clkdiv.$aalu_clkdiv.v:27$proc$230'.
+Found and cleaned up 6 empty switches in `\aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+Removing empty process `aalu_clkdiv.$aalu_clkdiv.v:28$proc$176'.
+Removing empty process `aalu_clkdiv.$aalu_clkdiv.v:20$proc$173'.
+Removing empty process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:34$proc$1988'.
+Found and cleaned up 8 empty switches in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+Removing empty process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:37$proc$1899'.
+Found and cleaned up 4 empty switches in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+Removing empty process `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:20$proc$1868'.
+Cleaned up 181 empty switches.
+
+6.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_engine.
+<suppressed ~432 debug messages>
+Optimizing module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+<suppressed ~9 debug messages>
+Optimizing module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+<suppressed ~4 debug messages>
+Optimizing module aalu_clkdiv.
+<suppressed ~8 debug messages>
+Optimizing module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+<suppressed ~4 debug messages>
+
+6.3. Executing FUTURE pass.
+
+6.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_engine.
+Optimizing module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module aalu_clkdiv.
+Optimizing module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+
+6.5. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_engine...
+Checking module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000...
+Checking module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000...
+Checking module aalu_clkdiv...
+Checking module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo...
+Found and reported 0 problems.
+
+6.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_engine..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Removed 2104 unused cells and 5095 unused wires.
+<suppressed ~2123 debug messages>
+
+6.7. Executing OPT pass (performing simple optimizations).
+
+6.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_engine.
+Optimizing module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module aalu_clkdiv.
+Optimizing module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+
+6.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_engine'.
+Computing hashes of 2801 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Computing hashes of 1965 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Computing hashes of 1930 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Computing hashes of 1903 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Computing hashes of 1858 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Computing hashes of 1831 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Computing hashes of 1830 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+<suppressed ~2913 debug messages>
+Finding identical cells in module `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 223 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 195 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 177 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+<suppressed ~138 debug messages>
+Finding identical cells in module `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 104 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 98 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 96 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 94 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 93 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+<suppressed ~33 debug messages>
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 103 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 98 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+<suppressed ~15 debug messages>
+Finding identical cells in module `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 155 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 142 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 138 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+<suppressed ~51 debug messages>
+Removed a total of 1050 cells.
+
+6.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $procmux$3576: \irq_hold -> 1'1
+      Replacing known input bits on port A of cell $procmux$3607: \irq_hold -> 1'0
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$8818.
+    dead port 2/2 on $mux $procmux$8816.
+    dead port 1/2 on $mux $procmux$9045.
+    dead port 1/2 on $mux $procmux$8814.
+    dead port 1/2 on $mux $procmux$8811.
+    dead port 2/2 on $mux $procmux$8808.
+    dead port 2/2 on $mux $procmux$8796.
+    dead port 2/2 on $mux $procmux$8198.
+    dead port 2/2 on $mux $procmux$8196.
+    dead port 2/2 on $mux $procmux$6746.
+    dead port 2/2 on $mux $procmux$8186.
+    dead port 2/2 on $mux $procmux$8184.
+    dead port 2/2 on $mux $procmux$10518.
+    dead port 2/2 on $mux $procmux$6744.
+    dead port 2/2 on $mux $procmux$8182.
+    dead port 2/2 on $mux $procmux$10530.
+    dead port 2/2 on $mux $procmux$8156.
+    dead port 2/2 on $mux $procmux$8154.
+    dead port 1/2 on $mux $procmux$6742.
+    dead port 1/2 on $mux $procmux$8152.
+    dead port 1/2 on $mux $procmux$6739.
+    dead port 2/2 on $mux $procmux$4342.
+    dead port 2/2 on $mux $procmux$4340.
+    dead port 2/2 on $mux $procmux$8111.
+    dead port 2/2 on $mux $procmux$8109.
+    dead port 2/2 on $mux $procmux$6563.
+    dead port 1/2 on $mux $procmux$8107.
+    dead port 2/2 on $mux $procmux$8104.
+    dead port 2/2 on $mux $procmux$8093.
+    dead port 2/2 on $mux $procmux$8091.
+    dead port 2/2 on $mux $procmux$6561.
+    dead port 2/2 on $mux $procmux$4326.
+    dead port 2/2 on $mux $procmux$4324.
+    dead port 1/2 on $mux $procmux$8089.
+    dead port 2/2 on $mux $procmux$8086.
+    dead port 2/2 on $mux $procmux$8075.
+    dead port 2/2 on $mux $procmux$8073.
+    dead port 1/2 on $mux $procmux$8071.
+    dead port 2/2 on $mux $procmux$8068.
+    dead port 2/2 on $mux $procmux$4310.
+    dead port 2/2 on $mux $procmux$4308.
+    dead port 2/2 on $mux $procmux$8057.
+    dead port 2/2 on $mux $procmux$8055.
+    dead port 1/2 on $mux $procmux$6559.
+    dead port 1/2 on $mux $procmux$8053.
+    dead port 2/2 on $mux $procmux$8050.
+    dead port 2/2 on $mux $procmux$4294.
+    dead port 2/2 on $mux $procmux$4292.
+    dead port 1/2 on $mux $procmux$6556.
+    dead port 2/2 on $mux $procmux$9579.
+    dead port 2/2 on $mux $procmux$9581.
+    dead port 2/2 on $mux $procmux$9594.
+    dead port 2/2 on $mux $procmux$9596.
+    dead port 2/2 on $mux $procmux$9598.
+    dead port 2/2 on $mux $procmux$4278.
+    dead port 2/2 on $mux $procmux$4276.
+    dead port 2/2 on $mux $procmux$9033.
+    dead port 2/2 on $mux $procmux$9031.
+    dead port 1/2 on $mux $procmux$6554.
+    dead port 1/2 on $mux $procmux$9029.
+    dead port 1/2 on $mux $procmux$9026.
+    dead port 2/2 on $mux $procmux$7979.
+    dead port 2/2 on $mux $procmux$4262.
+    dead port 2/2 on $mux $procmux$4260.
+    dead port 2/2 on $mux $procmux$7977.
+    dead port 2/2 on $mux $procmux$6728.
+    dead port 1/2 on $mux $procmux$7975.
+    dead port 2/2 on $mux $procmux$6726.
+    dead port 2/2 on $mux $procmux$9629.
+    dead port 2/2 on $mux $procmux$4246.
+    dead port 2/2 on $mux $procmux$4244.
+    dead port 2/2 on $mux $procmux$9631.
+    dead port 2/2 on $mux $procmux$9014.
+    dead port 2/2 on $mux $procmux$9012.
+    dead port 1/2 on $mux $procmux$6724.
+    dead port 1/2 on $mux $procmux$9010.
+    dead port 1/2 on $mux $procmux$9007.
+    dead port 2/2 on $mux $procmux$8995.
+    dead port 2/2 on $mux $procmux$4230.
+    dead port 2/2 on $mux $procmux$4228.
+    dead port 1/2 on $mux $procmux$6721.
+    dead port 2/2 on $mux $procmux$6719.
+    dead port 2/2 on $mux $procmux$6707.
+    dead port 2/2 on $mux $procmux$7904.
+    dead port 2/2 on $mux $procmux$7902.
+    dead port 2/2 on $mux $procmux$6536.
+    dead port 2/2 on $mux $procmux$4214.
+    dead port 2/2 on $mux $procmux$4212.
+    dead port 1/2 on $mux $procmux$7900.
+    dead port 2/2 on $mux $procmux$9661.
+    dead port 2/2 on $mux $procmux$9663.
+    dead port 2/2 on $mux $procmux$6534.
+    dead port 2/2 on $mux $procmux$6705.
+    dead port 1/2 on $mux $procmux$6532.
+    dead port 1/2 on $mux $procmux$6529.
+    dead port 2/2 on $mux $procmux$4198.
+    dead port 2/2 on $mux $procmux$4196.
+    dead port 1/2 on $mux $procmux$6527.
+    dead port 1/2 on $mux $procmux$6703.
+    dead port 2/2 on $mux $procmux$7859.
+    dead port 2/2 on $mux $procmux$7857.
+    dead port 1/2 on $mux $procmux$6700.
+    dead port 1/2 on $mux $procmux$7855.
+    dead port 2/2 on $mux $procmux$7844.
+    dead port 2/2 on $mux $procmux$7842.
+    dead port 2/2 on $mux $procmux$10554.
+    dead port 2/2 on $mux $procmux$6698.
+    dead port 1/2 on $mux $procmux$7840.
+    dead port 2/2 on $mux $procmux$7829.
+    dead port 2/2 on $mux $procmux$7827.
+    dead port 1/2 on $mux $procmux$7825.
+    dead port 2/2 on $mux $procmux$10566.
+    dead port 2/2 on $mux $procmux$6023.
+    dead port 2/2 on $mux $procmux$6021.
+    dead port 2/2 on $mux $procmux$6686.
+    dead port 1/2 on $mux $procmux$6019.
+    dead port 1/2 on $mux $procmux$6016.
+    dead port 1/2 on $mux $procmux$6014.
+    dead port 2/2 on $mux $procmux$6684.
+    dead port 2/2 on $mux $procmux$10578.
+    dead port 2/2 on $mux $procmux$9262.
+    dead port 2/2 on $mux $procmux$6509.
+    dead port 2/2 on $mux $procmux$6507.
+    dead port 1/2 on $mux $procmux$6682.
+    dead port 1/2 on $mux $procmux$6505.
+    dead port 1/2 on $mux $procmux$6502.
+    dead port 2/2 on $mux $procmux$7814.
+    dead port 2/2 on $mux $procmux$10590.
+    dead port 2/2 on $mux $procmux$7812.
+    dead port 1/2 on $mux $procmux$6500.
+    dead port 1/2 on $mux $procmux$7810.
+    dead port 2/2 on $mux $procmux$7799.
+    dead port 2/2 on $mux $procmux$7797.
+    dead port 1/2 on $mux $procmux$6679.
+    dead port 1/2 on $mux $procmux$7795.
+    dead port 2/2 on $mux $procmux$7784.
+    dead port 2/2 on $mux $procmux$7782.
+    dead port 2/2 on $mux $procmux$6677.
+    dead port 1/2 on $mux $procmux$7780.
+    dead port 2/2 on $mux $procmux$7769.
+    dead port 2/2 on $mux $procmux$7767.
+    dead port 1/2 on $mux $procmux$7765.
+    dead port 2/2 on $mux $procmux$7754.
+    dead port 2/2 on $mux $procmux$7752.
+    dead port 2/2 on $mux $procmux$6665.
+    dead port 1/2 on $mux $procmux$7750.
+    dead port 2/2 on $mux $procmux$10626.
+    dead port 2/2 on $mux $procmux$7739.
+    dead port 2/2 on $mux $procmux$7737.
+    dead port 2/2 on $mux $procmux$6663.
+    dead port 1/2 on $mux $procmux$7735.
+    dead port 2/2 on $mux $procmux$7724.
+    dead port 2/2 on $mux $procmux$7722.
+    dead port 2/2 on $mux $procmux$10638.
+    dead port 1/2 on $mux $procmux$7720.
+    dead port 2/2 on $mux $procmux$7709.
+    dead port 2/2 on $mux $procmux$7707.
+    dead port 1/2 on $mux $procmux$6661.
+    dead port 1/2 on $mux $procmux$7705.
+    dead port 2/2 on $mux $procmux$10650.
+    dead port 2/2 on $mux $procmux$4070.
+    dead port 2/2 on $mux $procmux$4068.
+    dead port 1/2 on $mux $procmux$6658.
+    dead port 2/2 on $mux $procmux$7694.
+    dead port 2/2 on $mux $procmux$7692.
+    dead port 2/2 on $mux $procmux$6482.
+    dead port 1/2 on $mux $procmux$7690.
+    dead port 2/2 on $mux $procmux$7679.
+    dead port 2/2 on $mux $procmux$7677.
+    dead port 2/2 on $mux $procmux$6480.
+    dead port 2/2 on $mux $procmux$10662.
+    dead port 2/2 on $mux $procmux$6656.
+    dead port 1/2 on $mux $procmux$6478.
+    dead port 2/2 on $mux $procmux$10674.
+    dead port 1/2 on $mux $procmux$7675.
+    dead port 1/2 on $mux $procmux$6475.
+    dead port 2/2 on $mux $procmux$9682.
+    dead port 2/2 on $mux $procmux$9684.
+    dead port 1/2 on $mux $procmux$6473.
+    dead port 2/2 on $mux $procmux$10686.
+    dead port 2/2 on $mux $procmux$6644.
+    dead port 2/2 on $mux $procmux$6642.
+    dead port 2/2 on $mux $procmux$9264.
+    dead port 1/2 on $mux $procmux$6640.
+    dead port 2/2 on $mux $procmux$10698.
+    dead port 1/2 on $mux $procmux$6637.
+    dead port 1/2 on $mux $procmux$6635.
+    dead port 2/2 on $mux $procmux$6455.
+    dead port 2/2 on $mux $procmux$9703.
+    dead port 2/2 on $mux $procmux$9705.
+    dead port 2/2 on $mux $procmux$6453.
+    dead port 2/2 on $mux $procmux$10710.
+    dead port 1/2 on $mux $procmux$6451.
+    dead port 1/2 on $mux $procmux$6448.
+    dead port 1/2 on $mux $procmux$6446.
+    dead port 2/2 on $mux $procmux$10722.
+    dead port 2/2 on $mux $procmux$10734.
+    dead port 2/2 on $mux $procmux$9724.
+    dead port 2/2 on $mux $procmux$9726.
+    dead port 2/2 on $mux $procmux$3737.
+    dead port 2/2 on $mux $procmux$3735.
+    dead port 2/2 on $mux $procmux$3733.
+    dead port 2/2 on $mux $procmux$3718.
+    dead port 2/2 on $mux $procmux$3716.
+    dead port 2/2 on $mux $procmux$3709.
+    dead port 2/2 on $mux $procmux$3707.
+    dead port 2/2 on $mux $procmux$3700.
+    dead port 2/2 on $mux $procmux$3698.
+    dead port 2/2 on $mux $procmux$6617.
+    dead port 2/2 on $mux $procmux$6615.
+    dead port 2/2 on $mux $procmux$10746.
+    dead port 2/2 on $mux $procmux$3673.
+    dead port 2/2 on $mux $procmux$3671.
+    dead port 2/2 on $mux $procmux$9293.
+    dead port 2/2 on $mux $procmux$9295.
+    dead port 2/2 on $mux $procmux$3652.
+    dead port 2/2 on $mux $procmux$3650.
+    dead port 2/2 on $mux $procmux$9266.
+    dead port 1/2 on $mux $procmux$3648.
+    dead port 2/2 on $mux $procmux$3640.
+    dead port 2/2 on $mux $procmux$3638.
+    dead port 2/2 on $mux $procmux$9738.
+    dead port 1/2 on $mux $procmux$3636.
+    dead port 2/2 on $mux $procmux$3628.
+    dead port 2/2 on $mux $procmux$3626.
+    dead port 2/2 on $mux $procmux$9306.
+    dead port 1/2 on $mux $procmux$3624.
+    dead port 2/2 on $mux $procmux$3616.
+    dead port 2/2 on $mux $procmux$3614.
+    dead port 1/2 on $mux $procmux$3612.
+    dead port 1/2 on $mux $procmux$3609.
+    dead port 2/2 on $mux $procmux$3601.
+    dead port 2/2 on $mux $procmux$3599.
+    dead port 2/2 on $mux $procmux$9308.
+    dead port 1/2 on $mux $procmux$3597.
+    dead port 1/2 on $mux $procmux$3594.
+    dead port 2/2 on $mux $procmux$3586.
+    dead port 2/2 on $mux $procmux$3584.
+    dead port 1/2 on $mux $procmux$3582.
+    dead port 2/2 on $mux $procmux$3579.
+    dead port 2/2 on $mux $procmux$3571.
+    dead port 2/2 on $mux $procmux$3569.
+    dead port 1/2 on $mux $procmux$6613.
+    dead port 1/2 on $mux $procmux$3567.
+    dead port 2/2 on $mux $procmux$3564.
+    dead port 2/2 on $mux $procmux$3556.
+    dead port 2/2 on $mux $procmux$3554.
+    dead port 2/2 on $mux $procmux$3548.
+    dead port 2/2 on $mux $procmux$3546.
+    dead port 2/2 on $mux $procmux$9319.
+    dead port 2/2 on $mux $procmux$3540.
+    dead port 2/2 on $mux $procmux$3538.
+    dead port 2/2 on $mux $procmux$3532.
+    dead port 2/2 on $mux $procmux$3530.
+    dead port 2/2 on $mux $procmux$9321.
+    dead port 2/2 on $mux $procmux$3524.
+    dead port 2/2 on $mux $procmux$3522.
+    dead port 2/2 on $mux $procmux$3516.
+    dead port 2/2 on $mux $procmux$3514.
+    dead port 1/2 on $mux $procmux$6610.
+    dead port 2/2 on $mux $procmux$9332.
+    dead port 2/2 on $mux $procmux$3508.
+    dead port 2/2 on $mux $procmux$3506.
+    dead port 2/2 on $mux $procmux$9334.
+    dead port 2/2 on $mux $procmux$9750.
+    dead port 2/2 on $mux $procmux$3500.
+    dead port 2/2 on $mux $procmux$3498.
+    dead port 2/2 on $mux $procmux$3492.
+    dead port 2/2 on $mux $procmux$3490.
+    dead port 2/2 on $mux $procmux$9161.
+    dead port 2/2 on $mux $procmux$9159.
+    dead port 2/2 on $mux $procmux$3481.
+    dead port 2/2 on $mux $procmux$3479.
+    dead port 2/2 on $mux $procmux$5492.
+    dead port 2/2 on $mux $procmux$5490.
+    dead port 2/2 on $mux $procmux$3471.
+    dead port 2/2 on $mux $procmux$3469.
+    dead port 1/2 on $mux $procmux$6608.
+    dead port 1/2 on $mux $procmux$5488.
+    dead port 1/2 on $mux $procmux$5485.
+    dead port 1/2 on $mux $procmux$5483.
+    dead port 2/2 on $mux $procmux$10758.
+    dead port 2/2 on $mux $procmux$5480.
+    dead port 1/2 on $mux $procmux$9157.
+    dead port 2/2 on $mux $procmux$9145.
+    dead port 2/2 on $mux $procmux$9143.
+    dead port 2/2 on $mux $procmux$6782.
+    dead port 1/2 on $mux $procmux$9141.
+    dead port 2/2 on $mux $procmux$10770.
+    dead port 2/2 on $mux $procmux$9762.
+    dead port 2/2 on $mux $procmux$8993.
+    dead port 1/2 on $mux $procmux$8991.
+    dead port 2/2 on $mux $procmux$9129.
+    dead port 2/2 on $mux $procmux$10782.
+    dead port 2/2 on $mux $procmux$9127.
+    dead port 1/2 on $mux $procmux$8988.
+    dead port 2/2 on $mux $procmux$8976.
+    dead port 2/2 on $mux $procmux$10794.
+    dead port 2/2 on $mux $procmux$8974.
+    dead port 2/2 on $mux $procmux$6780.
+    dead port 1/2 on $mux $procmux$8972.
+    dead port 1/2 on $mux $procmux$8969.
+    dead port 2/2 on $mux $procmux$8957.
+    dead port 2/2 on $mux $procmux$10806.
+    dead port 2/2 on $mux $procmux$8794.
+    dead port 1/2 on $mux $procmux$9125.
+    dead port 2/2 on $mux $procmux$3369.
+    dead port 2/2 on $mux $procmux$3367.
+    dead port 1/2 on $mux $procmux$8792.
+    dead port 1/2 on $mux $procmux$8789.
+    dead port 2/2 on $mux $procmux$8786.
+    dead port 1/2 on $mux $procmux$9173.
+    dead port 2/2 on $mux $procmux$9175.
+    dead port 2/2 on $mux $procmux$9177.
+    dead port 1/2 on $mux $procmux$9189.
+    dead port 2/2 on $mux $procmux$9191.
+    dead port 2/2 on $mux $procmux$9193.
+    dead port 1/2 on $mux $procmux$9205.
+    dead port 1/2 on $mux $procmux$9208.
+    dead port 2/2 on $mux $procmux$8738.
+    dead port 2/2 on $mux $procmux$8736.
+    dead port 2/2 on $mux $procmux$8955.
+    dead port 2/2 on $mux $procmux$8726.
+    dead port 2/2 on $mux $procmux$8724.
+    dead port 2/2 on $mux $procmux$9113.
+    dead port 1/2 on $mux $procmux$8953.
+    dead port 1/2 on $mux $procmux$8950.
+    dead port 2/2 on $mux $procmux$8714.
+    dead port 2/2 on $mux $procmux$8712.
+    dead port 2/2 on $mux $procmux$8938.
+    dead port 2/2 on $mux $procmux$8936.
+    dead port 2/2 on $mux $procmux$8702.
+    dead port 2/2 on $mux $procmux$8700.
+    dead port 2/2 on $mux $procmux$9111.
+    dead port 1/2 on $mux $procmux$8934.
+    dead port 2/2 on $mux $procmux$8690.
+    dead port 2/2 on $mux $procmux$8688.
+    dead port 2/2 on $mux $procmux$8678.
+    dead port 2/2 on $mux $procmux$3200.
+    dead port 2/2 on $mux $procmux$3198.
+    dead port 2/2 on $mux $procmux$3196.
+    dead port 2/2 on $mux $procmux$8676.
+    dead port 2/2 on $mux $procmux$8666.
+    dead port 2/2 on $mux $procmux$8664.
+    dead port 1/2 on $mux $procmux$9109.
+    dead port 2/2 on $mux $procmux$8654.
+    dead port 2/2 on $mux $procmux$8652.
+    dead port 1/2 on $mux $procmux$8931.
+    dead port 2/2 on $mux $procmux$8642.
+    dead port 2/2 on $mux $procmux$8640.
+    dead port 2/2 on $mux $procmux$8919.
+    dead port 2/2 on $mux $procmux$8630.
+    dead port 2/2 on $mux $procmux$8917.
+    dead port 2/2 on $mux $procmux$8628.
+    dead port 1/2 on $mux $procmux$8915.
+    dead port 2/2 on $mux $procmux$8618.
+    dead port 2/2 on $mux $procmux$8616.
+    dead port 1/2 on $mux $procmux$8912.
+    dead port 2/2 on $mux $procmux$8900.
+    dead port 2/2 on $mux $procmux$8606.
+    dead port 2/2 on $mux $procmux$8604.
+    dead port 2/2 on $mux $procmux$8594.
+    dead port 2/2 on $mux $procmux$3077.
+    dead port 2/2 on $mux $procmux$3075.
+    dead port 2/2 on $mux $procmux$3073.
+    dead port 2/2 on $mux $procmux$9097.
+    dead port 2/2 on $mux $procmux$3065.
+    dead port 2/2 on $mux $procmux$3063.
+    dead port 2/2 on $mux $procmux$3061.
+    dead port 2/2 on $mux $procmux$3054.
+    dead port 2/2 on $mux $procmux$3052.
+    dead port 2/2 on $mux $procmux$3050.
+    dead port 2/2 on $mux $procmux$3043.
+    dead port 2/2 on $mux $procmux$3041.
+    dead port 2/2 on $mux $procmux$9095.
+    dead port 2/2 on $mux $procmux$3039.
+    dead port 2/2 on $mux $procmux$3032.
+    dead port 2/2 on $mux $procmux$3030.
+    dead port 2/2 on $mux $procmux$8898.
+    dead port 2/2 on $mux $procmux$3028.
+    dead port 1/2 on $mux $procmux$6778.
+    dead port 2/2 on $mux $procmux$3021.
+    dead port 2/2 on $mux $procmux$3019.
+    dead port 1/2 on $mux $procmux$8896.
+    dead port 2/2 on $mux $procmux$3017.
+    dead port 1/2 on $mux $procmux$8893.
+    dead port 2/2 on $mux $procmux$8592.
+    dead port 2/2 on $mux $procmux$8881.
+    dead port 2/2 on $mux $procmux$9210.
+    dead port 2/2 on $mux $procmux$9212.
+    dead port 1/2 on $mux $procmux$9224.
+    dead port 2/2 on $mux $procmux$8879.
+    dead port 2/2 on $mux $procmux$9226.
+    dead port 2/2 on $mux $procmux$9228.
+    dead port 1/2 on $mux $procmux$9093.
+    dead port 1/2 on $mux $procmux$8877.
+    dead port 2/2 on $mux $procmux$2962.
+    dead port 2/2 on $mux $procmux$2956.
+    dead port 2/2 on $mux $procmux$6854.
+    dead port 2/2 on $mux $procmux$6852.
+    dead port 1/2 on $mux $procmux$6850.
+    dead port 1/2 on $mux $procmux$6847.
+    dead port 2/2 on $mux $procmux$2896.
+    dead port 2/2 on $mux $procmux$2894.
+    dead port 2/2 on $mux $procmux$2892.
+    dead port 2/2 on $mux $procmux$6836.
+    dead port 2/2 on $mux $procmux$6834.
+    dead port 2/2 on $mux $procmux$9081.
+    dead port 1/2 on $mux $procmux$6832.
+    dead port 1/2 on $mux $procmux$6829.
+    dead port 2/2 on $mux $procmux$6818.
+    dead port 2/2 on $mux $procmux$6816.
+    dead port 2/2 on $mux $procmux$2860.
+    dead port 2/2 on $mux $procmux$2858.
+    dead port 2/2 on $mux $procmux$2856.
+    dead port 2/2 on $mux $procmux$2812.
+    dead port 2/2 on $mux $procmux$2810.
+    dead port 2/2 on $mux $procmux$2808.
+    dead port 2/2 on $mux $procmux$2776.
+    dead port 2/2 on $mux $procmux$2774.
+    dead port 2/2 on $mux $procmux$2772.
+    dead port 2/2 on $mux $procmux$2728.
+    dead port 2/2 on $mux $procmux$2726.
+    dead port 2/2 on $mux $procmux$2724.
+    dead port 1/2 on $mux $procmux$6814.
+    dead port 2/2 on $mux $procmux$2692.
+    dead port 2/2 on $mux $procmux$2690.
+    dead port 2/2 on $mux $procmux$2688.
+    dead port 2/2 on $mux $procmux$2644.
+    dead port 2/2 on $mux $procmux$2642.
+    dead port 2/2 on $mux $procmux$2640.
+    dead port 2/2 on $mux $procmux$2608.
+    dead port 2/2 on $mux $procmux$2606.
+    dead port 2/2 on $mux $procmux$2604.
+    dead port 2/2 on $mux $procmux$2596.
+    dead port 2/2 on $mux $procmux$2594.
+    dead port 2/2 on $mux $procmux$2587.
+    dead port 2/2 on $mux $procmux$2585.
+    dead port 2/2 on $mux $procmux$2560.
+    dead port 2/2 on $mux $procmux$2558.
+    dead port 2/2 on $mux $procmux$2556.
+    dead port 2/2 on $mux $procmux$2524.
+    dead port 2/2 on $mux $procmux$2522.
+    dead port 2/2 on $mux $procmux$2520.
+    dead port 2/2 on $mux $procmux$2512.
+    dead port 2/2 on $mux $procmux$2506.
+    dead port 2/2 on $mux $procmux$2500.
+    dead port 2/2 on $mux $procmux$2494.
+    dead port 1/2 on $mux $procmux$2492.
+    dead port 2/2 on $mux $procmux$2485.
+    dead port 1/2 on $mux $procmux$2483.
+    dead port 2/2 on $mux $procmux$2476.
+    dead port 1/2 on $mux $procmux$2474.
+    dead port 1/2 on $mux $procmux$2464.
+    dead port 1/2 on $mux $procmux$2458.
+    dead port 1/2 on $mux $procmux$2455.
+    dead port 1/2 on $mux $procmux$2449.
+    dead port 1/2 on $mux $procmux$2446.
+    dead port 1/2 on $mux $procmux$2443.
+    dead port 1/2 on $mux $procmux$8874.
+    dead port 2/2 on $mux $procmux$8862.
+    dead port 2/2 on $mux $procmux$8860.
+    dead port 2/2 on $mux $procmux$9079.
+    dead port 1/2 on $mux $procmux$6775.
+    dead port 1/2 on $mux $procmux$9077.
+    dead port 2/2 on $mux $procmux$7340.
+    dead port 1/2 on $mux $procmux$4759.
+    dead port 2/2 on $mux $procmux$7338.
+    dead port 2/2 on $mux $procmux$9065.
+    dead port 1/2 on $mux $procmux$7336.
+    dead port 1/2 on $mux $procmux$7333.
+    dead port 1/2 on $mux $procmux$8858.
+    dead port 2/2 on $mux $procmux$9063.
+    dead port 1/2 on $mux $procmux$8855.
+    dead port 2/2 on $mux $procmux$8852.
+    dead port 2/2 on $mux $procmux$4579.
+    dead port 2/2 on $mux $procmux$7232.
+    dead port 2/2 on $mux $procmux$4577.
+    dead port 1/2 on $mux $procmux$4757.
+    dead port 2/2 on $mux $procmux$8840.
+    dead port 2/2 on $mux $procmux$8838.
+    dead port 1/2 on $mux $procmux$6581.
+    dead port 2/2 on $mux $procmux$4653.
+    dead port 2/2 on $mux $procmux$7230.
+    dead port 2/2 on $mux $procmux$4575.
+    dead port 2/2 on $mux $procmux$7304.
+    dead port 2/2 on $mux $procmux$4754.
+    dead port 2/2 on $mux $procmux$7302.
+    dead port 1/2 on $mux $procmux$9061.
+    dead port 1/2 on $mux $procmux$4572.
+    dead port 2/2 on $mux $procmux$4651.
+    dead port 2/2 on $mux $procmux$8222.
+    dead port 2/2 on $mux $procmux$4569.
+    dead port 1/2 on $mux $procmux$7300.
+    dead port 2/2 on $mux $procmux$5072.
+    dead port 2/2 on $mux $procmux$5070.
+    dead port 1/2 on $mux $procmux$6583.
+    dead port 1/2 on $mux $procmux$7228.
+    dead port 2/2 on $mux $procmux$4743.
+    dead port 1/2 on $mux $procmux$5068.
+    dead port 1/2 on $mux $procmux$5065.
+    dead port 2/2 on $mux $procmux$4649.
+    dead port 1/2 on $mux $procmux$7225.
+    dead port 1/2 on $mux $procmux$5063.
+    dead port 2/2 on $mux $procmux$4741.
+    dead port 2/2 on $mux $procmux$5060.
+    dead port 2/2 on $mux $procmux$5046.
+    dead port 2/2 on $mux $procmux$5044.
+    dead port 1/2 on $mux $procmux$4646.
+    dead port 2/2 on $mux $procmux$9527.
+    dead port 2/2 on $mux $procmux$5035.
+    dead port 2/2 on $mux $procmux$5033.
+    dead port 2/2 on $mux $procmux$7214.
+    dead port 2/2 on $mux $procmux$9462.
+    dead port 2/2 on $mux $procmux$4739.
+    dead port 2/2 on $mux $procmux$5024.
+    dead port 2/2 on $mux $procmux$4636.
+    dead port 2/2 on $mux $procmux$7212.
+    dead port 2/2 on $mux $procmux$5022.
+    dead port 2/2 on $mux $procmux$9464.
+    dead port 2/2 on $mux $procmux$4634.
+    dead port 2/2 on $mux $procmux$8220.
+    dead port 2/2 on $mux $procmux$5013.
+    dead port 2/2 on $mux $procmux$4729.
+    dead port 2/2 on $mux $procmux$5011.
+    dead port 1/2 on $mux $procmux$7210.
+    dead port 1/2 on $mux $procmux$7297.
+    dead port 2/2 on $mux $procmux$4727.
+    dead port 2/2 on $mux $procmux$5002.
+    dead port 2/2 on $mux $procmux$5000.
+    dead port 2/2 on $mux $procmux$9529.
+    dead port 2/2 on $mux $procmux$4991.
+    dead port 2/2 on $mux $procmux$4989.
+    dead port 2/2 on $mux $procmux$9475.
+    dead port 2/2 on $mux $procmux$4980.
+    dead port 2/2 on $mux $procmux$4978.
+    dead port 2/2 on $mux $procmux$9477.
+    dead port 2/2 on $mux $procmux$4632.
+    dead port 1/2 on $mux $procmux$7207.
+    dead port 2/2 on $mux $procmux$4725.
+    dead port 2/2 on $mux $procmux$4969.
+    dead port 2/2 on $mux $procmux$4967.
+    dead port 1/2 on $mux $procmux$4629.
+    dead port 2/2 on $mux $procmux$7286.
+    dead port 2/2 on $mux $procmux$4958.
+    dead port 2/2 on $mux $procmux$7196.
+    dead port 2/2 on $mux $procmux$7284.
+    dead port 2/2 on $mux $procmux$4956.
+    dead port 2/2 on $mux $procmux$4715.
+    dead port 2/2 on $mux $procmux$9278.
+    dead port 1/2 on $mux $procmux$4954.
+    dead port 2/2 on $mux $procmux$4619.
+    dead port 2/2 on $mux $procmux$7194.
+    dead port 2/2 on $mux $procmux$9540.
+    dead port 2/2 on $mux $procmux$4713.
+    dead port 2/2 on $mux $procmux$4944.
+    dead port 2/2 on $mux $procmux$4942.
+    dead port 2/2 on $mux $procmux$4617.
+    dead port 2/2 on $mux $procmux$9280.
+    dead port 1/2 on $mux $procmux$7282.
+    dead port 2/2 on $mux $procmux$9488.
+    dead port 1/2 on $mux $procmux$4940.
+    dead port 2/2 on $mux $procmux$8246.
+    dead port 1/2 on $mux $procmux$7192.
+    dead port 1/2 on $mux $procmux$7279.
+    dead port 2/2 on $mux $procmux$4930.
+    dead port 2/2 on $mux $procmux$4711.
+    dead port 2/2 on $mux $procmux$4928.
+    dead port 2/2 on $mux $procmux$9490.
+    dead port 2/2 on $mux $procmux$4615.
+    dead port 1/2 on $mux $procmux$7189.
+    dead port 1/2 on $mux $procmux$4926.
+    dead port 2/2 on $mux $procmux$4916.
+    dead port 1/2 on $mux $procmux$4612.
+    dead port 2/2 on $mux $procmux$7268.
+    dead port 2/2 on $mux $procmux$4914.
+    dead port 2/2 on $mux $procmux$4701.
+    dead port 1/2 on $mux $procmux$4912.
+    dead port 2/2 on $mux $procmux$7266.
+    dead port 2/2 on $mux $procmux$4609.
+    dead port 2/2 on $mux $procmux$7178.
+    dead port 2/2 on $mux $procmux$4699.
+    dead port 2/2 on $mux $procmux$4902.
+    dead port 2/2 on $mux $procmux$4900.
+    dead port 2/2 on $mux $procmux$7176.
+    dead port 2/2 on $mux $procmux$9542.
+    dead port 2/2 on $mux $procmux$6590.
+    dead port 1/2 on $mux $procmux$6586.
+    dead port 1/2 on $mux $procmux$4898.
+    dead port 2/2 on $mux $procmux$4599.
+    dead port 2/2 on $mux $procmux$4888.
+    dead port 2/2 on $mux $procmux$4697.
+    dead port 2/2 on $mux $procmux$4886.
+    dead port 2/2 on $mux $procmux$9501.
+    dead port 2/2 on $mux $procmux$4597.
+    dead port 1/2 on $mux $procmux$7174.
+    dead port 2/2 on $mux $procmux$9049.
+    dead port 1/2 on $mux $procmux$4884.
+    dead port 1/2 on $mux $procmux$4882.
+    dead port 1/2 on $mux $procmux$7264.
+    dead port 2/2 on $mux $procmux$8244.
+    dead port 1/2 on $mux $procmux$7171.
+    dead port 1/2 on $mux $procmux$7261.
+    dead port 2/2 on $mux $procmux$4871.
+    dead port 2/2 on $mux $procmux$4687.
+    dead port 2/2 on $mux $procmux$4869.
+    dead port 2/2 on $mux $procmux$9503.
+    dead port 2/2 on $mux $procmux$4595.
+    dead port 2/2 on $mux $procmux$7250.
+    dead port 1/2 on $mux $procmux$4867.
+    dead port 2/2 on $mux $procmux$4685.
+    dead port 1/2 on $mux $procmux$4865.
+    dead port 2/2 on $mux $procmux$7248.
+    dead port 1/2 on $mux $procmux$4592.
+    dead port 2/2 on $mux $procmux$9282.
+    dead port 2/2 on $mux $procmux$9047.
+    dead port 2/2 on $mux $procmux$4854.
+    dead port 2/2 on $mux $procmux$8258.
+    dead port 2/2 on $mux $procmux$4852.
+    dead port 1/2 on $mux $procmux$7246.
+    dead port 2/2 on $mux $procmux$4589.
+    dead port 2/2 on $mux $procmux$8830.
+    dead port 1/2 on $mux $procmux$8836.
+    dead port 1/2 on $mux $procmux$7243.
+    dead port 1/2 on $mux $procmux$4850.
+    dead port 2/2 on $mux $procmux$4683.
+    dead port 1/2 on $mux $procmux$4848.
+    dead port 2/2 on $mux $procmux$4837.
+    dead port 2/2 on $mux $procmux$4835.
+    dead port 2/2 on $mux $procmux$6588.
+    dead port 1/2 on $mux $procmux$4680.
+    dead port 1/2 on $mux $procmux$4833.
+    dead port 1/2 on $mux $procmux$8833.
+    dead port 1/2 on $mux $procmux$4831.
+    dead port 2/2 on $mux $procmux$4670.
+    dead port 2/2 on $mux $procmux$4820.
+    dead port 2/2 on $mux $procmux$4668.
+    dead port 2/2 on $mux $procmux$4818.
+    dead port 2/2 on $mux $procmux$9514.
+    dead port 1/2 on $mux $procmux$4816.
+    dead port 2/2 on $mux $procmux$8256.
+    dead port 1/2 on $mux $procmux$4814.
+    dead port 2/2 on $mux $procmux$4666.
+    dead port 2/2 on $mux $procmux$4803.
+    dead port 2/2 on $mux $procmux$4801.
+    dead port 2/2 on $mux $procmux$9516.
+    dead port 1/2 on $mux $procmux$4799.
+    dead port 1/2 on $mux $procmux$4797.
+    dead port 2/2 on $mux $procmux$4794.
+    dead port 2/2 on $mux $procmux$4783.
+    dead port 2/2 on $mux $procmux$4781.
+    dead port 1/2 on $mux $procmux$4779.
+    dead port 1/2 on $mux $procmux$4777.
+    dead port 2/2 on $mux $procmux$4774.
+    dead port 2/2 on $mux $procmux$4763.
+    dead port 1/2 on $mux $procmux$4663.
+    dead port 2/2 on $mux $procmux$4761.
+    dead port 1/2 on $mux $procmux$6811.
+Running muxtree optimizer on module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aalu_clkdiv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$11605.
+    dead port 1/2 on $mux $procmux$11599.
+    dead port 2/2 on $mux $procmux$11486.
+    dead port 2/2 on $mux $procmux$11480.
+    dead port 2/2 on $mux $procmux$11474.
+    dead port 2/2 on $mux $procmux$11468.
+    dead port 2/2 on $mux $procmux$11462.
+    dead port 2/2 on $mux $procmux$11456.
+    dead port 2/2 on $mux $procmux$11444.
+    dead port 2/2 on $mux $procmux$11438.
+    dead port 2/2 on $mux $procmux$11432.
+    dead port 1/2 on $mux $procmux$11611.
+Removed 670 multiplexer ports.
+<suppressed ~1828 debug messages>
+
+6.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_engine.
+    New ctrl vector for $pmux cell $procmux$10725: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11777 $procmux$9265_CMP }
+    New ctrl vector for $pmux cell $procmux$6625: { $auto$opt_reduce.cc:137:opt_pmux$11779 $procmux$6632_CMP }
+    New ctrl vector for $pmux cell $procmux$6436: { $auto$opt_reduce.cc:137:opt_pmux$11781 $procmux$6628_CMP }
+    New ctrl vector for $pmux cell $procmux$10737: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11783 $procmux$6781_CMP $procmux$9265_CMP }
+    New ctrl vector for $pmux cell $procmux$10521: { $auto$opt_reduce.cc:137:opt_pmux$11785 $procmux$9732_CMP $procmux$6781_CMP }
+    New ctrl vector for $pmux cell $procmux$10593: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11787 $procmux$6781_CMP }
+    New ctrl vector for $pmux cell $procmux$4235: { $auto$opt_reduce.cc:137:opt_pmux$11789 $procmux$6627_CMP }
+    New ctrl vector for $pmux cell $procmux$9729: { $auto$opt_reduce.cc:137:opt_pmux$11791 $procmux$9683_CMP }
+    New ctrl vector for $pmux cell $procmux$9656: { $auto$opt_reduce.cc:137:opt_pmux$11793 $procmux$9595_CMP }
+    New ctrl vector for $pmux cell $procmux$10605: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11795 $procmux$9732_CMP $procmux$6781_CMP }
+    New ctrl vector for $pmux cell $procmux$10749: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11797 $procmux$6781_CMP $procmux$9265_CMP }
+    New ctrl vector for $pmux cell $procmux$4299: { $auto$opt_reduce.cc:137:opt_pmux$11799 $procmux$6631_CMP }
+    New ctrl vector for $pmux cell $procmux$6544: { $procmux$6626_CMP $auto$opt_reduce.cc:137:opt_pmux$11801 }
+    New ctrl vector for $pmux cell $procmux$10617: { $auto$opt_reduce.cc:137:opt_pmux$11803 $procmux$9731_CMP }
+    New ctrl vector for $pmux cell $procmux$4219: { $procmux$6626_CMP $auto$opt_reduce.cc:137:opt_pmux$11805 }
+    New ctrl vector for $pmux cell $procmux$9741: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11807 $procmux$9732_CMP $procmux$6781_CMP $procmux$9683_CMP }
+    New ctrl vector for $pmux cell $procmux$10629: { $auto$opt_reduce.cc:137:opt_pmux$11809 $procmux$9732_CMP $procmux$9733_CMP $procmux$6781_CMP }
+    New ctrl vector for $pmux cell $procmux$4283: { $auto$opt_reduce.cc:137:opt_pmux$11811 $procmux$6627_CMP }
+    New ctrl vector for $pmux cell $procmux$4203: { $auto$opt_reduce.cc:137:opt_pmux$11813 $procmux$6628_CMP }
+    New ctrl vector for $pmux cell $procmux$10641: { $auto$opt_reduce.cc:137:opt_pmux$11815 $procmux$9732_CMP $procmux$9733_CMP $procmux$6781_CMP $procmux$9265_CMP }
+    New ctrl vector for $pmux cell $procmux$10509: { $auto$opt_reduce.cc:137:opt_pmux$11817 $procmux$9732_CMP $procmux$6781_CMP }
+    New ctrl vector for $pmux cell $procmux$6490: { $auto$opt_reduce.cc:137:opt_pmux$11819 $procmux$6629_CMP }
+    New ctrl vector for $pmux cell $procmux$10653: { $auto$opt_reduce.cc:137:opt_pmux$11821 $procmux$9732_CMP $procmux$6781_CMP }
+    New ctrl vector for $pmux cell $procmux$4331: { $auto$opt_reduce.cc:137:opt_pmux$11823 $procmux$6630_CMP }
+    New ctrl vector for $pmux cell $procmux$10533: { $auto$opt_reduce.cc:137:opt_pmux$11825 $procmux$9731_CMP $procmux$9733_CMP $procmux$6781_CMP $procmux$9265_CMP $procmux$9597_CMP }
+    New ctrl vector for $pmux cell $procmux$4059: { $auto$opt_reduce.cc:137:opt_pmux$11827 $procmux$6633_CMP }
+    New ctrl vector for $pmux cell $procmux$4187: { $auto$opt_reduce.cc:137:opt_pmux$11829 $procmux$6628_CMP }
+    New ctrl vector for $pmux cell $procmux$9753: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11831 $procmux$9732_CMP $procmux$6781_CMP $procmux$9683_CMP }
+    New ctrl vector for $pmux cell $procmux$4267: { $procmux$6626_CMP $auto$opt_reduce.cc:137:opt_pmux$11833 }
+    New ctrl vector for $pmux cell $procmux$10557: { $auto$opt_reduce.cc:137:opt_pmux$11835 $procmux$9265_CMP }
+    New ctrl vector for $pmux cell $procmux$10665: { $auto$opt_reduce.cc:137:opt_pmux$11837 $procmux$9732_CMP $procmux$9733_CMP $procmux$6781_CMP }
+    New ctrl vector for $pmux cell $procmux$10677: { $auto$opt_reduce.cc:137:opt_pmux$11839 $procmux$9732_CMP $procmux$9733_CMP $procmux$6781_CMP $procmux$9265_CMP }
+    New ctrl vector for $pmux cell $procmux$10761: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11841 }
+    New ctrl vector for $pmux cell $procmux$9694: { $auto$opt_reduce.cc:137:opt_pmux$11843 $procmux$6629_CMP }
+    New ctrl vector for $pmux cell $procmux$10773: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11845 }
+    New ctrl vector for $pmux cell $procmux$10689: { $auto$opt_reduce.cc:137:opt_pmux$11847 $procmux$9731_CMP $procmux$9597_CMP }
+    New ctrl vector for $pmux cell $procmux$10785: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11849 }
+    New ctrl vector for $pmux cell $procmux$6598: { $auto$opt_reduce.cc:137:opt_pmux$11851 $procmux$6631_CMP }
+    New ctrl vector for $pmux cell $procmux$10797: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11853 $procmux$9732_CMP $procmux$6781_CMP $procmux$9265_CMP }
+    New ctrl vector for $pmux cell $procmux$10569: { $auto$opt_reduce.cc:137:opt_pmux$11855 $procmux$9733_CMP $procmux$6781_CMP }
+    New ctrl vector for $pmux cell $procmux$6571: { $auto$opt_reduce.cc:137:opt_pmux$11857 $procmux$6627_CMP }
+    New ctrl vector for $pmux cell $procmux$4251: { $auto$opt_reduce.cc:137:opt_pmux$11859 $procmux$6629_CMP }
+    New ctrl vector for $pmux cell $procmux$10701: { $auto$opt_reduce.cc:137:opt_pmux$11861 $procmux$9731_CMP }
+    New ctrl vector for $pmux cell $procmux$6463: { $auto$opt_reduce.cc:137:opt_pmux$11863 $procmux$6628_CMP }
+    New ctrl vector for $pmux cell $procmux$6517: { $auto$opt_reduce.cc:137:opt_pmux$11865 $procmux$6627_CMP }
+    New ctrl vector for $pmux cell $procmux$4315: { $auto$opt_reduce.cc:137:opt_pmux$11867 $procmux$6632_CMP }
+    New ctrl vector for $pmux cell $procmux$10581: { $auto$opt_reduce.cc:137:opt_pmux$11869 $procmux$9733_CMP $procmux$9265_CMP }
+    New ctrl vector for $pmux cell $procmux$10713: { $procmux$9730_CMP $auto$opt_reduce.cc:137:opt_pmux$11871 $procmux$6781_CMP $procmux$9265_CMP }
+    New ctrl vector for $pmux cell $procmux$9715: { $auto$opt_reduce.cc:137:opt_pmux$11873 $procmux$6631_CMP }
+    New ctrl vector for $pmux cell $procmux$10545: { $auto$opt_reduce.cc:137:opt_pmux$11875 $procmux$9733_CMP $procmux$9265_CMP }
+    New ctrl vector for $pmux cell $procmux$6004: { $auto$opt_reduce.cc:137:opt_pmux$11877 $procmux$6633_CMP }
+  Optimizing cells in module \aalu_engine.
+  Optimizing cells in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+  Optimizing cells in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+  Optimizing cells in module \aalu_clkdiv.
+  Optimizing cells in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+    New ctrl vector for $pmux cell $procmux$11525: $auto$opt_reduce.cc:137:opt_pmux$11879
+    Consolidated identical input bits for $mux cell $procmux$11596:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$procmux$11596_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$11596_Y [0]
+      New connections: $procmux$11596_Y [15:1] = { $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] $procmux$11596_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$11478:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$procmux$11478_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$11478_Y [0]
+      New connections: $procmux$11478_Y [15:1] = { $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] $procmux$11478_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$11466:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$procmux$11466_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$11466_Y [0]
+      New connections: $procmux$11466_Y [15:1] = { $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] $procmux$11466_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$11454:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$procmux$11454_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$11454_Y [0]
+      New connections: $procmux$11454_Y [15:1] = { $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] $procmux$11454_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$11430:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$procmux$11430_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$11430_Y [0]
+      New connections: $procmux$11430_Y [15:1] = { $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] $procmux$11430_Y [0] }
+  Optimizing cells in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+    Consolidated identical input bits for $mux cell $procmux$11510:
+      Old ports: A=16'0000000000000000, B=$2$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1967, Y=$0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908
+      New ports: A=1'0, B=$procmux$11478_Y [0], Y=$0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0]
+      New connections: $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [15:1] = { $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1856_EN[15:0]$1908 [0] }
+    Consolidated identical input bits for $mux cell $procmux$11504:
+      Old ports: A=16'0000000000000000, B=$2$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1969, Y=$0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910
+      New ports: A=1'0, B=$procmux$11466_Y [0], Y=$0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0]
+      New connections: $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [15:1] = { $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1857_EN[15:0]$1910 [0] }
+    Consolidated identical input bits for $mux cell $procmux$11498:
+      Old ports: A=16'0000000000000000, B=$2$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1971, Y=$0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912
+      New ports: A=1'0, B=$procmux$11454_Y [0], Y=$0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0]
+      New connections: $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [15:1] = { $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] $0$memwr$\f_queue$aalu_fifo.v:55$1858_EN[15:0]$1912 [0] }
+    Consolidated identical input bits for $mux cell $procmux$11489:
+      Old ports: A=16'0000000000000000, B=$2$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1979, Y=$0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915
+      New ports: A=1'0, B=$procmux$11430_Y [0], Y=$0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0]
+      New connections: $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [15:1] = { $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] $0$memwr$\f_queue$aalu_fifo.v:56$1859_EN[15:0]$1915 [0] }
+    Consolidated identical input bits for $mux cell $procmux$11614:
+      Old ports: A=$2$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1888, B=16'0000000000000000, Y=$0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875
+      New ports: A=$procmux$11596_Y [0], B=1'0, Y=$0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0]
+      New connections: $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [15:1] = { $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] $0$memwr$\mem$aalu_fifo.v:23$1855_EN[15:0]$1875 [0] }
+  Optimizing cells in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Performed a total of 62 changes.
+
+6.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_engine'.
+Computing hashes of 1223 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Computing hashes of 1167 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Computing hashes of 1163 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Computing hashes of 1162 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+<suppressed ~183 debug messages>
+Finding identical cells in module `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 177 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 172 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 170 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+<suppressed ~21 debug messages>
+Finding identical cells in module `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 93 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 91 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 90 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 89 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+<suppressed ~12 debug messages>
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 98 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 94 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 91 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 88 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Computing hashes of 86 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+<suppressed ~36 debug messages>
+Finding identical cells in module `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 127 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 119 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 117 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+<suppressed ~30 debug messages>
+Removed a total of 94 cells.
+
+6.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_engine..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Removed 0 unused cells and 1814 unused wires.
+<suppressed ~5 debug messages>
+
+6.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_engine.
+Optimizing module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module aalu_clkdiv.
+Optimizing module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+
+6.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_engine..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aalu_clkdiv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~990 debug messages>
+
+6.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_engine.
+  Optimizing cells in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+  Optimizing cells in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+  Optimizing cells in module \aalu_clkdiv.
+  Optimizing cells in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Performed a total of 0 changes.
+
+6.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_engine'.
+Computing hashes of 1162 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Finding identical cells in module `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 170 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding identical cells in module `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 89 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 86 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Finding identical cells in module `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 117 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Removed a total of 0 cells.
+
+6.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_engine..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+
+6.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_engine.
+Optimizing module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module aalu_clkdiv.
+Optimizing module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+
+6.7.14. Finished fast OPT passes. (There is nothing left to do.)
+
+6.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:508$mod$1571 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:508$mod$1548 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:508$mod$1525 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:508$mod$1502 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:508$mod$1479 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:492$mod$1445 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:492$mod$1434 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:492$mod$1423 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:492$mod$1412 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:492$mod$1401 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$mod$1305 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$mod$1294 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$mod$1283 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$mod$1272 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$mod$1261 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$mod$1250 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$mod$1239 ($mod).
+Removed top 28 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$mod$1228 ($mod).
+Removed top 2 bits (of 3) from port B of cell aalu_engine.$aalu_engine.v:193$sub$606 ($sub).
+Removed top 4 bits (of 5) from port A of cell aalu_engine.$aalu_engine.v:235$shl$629 ($shl).
+Removed top 4 bits (of 5) from port B of cell aalu_engine.$aalu_engine.v:235$sub$630 ($sub).
+Removed top 2 bits (of 3) from port B of cell aalu_engine.$aalu_engine.v:238$sub$642 ($sub).
+Removed top 1 bits (of 2) from port B of cell aalu_engine.$aalu_engine.v:240$add$644 ($add).
+Removed top 1 bits (of 3) from mux cell aalu_engine.$aalu_engine.v:240$ternary$645 ($mux).
+Removed top 4 bits (of 5) from port B of cell aalu_engine.$aalu_engine.v:244$eq$657 ($eq).
+Removed top 4 bits (of 5) from port B of cell aalu_engine.$aalu_engine.v:285$sub$728 ($sub).
+Removed top 15 bits (of 16) from port B of cell aalu_engine.$aalu_engine.v:295$sub$852 ($sub).
+Removed top 15 bits (of 16) from port B of cell aalu_engine.$aalu_engine.v:297$sub$855 ($sub).
+Removed top 3 bits (of 4) from mux cell aalu_engine.$aalu_engine.v:326$ternary$886 ($mux).
+Removed top 8 bits (of 16) from mux cell aalu_engine.$aalu_engine.v:332$ternary$887 ($mux).
+Removed top 1 bits (of 6) from port A of cell aalu_engine.$aalu_engine.v:149$add$893 ($add).
+Removed top 1 bits (of 6) from port B of cell aalu_engine.$aalu_engine.v:149$add$893 ($add).
+Removed top 27 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:150$gt$894 ($gt).
+Removed top 3 bits (of 4) from mux cell aalu_engine.$aalu_engine.v:372$ternary$934 ($mux).
+Removed top 27 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:131$ge$970 ($ge).
+Removed top 27 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:131$sub$971 ($sub).
+Removed top 26 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:131$sub$971 ($sub).
+Removed top 1 bits (of 6) from port A of cell aalu_engine.$aalu_engine.v:149$add$985 ($add).
+Removed top 1 bits (of 6) from port B of cell aalu_engine.$aalu_engine.v:149$add$985 ($add).
+Removed top 27 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:150$gt$986 ($gt).
+Converting cell aalu_engine.$aalu_engine.v:405$neg$1009 ($neg) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell aalu_engine.$aalu_engine.v:405$neg$1009 ($neg).
+Removed top 31 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:463$lt$1225 ($lt).
+Removed top 31 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$add$1227 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:463$add$1227 ($add).
+Converting cell aalu_engine.$aalu_engine.v:463$neg$1233 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:463$neg$1233 ($neg).
+Removed top 31 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:463$lt$1236 ($lt).
+Removed top 31 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$add$1238 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:463$add$1238 ($add).
+Converting cell aalu_engine.$aalu_engine.v:463$neg$1244 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:463$neg$1244 ($neg).
+Removed top 30 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:463$lt$1247 ($lt).
+Removed top 30 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$add$1249 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:463$add$1249 ($add).
+Converting cell aalu_engine.$aalu_engine.v:463$neg$1255 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:463$neg$1255 ($neg).
+Removed top 30 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:463$lt$1258 ($lt).
+Removed top 30 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$add$1260 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:463$add$1260 ($add).
+Converting cell aalu_engine.$aalu_engine.v:463$neg$1266 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:463$neg$1266 ($neg).
+Removed top 29 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:463$lt$1269 ($lt).
+Removed top 29 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$add$1271 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:463$add$1271 ($add).
+Converting cell aalu_engine.$aalu_engine.v:463$neg$1277 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:463$neg$1277 ($neg).
+Removed top 29 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:463$lt$1280 ($lt).
+Removed top 29 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$add$1282 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:463$add$1282 ($add).
+Converting cell aalu_engine.$aalu_engine.v:463$neg$1288 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:463$neg$1288 ($neg).
+Removed top 29 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:463$lt$1291 ($lt).
+Removed top 29 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$add$1293 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:463$add$1293 ($add).
+Converting cell aalu_engine.$aalu_engine.v:463$neg$1299 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:463$neg$1299 ($neg).
+Removed top 29 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:463$lt$1302 ($lt).
+Removed top 29 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:463$add$1304 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:463$add$1304 ($add).
+Converting cell aalu_engine.$aalu_engine.v:463$neg$1310 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:463$neg$1310 ($neg).
+Converting cell aalu_engine.$aalu_engine.v:477$neg$1329 ($neg) from signed to unsigned.
+Removed top 1 bits (of 4) from port A of cell aalu_engine.$aalu_engine.v:477$neg$1329 ($neg).
+Removed top 31 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:492$lt$1398 ($lt).
+Removed top 31 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:492$add$1400 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:492$add$1400 ($add).
+Converting cell aalu_engine.$aalu_engine.v:492$neg$1406 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:492$neg$1406 ($neg).
+Removed top 31 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:492$lt$1409 ($lt).
+Removed top 31 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:492$add$1411 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:492$add$1411 ($add).
+Converting cell aalu_engine.$aalu_engine.v:492$neg$1417 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:492$neg$1417 ($neg).
+Removed top 30 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:492$lt$1420 ($lt).
+Removed top 30 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:492$add$1422 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:492$add$1422 ($add).
+Converting cell aalu_engine.$aalu_engine.v:492$neg$1428 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:492$neg$1428 ($neg).
+Removed top 30 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:492$lt$1431 ($lt).
+Removed top 30 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:492$add$1433 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:492$add$1433 ($add).
+Converting cell aalu_engine.$aalu_engine.v:492$neg$1439 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:492$neg$1439 ($neg).
+Removed top 29 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:492$lt$1442 ($lt).
+Removed top 29 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:492$add$1444 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:492$add$1444 ($add).
+Converting cell aalu_engine.$aalu_engine.v:492$neg$1450 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:492$neg$1450 ($neg).
+Removed top 31 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:506$lt$1464 ($lt).
+Removed top 31 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:508$add$1478 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:508$add$1478 ($add).
+Converting cell aalu_engine.$aalu_engine.v:508$neg$1484 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:508$neg$1484 ($neg).
+Removed top 31 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:506$lt$1487 ($lt).
+Removed top 31 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:508$add$1501 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:508$add$1501 ($add).
+Converting cell aalu_engine.$aalu_engine.v:508$neg$1507 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:508$neg$1507 ($neg).
+Removed top 30 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:506$lt$1510 ($lt).
+Removed top 30 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:508$add$1524 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:508$add$1524 ($add).
+Converting cell aalu_engine.$aalu_engine.v:508$neg$1530 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:508$neg$1530 ($neg).
+Removed top 30 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:506$lt$1533 ($lt).
+Removed top 30 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:508$add$1547 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:508$add$1547 ($add).
+Converting cell aalu_engine.$aalu_engine.v:508$neg$1553 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:508$neg$1553 ($neg).
+Removed top 29 bits (of 32) from port A of cell aalu_engine.$aalu_engine.v:506$lt$1556 ($lt).
+Removed top 29 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:508$add$1570 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:508$add$1570 ($add).
+Converting cell aalu_engine.$aalu_engine.v:508$neg$1576 ($neg) from signed to unsigned.
+Removed top 1 bits (of 33) from port A of cell aalu_engine.$aalu_engine.v:508$neg$1576 ($neg).
+Removed top 4 bits (of 5) from port B of cell aalu_engine.$aalu_engine.v:530$add$1592 ($add).
+Removed top 1 bits (of 6) from port B of cell aalu_engine.$aalu_engine.v:540$add$1599 ($add).
+Removed top 29 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:607$le$1655 ($le).
+Removed top 29 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:607$le$1656 ($le).
+Removed top 27 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:608$le$1659 ($le).
+Removed top 27 bits (of 32) from port B of cell aalu_engine.$aalu_engine.v:608$le$1660 ($le).
+Removed top 24 bits (of 32) from port Y of cell aalu_engine.$aalu_engine.v:610$and$1669 ($and).
+Removed top 11 bits (of 16) from port B of cell aalu_engine.$aalu_engine.v:624$eq$1735 ($eq).
+Removed top 11 bits (of 16) from port B of cell aalu_engine.$aalu_engine.v:625$eq$1737 ($eq).
+Removed top 4 bits (of 5) from port B of cell aalu_engine.$aalu_engine.v:627$add$1742 ($add).
+Removed top 1 bits (of 4) from port B of cell aalu_engine.$aalu_engine.v:156$sub$1802 ($sub).
+Removed top 1 bits (of 2) from port B of cell aalu_engine.$procmux$4520_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell aalu_engine.$procmux$4553_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell aalu_engine.$procmux$4554_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell aalu_engine.$procmux$4555_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell aalu_engine.$procmux$6630_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell aalu_engine.$procmux$6631_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell aalu_engine.$procmux$6632_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell aalu_engine.$procmux$6781_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell aalu_engine.$procmux$9265_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell aalu_engine.$procmux$9597_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell aalu_engine.$procmux$9627_CMP0 ($eq).
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:507$add$1561_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:507$add$1538_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:409$add$1107_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:409$add$1096_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:409$add$1085_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:409$add$1074_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:409$add$1063_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:409$add$1052_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:409$add$1041_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:409$add$1030_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:507$add$1515_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:507$add$1492_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:507$add$1469_Y.
+Removed top 3 bits (of 4) from wire aalu_engine.$aalu_engine.v:372$ternary$934_Y.
+Removed top 8 bits (of 16) from wire aalu_engine.$aalu_engine.v:332$ternary$887_Y.
+Removed top 3 bits (of 4) from wire aalu_engine.$aalu_engine.v:326$ternary$886_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:488$add$1389_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:488$add$1378_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:488$add$1367_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:488$add$1356_Y.
+Removed top 24 bits (of 32) from wire aalu_engine.$aalu_engine.v:610$and$1669_Y.
+Removed top 28 bits (of 32) from wire aalu_engine.$aalu_engine.v:488$add$1345_Y.
+Removed top 3 bits (of 8) from wire aalu_engine.tflags.
+Removed top 1 bits (of 5) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:23$add$2073 ($add).
+Removed top 27 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:25$sub$2076 ($sub).
+Removed top 26 bits (of 32) from port Y of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:25$sub$2076 ($sub).
+Removed top 31 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2120 ($le).
+Removed top 31 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2125 ($le).
+Removed top 30 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2130 ($le).
+Removed top 30 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2135 ($le).
+Removed top 29 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2140 ($le).
+Removed top 29 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2145 ($le).
+Removed top 29 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2150 ($le).
+Removed top 29 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2155 ($le).
+Removed top 28 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2160 ($le).
+Removed top 28 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2165 ($le).
+Removed top 28 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2170 ($le).
+Removed top 28 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2175 ($le).
+Removed top 28 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2180 ($le).
+Removed top 28 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2185 ($le).
+Removed top 28 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2190 ($le).
+Removed top 28 bits (of 32) from port A of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:54$le$2195 ($le).
+Removed top 28 bits (of 32) from mux cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:65$ternary$2243 ($mux).
+Removed top 28 bits (of 32) from port B of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:65$eq$2244 ($eq).
+Removed top 1 bits (of 2) from port B of cell $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:66$eq$2249 ($eq).
+Removed top 28 bits (of 32) from wire $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_toolkit.v:65$ternary$2243_Y.
+Removed top 15 bits (of 16) from port B of cell $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:37$eq$2041 ($eq).
+Removed top 1 bits (of 2) from port B of cell $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.$aalu_edge.v:35$eq$2056 ($eq).
+Removed top 23 bits (of 32) from port B of cell aalu_clkdiv.$aalu_clkdiv.v:35$mod$206 ($mod).
+Removed top 1 bits (of 9) from port A of cell aalu_clkdiv.$aalu_clkdiv.v:12$add$157 ($add).
+Removed top 1 bits (of 9) from port B of cell aalu_clkdiv.$aalu_clkdiv.v:12$add$157 ($add).
+Removed top 1 bits (of 9) from port Y of cell aalu_clkdiv.$aalu_clkdiv.v:12$add$157 ($add).
+Removed top 1 bits (of 9) from port A of cell aalu_clkdiv.$aalu_clkdiv.v:18$add$169 ($add).
+Removed top 1 bits (of 9) from port B of cell aalu_clkdiv.$aalu_clkdiv.v:18$add$169 ($add).
+Removed top 23 bits (of 32) from port Y of cell aalu_clkdiv.$aalu_clkdiv.v:35$add$205 ($add).
+Removed top 16 bits (of 17) from port B of cell aalu_clkdiv.$aalu_clkdiv.v:36$add$209 ($add).
+Removed top 15 bits (of 16) from port B of cell aalu_clkdiv.$aalu_clkdiv.v:37$eq$213 ($eq).
+Removed top 23 bits (of 32) from wire aalu_clkdiv.$aalu_clkdiv.v:35$add$205_Y.
+Removed top 1 bits (of 9) from wire aalu_clkdiv.sum.
+Removed top 30 address bits (of 32) from memory init port $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$auto$proc_memwr.cc:46:proc_memwr$11772 (f_queue).
+Removed top 30 address bits (of 32) from memory init port $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$auto$proc_memwr.cc:46:proc_memwr$11773 (f_queue).
+Removed top 1 address bits (of 3) from memory init port $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$auto$proc_memwr.cc:46:proc_memwr$11774 (f_queue).
+Removed top 30 address bits (of 32) from memory read port $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:55$memrd$1974$\f_queue (f_queue).
+Removed top 30 address bits (of 32) from memory read port $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:55$memrd$1973$\f_queue (f_queue).
+Removed top 30 address bits (of 32) from memory read port $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:55$memrd$1972$\f_queue (f_queue).
+Removed top 30 address bits (of 32) from memory read port $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:44$memrd$1927$\f_queue (f_queue).
+Removed top 30 address bits (of 32) from memory init port $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$auto$proc_memwr.cc:46:proc_memwr$11771 (f_queue).
+Removed top 29 bits (of 32) from port Y of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:18$add$1890 ($add).
+Removed top 30 bits (of 32) from mux cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:18$ternary$1891 ($mux).
+Removed top 29 bits (of 32) from port Y of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:18$add$1895 ($add).
+Removed top 30 bits (of 32) from mux cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:18$ternary$1896 ($mux).
+Removed top 29 bits (of 32) from port B of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:41$le$1919 ($le).
+Removed top 29 bits (of 32) from port B of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:42$lt$1921 ($lt).
+Removed top 29 bits (of 32) from port B of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:42$lt$1922 ($lt).
+Removed top 31 bits (of 32) from port B of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:47$add$1932 ($add).
+Removed top 28 bits (of 32) from port Y of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:47$add$1932 ($add).
+Removed top 28 bits (of 32) from port B of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:47$eq$1933 ($eq).
+Removed top 31 bits (of 32) from port B of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:48$sub$1935 ($sub).
+Removed top 28 bits (of 32) from port Y of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:48$sub$1935 ($sub).
+Removed top 2 bits (of 3) from port B of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:56$sub$1982 ($sub).
+Removed top 1 bits (of 3) from mux cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$procmux$11495 ($mux).
+Removed top 1 bits (of 2) from port B of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$procmux$11535_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$procmux$11647_CMP0 ($eq).
+Removed top 1 bits (of 3) from port Y of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:18$add$1890 ($add).
+Removed top 1 bits (of 3) from port Y of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:18$add$1895 ($add).
+Removed top 1 bits (of 3) from mux cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$procmux$11442 ($mux).
+Removed top 1 bits (of 3) from port Y of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:56$sub$1982 ($sub).
+Removed top 1 bits (of 3) from port A of cell $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:56$sub$1982 ($sub).
+Removed top 1 bits (of 3) from wire $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$0$memwr$\f_queue$aalu_fifo.v:56$1859_ADDR[2:0]$1913.
+Removed top 28 bits (of 32) from wire $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:47$add$1932_Y.
+Removed top 30 bits (of 32) from wire $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:18$ternary$1896_Y.
+Removed top 30 bits (of 32) from wire $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:18$add$1895_Y.
+Removed top 30 bits (of 32) from wire $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:18$ternary$1891_Y.
+Removed top 30 bits (of 32) from wire $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:18$add$1890_Y.
+Removed top 1 bits (of 3) from wire $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:56$sub$1982_Y.
+Removed top 2 bits (of 3) from wire $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$aalu_fifo.v:56$logic_and$1981_Y.
+Removed top 1 bits (of 3) from wire $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.$2$memwr$\f_queue$aalu_fifo.v:56$1859_ADDR[2:0]$1977.
+
+6.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_engine..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Removed 0 unused cells and 35 unused wires.
+<suppressed ~4 debug messages>
+
+6.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+6.11. Executing OPT pass (performing simple optimizations).
+
+6.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_engine.
+Optimizing module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module aalu_clkdiv.
+Optimizing module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+
+6.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_engine'.
+Computing hashes of 1162 cells of `\aalu_engine'.
+Finding duplicate cells in `\aalu_engine'.
+Finding identical cells in module `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 170 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 169 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 168 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 167 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+<suppressed ~9 debug messages>
+Finding identical cells in module `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 89 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 86 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Finding identical cells in module `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 109 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 108 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+<suppressed ~3 debug messages>
+Removed a total of 4 cells.
+
+6.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_engine..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~2 debug messages>
+
+6.11.4. Finished fast OPT passes.
+
+6.12. Executing SORT pass.
+
+6.13. Printing statistics.
+
+=== $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      105 wires
+      485 wire bits
+       15 public wires
+       49 public wire bits
+       10 ports
+       42 port bits
+      108 cells
+        4   $add
+       12   $check
+       11   $dff
+       11   $eq
+        1   $le
+       10   $logic_and
+        6   $logic_not
+        1   $logic_or
+        2   $lt
+        2   $mem_v2
+       43   $mux
+        1   $pmux
+        1   $reduce_or
+        3   $sub
+
+=== $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       85 wires
+      266 wire bits
+       12 public wires
+       43 public wire bits
+        8 ports
+       24 port bits
+       89 cells
+        2   $add
+       10   $check
+       15   $dff
+        9   $eq
+       14   $logic_and
+        6   $logic_not
+        3   $logic_or
+       28   $mux
+        1   $ne
+        1   $xor
+
+=== $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      162 wires
+      468 wire bits
+       42 public wires
+      215 public wire bits
+       38 ports
+      161 port bits
+      167 cells
+        2   $add
+       18   $and
+       12   $check
+       11   $dff
+       15   $eq
+       16   $le
+        9   $logic_and
+        7   $logic_not
+        2   $logic_or
+       49   $mux
+        2   $ne
+        3   $not
+        1   $shiftx
+        1   $shl
+        1   $shr
+        1   $sub
+       17   $xor
+
+=== aalu_clkdiv ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       81 wires
+      427 wire bits
+       17 public wires
+      116 public wire bits
+        8 ports
+       30 port bits
+       86 cells
+        6   $add
+       12   $check
+       16   $dff
+        7   $eq
+        1   $ge
+        6   $logic_and
+        6   $logic_not
+        3   $logic_or
+        1   $mod
+       25   $mux
+        2   $reduce_bool
+        1   $sub
+
+=== aalu_engine ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1222 wires
+     8132 wire bits
+      171 public wires
+      970 public wire bits
+       62 ports
+      346 port bits
+     1157 cells
+       24   $add
+       51   $and
+       36   $check
+       49   $dff
+       50   $eq
+        3   $ge
+        4   $gt
+        4   $le
+       80   $logic_and
+       46   $logic_not
+        8   $logic_or
+       21   $lt
+       18   $mod
+      505   $mux
+        6   $ne
+       20   $neg
+       20   $not
+       50   $or
+       55   $pmux
+        4   $reduce_bool
+       26   $reduce_or
+       47   $shift
+        8   $shiftx
+        5   $shl
+        6   $shr
+       10   $sub
+        1   $xor
+        5 submodules
+        2   $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+        1   $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+        1   $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+        1   aalu_clkdiv
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     1715 aalu_engine
+      108 $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+       89 $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+      167 $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+       86 aalu_clkdiv
+
+        +----------Count including submodules.
+        | 
+     1760 wires
+    10263 wire bits
+      272 public wires
+     1442 public wire bits
+      136 ports
+      645 port bits
+        - memories
+        - memory bits
+        - processes
+     1715 cells
+       42   $add
+       69   $and
+       94   $check
+      113   $dff
+      103   $eq
+        4   $ge
+        4   $gt
+       22   $le
+      129   $logic_and
+       77   $logic_not
+       18   $logic_or
+       25   $lt
+        4   $mem_v2
+       19   $mod
+      693   $mux
+        9   $ne
+       20   $neg
+       23   $not
+       50   $or
+       57   $pmux
+        6   $reduce_bool
+       28   $reduce_or
+       47   $shift
+        9   $shiftx
+        6   $shl
+        7   $shr
+       18   $sub
+       19   $xor
+        5 submodules
+        2   $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+        1   $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+        1   $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+        1   aalu_clkdiv
+
+6.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo...
+Checking module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000...
+Checking module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000...
+Checking module aalu_clkdiv...
+Checking module aalu_engine...
+Found and reported 0 problems.
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_engine'. Setting top module to aalu_engine.
+
+7.1. Analyzing design hierarchy..
+Top module:  \aalu_engine
+Used module:     \aalu_clkdiv
+Used module:     $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:     $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+Used module:     $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+
+7.2. Analyzing design hierarchy..
+Top module:  \aalu_engine
+Used module:     \aalu_clkdiv
+Used module:     $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:     $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+Used module:     $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+Removed 0 unused modules.
+Module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo directly or indirectly contains formal properties -> setting "keep" attribute.
+Module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000 directly or indirectly contains formal properties -> setting "keep" attribute.
+Module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000 directly or indirectly contains formal properties -> setting "keep" attribute.
+Module aalu_clkdiv directly or indirectly contains formal properties -> setting "keep" attribute.
+Module aalu_engine directly or indirectly contains formal properties -> setting "keep" attribute.
+
+8. Executing jny backend.
+
+9. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 71d735f78d
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 3% 6x read_verilog (0 sec), 3% 6x opt_expr (0 sec), ...

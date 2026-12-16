@@ -1,0 +1,14 @@
+[options]
+mode bmc
+depth 24
+timeout 600
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -formal -sv aalu_irq.v
+prep -top aalu_irq
+
+[files]
+aalu_irq.v

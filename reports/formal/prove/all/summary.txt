@@ -1,0 +1,8 @@
+aalu_fifo: PASS 0 0 (exit 0)
+aalu_clkdiv: PASS 0 0 (exit 0)
+aalu_edge: PASS 0 0 (exit 0)
+aalu_toolkit: PASS 0 0 (exit 0)
+aalu_engine: PASS 0 0 (exit 0)
+aalu_imem: PASS 0 0 (exit 0)
+aalu_irq: PASS 0 0 (exit 0)
+aalu_pinmux: PASS 0 0 (exit 0)

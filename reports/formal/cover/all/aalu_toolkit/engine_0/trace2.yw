@@ -1,0 +1,44 @@
+{
+  "format": "Yosys Witness Trace",
+  "generator": "smtbmc",
+  "clocks": [
+    {"path": ["\\clk"], "edge": "posedge", "offset": 0}
+  ],
+  "signals": [
+    {"path": ["\\clk"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\crc_align"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\crc_en_n"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\crc_init"], "width": 16, "offset": 0, "init_only": false},
+    {"path": ["\\crc_len_m1"], "width": 4, "offset": 0, "init_only": false},
+    {"path": ["\\crc_n"], "width": 16, "offset": 0, "init_only": false},
+    {"path": ["\\crc_poly"], "width": 16, "offset": 0, "init_only": false},
+    {"path": ["\\data_bit"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\encode_bit"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\err_n"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\last_n"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\line_en_n"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\line_mode"], "width": 2, "offset": 0, "init_only": false},
+    {"path": ["\\line_n"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\raw_bit"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\rst"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\run_n"], "width": 4, "offset": 0, "init_only": false},
+    {"path": ["\\stuff_en_n"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\stuff_limit"], "width": 3, "offset": 0, "init_only": false},
+    {"path": ["\\stuff_mode"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\stuff_pol"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\crc"], "width": 16, "offset": 0, "init_only": true},
+    {"path": ["\\crc_en"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\last_bit"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\line_en"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\line_st"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\run"], "width": 4, "offset": 0, "init_only": true},
+    {"path": ["\\stuff_en"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\stuff_err"], "width": 1, "offset": 0, "init_only": true}
+  ],
+  "steps": [
+    {"bits": "00000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000"},
+    {"bits": "000001011100000100000000000000000000000000000000000000000000000000000000000"},
+    {"bits": "001110000000001000000000000000000000000000000000000000000000000000000000000"},
+    {"bits": "000000000000000000000000000000000000000000000000000000000000000000000000000"}
+  ]
+}

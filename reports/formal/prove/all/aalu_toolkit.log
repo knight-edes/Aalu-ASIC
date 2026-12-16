@@ -1,0 +1,50 @@
+SBY 21:16:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit'.
+SBY 21:16:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\staged\aalu_toolkit.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit\src\aalu_toolkit.v'.
+SBY 21:16:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: abc pdr
+SBY 21:16:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] base: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:16:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] base: finished (returncode=0)
+SBY 21:16:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] prep: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit/model& yosys -ql design_prep.log design_prep.ys"
+SBY 21:16:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] prep: finished (returncode=0)
+SBY 21:16:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] aig: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit\model& yosys -ql design_aiger.log design_aiger.ys"
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] aig: Warning: Treating undriven bit aalu_toolkit.\crc_len_m1 [0] like $anyseq.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] aig: Warning: Treating a total of 1 undriven bits in aalu_toolkit like $anyseq.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] aig: finished (returncode=0)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit& yosys-abc -c "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw""
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: ======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Cannot open file "abc.rc".
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Cannot open file "..\abc.rc".
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Cannot open file "..\..\abc.rc".
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 259. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Proved output 7 in frame 0 (trivial).
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: 1 : 0 5                                                                 1     5      0.00 sec  T/O =  0  PRV =  1
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Proved output 0 in frame 1.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: 2 : 0 4 49 ~1                                                            2    56      0.01 sec  T/O =  0  PRV =  2
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Proved output 1 in frame 2.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Proved output 2 in frame 2.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Proved output 3 in frame 2.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Proved output 4 in frame 2.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Proved output 5 in frame 2.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Proved output 6 in frame 2.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: 3 : 0 4 0 0 ~50                                                          0    56      0.01 sec  T/O =  0  PRV =  8
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Block =   11  Oblig =    97  Clause =    54  Call =   319 (sat=61.1%)  Cex =   0  Start =   0
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: SAT solving =     0.00 sec ( 22.22 %)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: unsat     =     0.00 sec (  0.00 %)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: sat       =     0.00 sec ( 22.22 %)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Generalize  =     0.01 sec ( 27.78 %)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Push clause =     0.00 sec (  0.00 %)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Ternary sim =     0.00 sec (  0.00 %)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Containment =     0.00 sec (  0.00 %)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: CNF compute =     0.00 sec (  5.56 %)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: TOTAL       =     0.02 sec (100.00 %)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Property proved.  Time =     0.02 sec
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Counter-example is not available.
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: finished (returncode=0)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] engine_0: Status returned by engine: PASS
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] summary: Elapsed process time unvailable on Windows
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] summary: engine_0 (abc pdr) returned PASS
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] summary: engine_0 did not produce any traces
+SBY 21:16:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\all\aalu_toolkit] DONE (PASS, rc=0)

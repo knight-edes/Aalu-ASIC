@@ -1,0 +1,1124 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Running command `read_verilog src/aalu_pinmux.v; hierarchy -check -top aalu_pinmux; synth -top aalu_pinmux; check; stat' --
+
+1. Executing Verilog-2005 frontend: src/aalu_pinmux.v
+Parsing Verilog input from `src/aalu_pinmux.v' to AST representation.
+Generating RTLIL representation for module `\aalu_pinmux'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \aalu_pinmux
+
+2.2. Analyzing design hierarchy..
+Top module:  \aalu_pinmux
+Removed 0 unused modules.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \aalu_pinmux
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \aalu_pinmux
+Removed 0 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $src/aalu_pinmux.v:31$proc$3 in module aalu_pinmux.
+Marked 1 switch rules as full_case in process $src/aalu_pinmux.v:12$proc$2 in module aalu_pinmux.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 2 redundant assignments.
+Promoted 12 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~2 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\aalu_pinmux.$src/aalu_pinmux.v:28$proc$77'.
+Creating decoders for process `\aalu_pinmux.$src/aalu_pinmux.v:27$proc$73'.
+Creating decoders for process `\aalu_pinmux.$src/aalu_pinmux.v:28$proc$69'.
+Creating decoders for process `\aalu_pinmux.$src/aalu_pinmux.v:27$proc$65'.
+Creating decoders for process `\aalu_pinmux.$src/aalu_pinmux.v:28$proc$61'.
+Creating decoders for process `\aalu_pinmux.$src/aalu_pinmux.v:27$proc$57'.
+Creating decoders for process `\aalu_pinmux.$src/aalu_pinmux.v:28$proc$53'.
+Creating decoders for process `\aalu_pinmux.$src/aalu_pinmux.v:27$proc$49'.
+Creating decoders for process `\aalu_pinmux.$src/aalu_pinmux.v:31$proc$3'.
+     1/4: $1\i[31:0]
+     2/4: $1\gpio_oe[31:0]
+     3/4: $1\gpio_out[31:0]
+     4/4: $1\contention[31:0]
+Creating decoders for process `\aalu_pinmux.$src/aalu_pinmux.v:12$proc$2'.
+     1/2: $0\sync2[31:0]
+     2/2: $0\sync1[31:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\aalu_pinmux.\mapped_oe[3]' from process `\aalu_pinmux.$src/aalu_pinmux.v:28$proc$77'.
+No latch inferred for signal `\aalu_pinmux.\mapped_out[3]' from process `\aalu_pinmux.$src/aalu_pinmux.v:27$proc$73'.
+No latch inferred for signal `\aalu_pinmux.\mapped_oe[2]' from process `\aalu_pinmux.$src/aalu_pinmux.v:28$proc$69'.
+No latch inferred for signal `\aalu_pinmux.\mapped_out[2]' from process `\aalu_pinmux.$src/aalu_pinmux.v:27$proc$65'.
+No latch inferred for signal `\aalu_pinmux.\mapped_oe[1]' from process `\aalu_pinmux.$src/aalu_pinmux.v:28$proc$61'.
+No latch inferred for signal `\aalu_pinmux.\mapped_out[1]' from process `\aalu_pinmux.$src/aalu_pinmux.v:27$proc$57'.
+No latch inferred for signal `\aalu_pinmux.\mapped_oe[0]' from process `\aalu_pinmux.$src/aalu_pinmux.v:28$proc$53'.
+No latch inferred for signal `\aalu_pinmux.\mapped_out[0]' from process `\aalu_pinmux.$src/aalu_pinmux.v:27$proc$49'.
+No latch inferred for signal `\aalu_pinmux.\gpio_out' from process `\aalu_pinmux.$src/aalu_pinmux.v:31$proc$3'.
+No latch inferred for signal `\aalu_pinmux.\gpio_oe' from process `\aalu_pinmux.$src/aalu_pinmux.v:31$proc$3'.
+No latch inferred for signal `\aalu_pinmux.\contention' from process `\aalu_pinmux.$src/aalu_pinmux.v:31$proc$3'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\aalu_pinmux.\sync1' using process `\aalu_pinmux.$src/aalu_pinmux.v:12$proc$2'.
+  created $dff cell `$procdff$99' with positive edge clock.
+Creating register for signal `\aalu_pinmux.\sync2' using process `\aalu_pinmux.$src/aalu_pinmux.v:12$proc$2'.
+  created $dff cell `$procdff$100' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `aalu_pinmux.$src/aalu_pinmux.v:28$proc$77'.
+Removing empty process `aalu_pinmux.$src/aalu_pinmux.v:27$proc$73'.
+Removing empty process `aalu_pinmux.$src/aalu_pinmux.v:28$proc$69'.
+Removing empty process `aalu_pinmux.$src/aalu_pinmux.v:27$proc$65'.
+Removing empty process `aalu_pinmux.$src/aalu_pinmux.v:28$proc$61'.
+Removing empty process `aalu_pinmux.$src/aalu_pinmux.v:27$proc$57'.
+Removing empty process `aalu_pinmux.$src/aalu_pinmux.v:28$proc$53'.
+Removing empty process `aalu_pinmux.$src/aalu_pinmux.v:27$proc$49'.
+Found and cleaned up 1 empty switch in `\aalu_pinmux.$src/aalu_pinmux.v:31$proc$3'.
+Removing empty process `aalu_pinmux.$src/aalu_pinmux.v:31$proc$3'.
+Found and cleaned up 1 empty switch in `\aalu_pinmux.$src/aalu_pinmux.v:12$proc$2'.
+Removing empty process `aalu_pinmux.$src/aalu_pinmux.v:12$proc$2'.
+Cleaned up 2 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+<suppressed ~10 debug messages>
+
+3.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.4. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_pinmux...
+Found and reported 0 problems.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+Removed 3 unused cells and 53 unused wires.
+<suppressed ~5 debug messages>
+
+3.6. Executing OPT pass (performing simple optimizations).
+
+3.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 68 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_pinmux..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_pinmux.
+Performed a total of 0 changes.
+
+3.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 68 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.7. Executing FSM pass (extract and optimize FSM).
+
+3.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.8. Executing OPT pass (performing simple optimizations).
+
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 68 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_pinmux..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_pinmux.
+Performed a total of 0 changes.
+
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 68 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$100 ($dff) from module aalu_pinmux (D = \sync1, Q = \sync2, rval = 0).
+Adding SRST signal on $procdff$99 ($dff) from module aalu_pinmux (D = \gpio_in, Q = \sync1, rval = 0).
+
+3.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+Removed 2 unused cells and 2 unused wires.
+<suppressed ~3 debug messages>
+
+3.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_pinmux..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+3.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_pinmux.
+Performed a total of 0 changes.
+
+3.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 66 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.8.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 6) from port B of cell aalu_pinmux.$src/aalu_pinmux.v:22$sub$33 ($sub).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$36 ($or).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$36 ($or).
+Removed top 24 bits (of 32) from port B of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$36 ($or).
+Removed top 1 bits (of 6) from port B of cell aalu_pinmux.$src/aalu_pinmux.v:22$sub$37 ($sub).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$40 ($or).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$40 ($or).
+Removed top 24 bits (of 32) from port B of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$40 ($or).
+Removed top 1 bits (of 6) from port B of cell aalu_pinmux.$src/aalu_pinmux.v:22$sub$41 ($sub).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$44 ($or).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$44 ($or).
+Removed top 24 bits (of 32) from port B of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$44 ($or).
+Removed top 1 bits (of 6) from port B of cell aalu_pinmux.$src/aalu_pinmux.v:22$sub$45 ($sub).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$48 ($or).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$48 ($or).
+Removed top 24 bits (of 32) from port B of cell aalu_pinmux.$src/aalu_pinmux.v:25$or$48 ($or).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:27$shl$50 ($shl).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:27$shr$51 ($shr).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:28$shl$54 ($shl).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:28$shr$55 ($shr).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:27$shl$58 ($shl).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:27$shr$59 ($shr).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:28$shl$62 ($shl).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:28$shr$63 ($shr).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:27$shl$66 ($shl).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:27$shr$67 ($shr).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:28$shl$70 ($shl).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:28$shr$71 ($shr).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:27$shl$74 ($shl).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:27$shr$75 ($shr).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:28$shl$78 ($shl).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$src/aalu_pinmux.v:28$shr$79 ($shr).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$shr$34 ($shr).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$shl$35 ($shl).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$shr$38 ($shr).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$shl$39 ($shl).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$shr$42 ($shr).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$shl$43 ($shl).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$shr$46 ($shr).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$src/aalu_pinmux.v:25$shl$47 ($shl).
+Removed top 24 bits (of 32) from wire aalu_pinmux.$src/aalu_pinmux.v:25$shl$35_Y.
+Removed top 24 bits (of 32) from wire aalu_pinmux.$src/aalu_pinmux.v:25$shr$34_Y.
+Removed top 24 bits (of 32) from wire aalu_pinmux.$src/aalu_pinmux.v:25$shl$47_Y.
+Removed top 24 bits (of 32) from wire aalu_pinmux.$src/aalu_pinmux.v:25$shr$46_Y.
+Removed top 24 bits (of 32) from wire aalu_pinmux.$src/aalu_pinmux.v:25$shl$43_Y.
+Removed top 24 bits (of 32) from wire aalu_pinmux.$src/aalu_pinmux.v:25$shr$42_Y.
+Removed top 24 bits (of 32) from wire aalu_pinmux.$src/aalu_pinmux.v:25$shr$38_Y.
+Removed top 24 bits (of 32) from wire aalu_pinmux.$src/aalu_pinmux.v:25$shl$39_Y.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[3].rotated_in.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[3].oe.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[3].data.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[2].rotated_in.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[2].oe.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[2].data.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[1].rotated_in.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[1].oe.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[1].data.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[0].rotated_in.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[0].oe.
+Removed top 24 bits (of 32) from wire aalu_pinmux.windows[0].data.
+
+3.10. Executing PEEPOPT pass (run peephole optimizers).
+
+3.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+Removed 0 unused cells and 20 unused wires.
+<suppressed ~1 debug messages>
+
+3.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module aalu_pinmux:
+  creating $macc model for $src/aalu_pinmux.v:22$sub$45 ($sub).
+  creating $macc model for $src/aalu_pinmux.v:22$sub$41 ($sub).
+  creating $macc model for $src/aalu_pinmux.v:22$sub$37 ($sub).
+  creating $macc model for $src/aalu_pinmux.v:22$sub$33 ($sub).
+  creating $alu model for $macc $src/aalu_pinmux.v:22$sub$33.
+  creating $alu model for $macc $src/aalu_pinmux.v:22$sub$37.
+  creating $alu model for $macc $src/aalu_pinmux.v:22$sub$41.
+  creating $alu model for $macc $src/aalu_pinmux.v:22$sub$45.
+  creating $alu cell for $src/aalu_pinmux.v:22$sub$45: $auto$alumacc.cc:578:replace_alu$123
+  creating $alu cell for $src/aalu_pinmux.v:22$sub$41: $auto$alumacc.cc:578:replace_alu$126
+  creating $alu cell for $src/aalu_pinmux.v:22$sub$37: $auto$alumacc.cc:578:replace_alu$129
+  creating $alu cell for $src/aalu_pinmux.v:22$sub$33: $auto$alumacc.cc:578:replace_alu$132
+  created 4 $alu and 0 $macc cells.
+
+3.13. Executing SHARE pass (SAT-based resource sharing).
+Found 16 cells in module aalu_pinmux that may be considered for resource sharing.
+  Analyzing resource sharing options for $src/aalu_pinmux.v:28$shl$78 ($shl):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 7 candidates: $src/aalu_pinmux.v:27$shl$50 $src/aalu_pinmux.v:28$shl$54 $src/aalu_pinmux.v:27$shl$58 $src/aalu_pinmux.v:28$shl$62 $src/aalu_pinmux.v:27$shl$66 $src/aalu_pinmux.v:28$shl$70 $src/aalu_pinmux.v:27$shl$74
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$50 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$78: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$50: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$54 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$78: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$54: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$58 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$78: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$58: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$62 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$78: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$62: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$66 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$78: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$66: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$70 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$78: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$70: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$74 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$78: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$74: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:28$shr$79 ($shr):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 7 candidates: $src/aalu_pinmux.v:27$shr$51 $src/aalu_pinmux.v:28$shr$55 $src/aalu_pinmux.v:27$shr$59 $src/aalu_pinmux.v:28$shr$63 $src/aalu_pinmux.v:27$shr$67 $src/aalu_pinmux.v:28$shr$71 $src/aalu_pinmux.v:27$shr$75
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$51 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$79: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$51: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$55 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$79: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$55: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$59 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$79: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$59: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$63 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$79: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$63: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$67 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$79: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$67: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$71 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$79: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$71: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$75 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$79: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$75: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:27$shl$50 ($shl):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 6 candidates: $src/aalu_pinmux.v:28$shl$54 $src/aalu_pinmux.v:27$shl$58 $src/aalu_pinmux.v:28$shl$62 $src/aalu_pinmux.v:27$shl$66 $src/aalu_pinmux.v:28$shl$70 $src/aalu_pinmux.v:27$shl$74
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$54 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$50: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$54: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$58 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$50: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$58: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$62 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$50: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$62: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$66 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$50: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$66: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$70 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$50: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$70: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$74 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$50: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$74: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:27$shr$51 ($shr):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 6 candidates: $src/aalu_pinmux.v:28$shr$55 $src/aalu_pinmux.v:27$shr$59 $src/aalu_pinmux.v:28$shr$63 $src/aalu_pinmux.v:27$shr$67 $src/aalu_pinmux.v:28$shr$71 $src/aalu_pinmux.v:27$shr$75
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$55 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$51: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$55: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$59 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$51: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$59: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$63 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$51: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$63: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$67 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$51: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$67: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$71 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$51: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$71: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$75 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$51: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$75: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:28$shl$54 ($shl):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 5 candidates: $src/aalu_pinmux.v:27$shl$58 $src/aalu_pinmux.v:28$shl$62 $src/aalu_pinmux.v:27$shl$66 $src/aalu_pinmux.v:28$shl$70 $src/aalu_pinmux.v:27$shl$74
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$58 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$54: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$58: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$62 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$54: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$62: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$66 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$54: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$66: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$70 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$54: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$70: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$74 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$54: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$74: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:28$shr$55 ($shr):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 5 candidates: $src/aalu_pinmux.v:27$shr$59 $src/aalu_pinmux.v:28$shr$63 $src/aalu_pinmux.v:27$shr$67 $src/aalu_pinmux.v:28$shr$71 $src/aalu_pinmux.v:27$shr$75
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$59 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$55: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$59: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$63 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$55: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$63: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$67 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$55: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$67: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$71 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$55: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$71: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$75 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$55: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$75: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:27$shl$58 ($shl):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 4 candidates: $src/aalu_pinmux.v:28$shl$62 $src/aalu_pinmux.v:27$shl$66 $src/aalu_pinmux.v:28$shl$70 $src/aalu_pinmux.v:27$shl$74
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$62 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$58: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$62: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$66 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$58: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$66: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$70 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$58: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$70: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$74 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$58: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$74: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:27$shr$59 ($shr):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 4 candidates: $src/aalu_pinmux.v:28$shr$63 $src/aalu_pinmux.v:27$shr$67 $src/aalu_pinmux.v:28$shr$71 $src/aalu_pinmux.v:27$shr$75
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$63 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$59: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$63: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$67 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$59: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$67: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$71 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$59: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$71: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$75 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$59: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$75: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:28$shl$62 ($shl):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 3 candidates: $src/aalu_pinmux.v:27$shl$66 $src/aalu_pinmux.v:28$shl$70 $src/aalu_pinmux.v:27$shl$74
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$66 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$62: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$66: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$70 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$62: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$70: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$74 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$62: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$74: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:28$shr$63 ($shr):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 3 candidates: $src/aalu_pinmux.v:27$shr$67 $src/aalu_pinmux.v:28$shr$71 $src/aalu_pinmux.v:27$shr$75
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$67 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$63: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$67: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$71 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$63: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$71: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$75 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$63: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$75: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:27$shl$66 ($shl):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 2 candidates: $src/aalu_pinmux.v:28$shl$70 $src/aalu_pinmux.v:27$shl$74
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shl$70 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$66: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$70: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$74 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$66: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$74: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:27$shr$67 ($shr):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 2 candidates: $src/aalu_pinmux.v:28$shr$71 $src/aalu_pinmux.v:27$shr$75
+    Analyzing resource sharing with $src/aalu_pinmux.v:28$shr$71 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$67: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$71: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$75 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$67: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$75: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:28$shl$70 ($shl):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 1 candidates: $src/aalu_pinmux.v:27$shl$74
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shl$74 ($shl):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shl$70: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shl$74: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:28$shr$71 ($shr):
+    Found 1 activation_patterns using ctrl signal \rst.
+    Found 1 candidates: $src/aalu_pinmux.v:27$shr$75
+    Analyzing resource sharing with $src/aalu_pinmux.v:27$shr$75 ($shr):
+      Found 1 activation_patterns using ctrl signal \rst.
+      Activation pattern for cell $src/aalu_pinmux.v:28$shr$71: \rst = 1'0
+      Activation pattern for cell $src/aalu_pinmux.v:27$shr$75: \rst = 1'0
+      Size of SAT problem: 0 cells, 5 variables, 9 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: \rst = 1'0
+  Analyzing resource sharing options for $src/aalu_pinmux.v:27$shl$74 ($shl):
+    Found 1 activation_patterns using ctrl signal \rst.
+    No candidates found.
+  Analyzing resource sharing options for $src/aalu_pinmux.v:27$shr$75 ($shr):
+    Found 1 activation_patterns using ctrl signal \rst.
+    No candidates found.
+
+3.14. Executing OPT pass (performing simple optimizations).
+
+3.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 66 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_pinmux..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+3.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_pinmux.
+Performed a total of 0 changes.
+
+3.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 66 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.14.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.15. Executing MEMORY pass.
+
+3.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.17. Executing OPT pass (performing simple optimizations).
+
+3.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 66 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.17.5. Finished fast OPT passes.
+
+3.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.19. Executing OPT pass (performing simple optimizations).
+
+3.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 66 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_pinmux..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+3.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_pinmux.
+Performed a total of 0 changes.
+
+3.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 66 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.19.6. Executing OPT_SHARE pass.
+
+3.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.19.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.20. Executing TECHMAP pass (map to technology primitives).
+
+3.20.1. Executing Verilog-2005 frontend: C:\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $sdff.
+Using template $paramod$a40b3a69ab2154dca9743e30e1e84efb03b892b4\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$constmap:4e11299b961471acc3dd835ac5d80b70edf7c6ea$paramod$b4500b8e1d38591fb70e5df51e2ea025768e2ea5\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$constmap:ddb0f363d25d17965bbdff5a583c7f690da5ba7b$paramod$63279fb94d339e54d432af848aacba1975c636e2\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:2893e82b836c264e46ae19da5cfe600c192c9879$paramod$1e183f40592f784597ca01082787fdab10a410bd\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:dd584f69205fbbed45274ab06ba044fd6c13d0bb$paramod$ad850b2a2cea01477bb13d4ec27786d24f3c967f\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+No more expansions possible.
+<suppressed ~1902 debug messages>
+
+3.21. Executing OPT pass (performing simple optimizations).
+
+3.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+<suppressed ~408 debug messages>
+
+3.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 2676 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Computing hashes of 2668 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+<suppressed ~24 debug messages>
+Removed a total of 8 cells.
+
+3.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+Removed 0 unused cells and 332 unused wires.
+<suppressed ~1 debug messages>
+
+3.21.5. Finished fast OPT passes.
+
+3.22. Executing ABC pass (technology mapping using ABC).
+
+3.22.1. Summary of detected clock domains:
+  2668 cells in clk=\clk, en={ }, arst={ }, srst=\rst
+
+3.22.2. Extracting gate netlist of module `\aalu_pinmux' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, synchronously reset by \rst
+
+3.22.2.1. Executed ABC.
+Extracted 2604 gates and 2722 wires to a netlist network with 117 inputs and 128 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+3.22.2.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      651
+ABC RESULTS:            ANDNOT cells:       90
+ABC RESULTS:               MUX cells:      616
+ABC RESULTS:              NAND cells:      942
+ABC RESULTS:               NOR cells:      120
+ABC RESULTS:               NOT cells:       22
+ABC RESULTS:                OR cells:      198
+ABC RESULTS:             ORNOT cells:       73
+ABC RESULTS:              XNOR cells:        8
+ABC RESULTS:               XOR cells:        3
+ABC RESULTS:        internal signals:     2477
+ABC RESULTS:           input signals:      117
+ABC RESULTS:          output signals:      128
+Removing temp directory.
+Removing global temp directory.
+
+3.23. Executing OPT pass (performing simple optimizations).
+
+3.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+<suppressed ~73 debug messages>
+
+3.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 2787 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+Removed 0 unused cells and 430 unused wires.
+<suppressed ~9 debug messages>
+
+3.23.5. Finished fast OPT passes.
+
+3.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_pinmux'. Setting top module to aalu_pinmux.
+
+3.24.1. Analyzing design hierarchy..
+Top module:  \aalu_pinmux
+
+3.24.2. Analyzing design hierarchy..
+Top module:  \aalu_pinmux
+Removed 0 unused modules.
+
+3.25. Printing statistics.
+
+=== aalu_pinmux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     2628 wires
+     3077 wire bits
+       33 public wires
+      482 public wire bits
+       11 ports
+      278 port bits
+     2787 cells
+       90   $_ANDNOT_
+      651   $_AND_
+      616   $_MUX_
+      942   $_NAND_
+      120   $_NOR_
+       22   $_NOT_
+       73   $_ORNOT_
+      198   $_OR_
+       64   $_SDFF_PP0_
+        8   $_XNOR_
+        3   $_XOR_
+
+3.26. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_pinmux...
+Found and reported 0 problems.
+
+4. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_pinmux...
+Found and reported 0 problems.
+
+5. Printing statistics.
+
+=== aalu_pinmux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     2628 wires
+     3077 wire bits
+       33 public wires
+      482 public wire bits
+       11 ports
+      278 port bits
+     2787 cells
+       90   $_ANDNOT_
+      651   $_AND_
+      616   $_MUX_
+      942   $_NAND_
+      120   $_NOR_
+       22   $_NOT_
+       73   $_ORNOT_
+      198   $_OR_
+       64   $_SDFF_PP0_
+        8   $_XNOR_
+        3   $_XOR_
+
+End of script. Logfile hash: b534f2da90
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 2% 24x opt_expr (0 sec), 2% 15x opt_clean (0 sec), ...

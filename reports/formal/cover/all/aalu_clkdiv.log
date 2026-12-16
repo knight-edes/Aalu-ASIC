@@ -1,0 +1,37 @@
+SBY 21:17:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv'.
+SBY 21:17:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\staged\aalu_clkdiv.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv\src\aalu_clkdiv.v'.
+SBY 21:17:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: smtbmc boolector
+SBY 21:17:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] base: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:17:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] base: finished (returncode=0)
+SBY 21:17:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] prep: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv/model& yosys -ql design_prep.log design_prep.ys"
+SBY 21:17:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] prep: finished (returncode=0)
+SBY 21:17:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] smt2: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv/model& yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] smt2: finished (returncode=0)
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv& yosys-smtbmc -s boolector --presat --unroll -c --noprogress -t 24  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Solver: boolector
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Reached cover statement in step 2 at aalu_clkdiv: aalu_clkdiv.v:38.3-38.31 (_witness_.check_aalu_clkdiv_v_38_cover_75)
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Reached cover statement in step 3 at aalu_clkdiv: aalu_clkdiv.v:38.33-38.57 (_witness_.check_aalu_clkdiv_v_38_cover_78)
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: ##   0:00:00  Status: passed
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: finished (returncode=0)
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] engine_0: Status returned by engine: pass
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] summary: Elapsed process time unvailable on Windows
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] summary: engine_0 (smtbmc boolector) returned pass
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv\engine_0\trace0.vcd
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] summary:   reached cover statement aalu_clkdiv._witness_.check_aalu_clkdiv_v_38_cover_75 at aalu_clkdiv.v:38.3-38.31 step 2
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv\engine_0\trace1.vcd
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] summary:   reached cover statement aalu_clkdiv._witness_.check_aalu_clkdiv_v_38_cover_78 at aalu_clkdiv.v:38.33-38.57 step 3
+SBY 21:17:45 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\all\aalu_clkdiv] DONE (PASS, rc=0)

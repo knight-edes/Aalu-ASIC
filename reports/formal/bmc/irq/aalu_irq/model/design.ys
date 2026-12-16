@@ -1,0 +1,8 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\bmc\irq\aalu_irq/src/
+read_verilog -formal -sv aalu_irq.v
+prep -top aalu_irq
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-16T20:10:34" hostname="MSI" package="aalu_pinmux" id="0" name="default" tests="46" errors="0" failures="0" time="0" skipped="43">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:46.37-46.59" time="0" type="ASSERT" location="aalu_pinmux.v:46.37-46.59" id="_witness_.check_aalu_pinmux_v_46_assert_45">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:48.27-48.49" time="0" type="ASSERT" location="aalu_pinmux.v:48.27-48.49" id="_witness_.check_aalu_pinmux_v_48_assert_49">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:49.14-49.51" time="0" type="ASSERT" location="aalu_pinmux.v:49.14-49.51" id="_witness_.check_aalu_pinmux_v_49_assert_51">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:51.14-51.56" time="0" type="ASSERT" location="aalu_pinmux.v:51.14-51.56" id="_witness_.check_aalu_pinmux_v_51_assert_53">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_125">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_130">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_135">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_140">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_145">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_150">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_155">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_160">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_172">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_177">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_182">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_187">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_192">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_197">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_202">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_207">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_219">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_224">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_229">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_234">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_239">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_244">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_249">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_254">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_266">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_271">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_276">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_281">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_286">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_291">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_296">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:63.31-63.81" time="0" type="ASSERT" location="aalu_pinmux.v:63.31-63.81" id="_witness_.check_aalu_pinmux_v_63_assert_301">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:68.5-68.41" time="0" type="ASSERT" location="aalu_pinmux.v:68.5-68.41" id="_witness_.check_aalu_pinmux_v_68_assert_65">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:69.5-69.41" time="0" type="ASSERT" location="aalu_pinmux.v:69.5-69.41" id="_witness_.check_aalu_pinmux_v_69_assert_69">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:70.21-70.58" time="0" type="ASSERT" location="aalu_pinmux.v:70.21-70.58" id="_witness_.check_aalu_pinmux_v_70_assert_72">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:71.26-71.63" time="0" type="ASSERT" location="aalu_pinmux.v:71.26-71.63" id="_witness_.check_aalu_pinmux_v_71_assert_75">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:72.26-72.63" time="0" type="ASSERT" location="aalu_pinmux.v:72.26-72.63" id="_witness_.check_aalu_pinmux_v_72_assert_78">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:73.26-73.63" time="0" type="ASSERT" location="aalu_pinmux.v:73.26-73.63" id="_witness_.check_aalu_pinmux_v_73_assert_81">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_pinmux at aalu_pinmux.v:74.10-74.34" time="0" type="ASSERT" location="aalu_pinmux.v:74.10-74.34" id="_witness_.check_aalu_pinmux_v_74_assert_84">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_pinmux at aalu_pinmux.v:75.5-75.51" time="0" type="COVER" location="aalu_pinmux.v:75.5-75.51" id="_witness_.check_aalu_pinmux_v_75_cover_87" tracefile="engine_0\trace2.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_pinmux at aalu_pinmux.v:76.5-76.48" time="0" type="COVER" location="aalu_pinmux.v:76.5-76.48" id="_witness_.check_aalu_pinmux_v_76_cover_91" tracefile="engine_0\trace1.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_pinmux at aalu_pinmux.v:77.5-77.59" time="0" type="COVER" location="aalu_pinmux.v:77.5-77.59" id="_witness_.check_aalu_pinmux_v_77_cover_95" tracefile="engine_0\trace0.vcd">
+</testcase>
+<system-out>SBY 20:10:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux'.
+SBY 20:10:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\staged\aalu_pinmux.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux\src\aalu_pinmux.v'.
+SBY 20:10:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: smtbmc boolector
+SBY 20:10:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 20:10:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] base: finished (returncode=0)
+SBY 20:10:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 20:10:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] prep: finished (returncode=0)
+SBY 20:10:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] smt2: finished (returncode=0)
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux&amp; yosys-smtbmc -s boolector --presat --unroll -c --noprogress -t 24  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2&quot;
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Solver: boolector
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_pinmux: aalu_pinmux.v:77.5-77.59 (_witness_.check_aalu_pinmux_v_77_cover_95)
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_pinmux: aalu_pinmux.v:76.5-76.48 (_witness_.check_aalu_pinmux_v_76_cover_91)
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_pinmux: aalu_pinmux.v:75.5-75.51 (_witness_.check_aalu_pinmux_v_75_cover_87)
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: ##   0:00:00  Status: passed
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: finished (returncode=0)
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] engine_0: Status returned by engine: pass
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] summary: Elapsed process time unvailable on Windows
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] summary: engine_0 (smtbmc boolector) returned pass
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux\engine_0\trace0.vcd
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] summary:   reached cover statement aalu_pinmux._witness_.check_aalu_pinmux_v_77_cover_95 at aalu_pinmux.v:77.5-77.59 step 1
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux\engine_0\trace1.vcd
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] summary:   reached cover statement aalu_pinmux._witness_.check_aalu_pinmux_v_76_cover_91 at aalu_pinmux.v:76.5-76.48 step 1
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux\engine_0\trace2.vcd
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] summary:   reached cover statement aalu_pinmux._witness_.check_aalu_pinmux_v_75_cover_87 at aalu_pinmux.v:75.5-75.51 step 1
+SBY 20:10:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\pinmux\aalu_pinmux] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

@@ -1,0 +1,14 @@
+[options]
+mode cover
+depth 24
+timeout 600
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -formal -sv aalu_toolkit.v
+prep -top aalu_toolkit
+
+[files]
+aalu_toolkit.v

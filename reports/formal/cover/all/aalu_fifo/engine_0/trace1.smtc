@@ -1,0 +1,44 @@
+initial
+assume (= [$auto$async2sync.cc:107:execute$479] false)
+assume (= [$auto$async2sync.cc:116:execute$471] true)
+assume (= [$auto$async2sync.cc:116:execute$477] true)
+assume (= [$auto$async2sync.cc:116:execute$483] true)
+assume (= [_witness_.anyinit_procdff_377] false)
+assume (= [f_valid] false)
+assume (= [level] #b100)
+assume (= [rd] #b00)
+assume (= [wr] #b00)
+assume (= (select [mem] #b00) #b0000000000000000)
+assume (= (select [mem] #b01) #b0000000000000000)
+
+state 0
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] false)
+assume (= [rst] true)
+assume (= [wdata] #b0000000000000000)
+
+state 1
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0000000000000000)
+
+state 2
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] true)
+assume (= [push] true)
+assume (= [rst] false)
+assume (= [wdata] #b0000000000000000)
+
+state 3
+assume (= [clk] false)
+assume (= [flush] false)
+assume (= [pop] false)
+assume (= [push] false)
+assume (= [rst] false)
+assume (= [wdata] #b0000000000000000)
