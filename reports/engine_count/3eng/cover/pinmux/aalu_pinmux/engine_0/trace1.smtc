@@ -1,0 +1,25 @@
+initial
+assume (= [$auto$async2sync.cc:107:execute$790] false)
+assume (= [$auto$async2sync.cc:116:execute$782] true)
+assume (= [$auto$async2sync.cc:116:execute$788] true)
+assume (= [$auto$async2sync.cc:116:execute$794] true)
+assume (= [$auto$async2sync.cc:116:execute$818] true)
+assume (= [$auto$async2sync.cc:116:execute$824] true)
+assume (= [sync1] #b00000000000000000000000000000000)
+assume (= [sync2] #b00000000000000000000000000000000)
+
+state 0
+assume (= [clk] false)
+assume (= [engine_oe] #b101111111111111111101110)
+assume (= [engine_out] #b000000000000000000000000)
+assume (= [gpio_in] #b00000000000000000000000000000000)
+assume (= [rst] false)
+assume (= [win_base] #b000010000011111)
+
+state 1
+assume (= [clk] false)
+assume (= [engine_oe] #b000000000000000000000000)
+assume (= [engine_out] #b000000000000000000000000)
+assume (= [gpio_in] #b00000000000000000000000000000000)
+assume (= [rst] false)
+assume (= [win_base] #b000000000000000)

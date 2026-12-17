@@ -1,0 +1,15 @@
+[options]
+mode cover
+depth 24
+timeout 600
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -formal -sv aalu_irq.v
+chparam -set NUM_ENGINES 3 aalu_irq
+prep -top aalu_irq
+
+[files]
+aalu_irq.v

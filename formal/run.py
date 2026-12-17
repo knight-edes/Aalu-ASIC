@@ -56,7 +56,7 @@ ap.add_argument(
         "edge",
         "toolkit",
         "engine",
-        "imem", "irq", "pinmux",
+        "imem", "irq", "pinmux", "regfile",
     ],
 )
 
@@ -128,7 +128,7 @@ names = [
     "edge",
     "toolkit",
     "engine",
-    "imem", "irq", "pinmux",
+    "imem", "irq", "pinmux", "regfile",
 ]
 
 selected = (
@@ -272,7 +272,7 @@ for n in selected:
         f"read_verilog -formal -sv "
         + " ".join(files)
         + "\n"
-        + (f"chparam -set NUM_ENGINES {a.engines} {top}\n" if n in ("imem", "irq", "pinmux") else "")
+        + (f"chparam -set NUM_ENGINES {a.engines} {top}\n" if n in ("imem", "irq", "pinmux", "regfile") else "")
         + f"prep -top {top}\n"
         + ("setundef -anyseq\n" if a.backend == "pdr" else "")
         + "\n[files]\n"

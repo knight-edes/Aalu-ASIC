@@ -1,0 +1,69 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:04 (4)
+Elapsed process time unvailable on Windows
+engine_0 (smtbmc boolector) returned pass
+cover trace: engine_0\trace0.vcd
+cover trace: engine_0\trace0.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_701_cover_6438 at aalu_regfile.v:701.9-701.116 step 1
+cover trace: engine_0\trace1.vcd
+cover trace: engine_0\trace1.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_701_cover_5563 at aalu_regfile.v:701.9-701.116 step 1
+cover trace: engine_0\trace10.vcd
+cover trace: engine_0\trace10.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_6425 at aalu_regfile.v:699.9-699.27 step 1
+cover trace: engine_0\trace11.vcd
+cover trace: engine_0\trace11.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_5552 at aalu_regfile.v:699.48-699.70 step 1
+cover trace: engine_0\trace12.vcd
+cover trace: engine_0\trace12.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_5551 at aalu_regfile.v:699.29-699.46 step 1
+cover trace: engine_0\trace13.vcd
+cover trace: engine_0\trace13.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_5550 at aalu_regfile.v:699.9-699.27 step 1
+cover trace: engine_0\trace14.vcd
+cover trace: engine_0\trace14.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_4677 at aalu_regfile.v:699.48-699.70 step 1
+cover trace: engine_0\trace15.vcd
+cover trace: engine_0\trace15.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_4676 at aalu_regfile.v:699.29-699.46 step 1
+cover trace: engine_0\trace16.vcd
+cover trace: engine_0\trace16.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_4675 at aalu_regfile.v:699.9-699.27 step 1
+cover trace: engine_0\trace17.vcd
+cover trace: engine_0\trace17.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_3802 at aalu_regfile.v:699.48-699.70 step 1
+cover trace: engine_0\trace18.vcd
+cover trace: engine_0\trace18.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_3801 at aalu_regfile.v:699.29-699.46 step 1
+cover trace: engine_0\trace19.vcd
+cover trace: engine_0\trace19.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_3800 at aalu_regfile.v:699.9-699.27 step 1
+cover trace: engine_0\trace2.vcd
+cover trace: engine_0\trace2.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_701_cover_4688 at aalu_regfile.v:701.9-701.116 step 1
+cover trace: engine_0\trace20.vcd
+cover trace: engine_0\trace20.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_379_cover_3024 at aalu_regfile.v:379.5-379.58 step 1
+cover trace: engine_0\trace21.vcd
+cover trace: engine_0\trace21.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_378_cover_3021 at aalu_regfile.v:378.5-378.42 step 1
+cover trace: engine_0\trace3.vcd
+cover trace: engine_0\trace3.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_701_cover_3813 at aalu_regfile.v:701.9-701.116 step 1
+cover trace: engine_0\trace4.vcd
+cover trace: engine_0\trace4.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_700_cover_6428 at aalu_regfile.v:700.9-700.116 step 1
+cover trace: engine_0\trace5.vcd
+cover trace: engine_0\trace5.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_700_cover_5553 at aalu_regfile.v:700.9-700.116 step 1
+cover trace: engine_0\trace6.vcd
+cover trace: engine_0\trace6.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_700_cover_4678 at aalu_regfile.v:700.9-700.116 step 1
+cover trace: engine_0\trace7.vcd
+cover trace: engine_0\trace7.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_700_cover_3803 at aalu_regfile.v:700.9-700.116 step 1
+cover trace: engine_0\trace8.vcd
+cover trace: engine_0\trace8.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_6427 at aalu_regfile.v:699.48-699.70 step 1
+cover trace: engine_0\trace9.vcd
+cover trace: engine_0\trace9.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_6426 at aalu_regfile.v:699.29-699.46 step 1

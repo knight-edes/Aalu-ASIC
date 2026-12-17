@@ -1,0 +1,138 @@
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem'.
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\staged\aalu_imem.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem\src\aalu_imem.v'.
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: abc pdr
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] base: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] base: finished (returncode=0)
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] prep: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem/model& yosys -ql design_prep.log design_prep.ys"
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] prep: finished (returncode=0)
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] aig: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem\model& yosys -ql design_aiger.log design_aiger.ys"
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] aig: finished (returncode=0)
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem& yosys-abc -c "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw""
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: ======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Cannot open file "abc.rc".
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Cannot open file "..\abc.rc".
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Cannot open file "..\..\abc.rc".
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Warning: The last output is interpreted as a constraint.
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 299. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Proved output 1 in frame 0 (trivial).
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Proved output 2 in frame 0 (trivial).
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Proved output 3 in frame 0 (trivial).
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  3:16:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 1 : 0 7                                                                 1    10      0.08 sec  T/O =  0  PRV =  3
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Proved output 7 in frame 1.
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Proved output 8 in frame 1.
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Proved output 9 in frame 1.
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 23 ~3                                                            2    50      0.45 sec  T/O =  0  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 0 in frame 2 (retrying in next anytime pass).
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 72 ~3                                                            2    72      0.57 sec  T/O =  1  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 122 ~3                                                           2    98      0.64 sec  T/O =  1  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 129 ~3                                                           2    98      0.65 sec  T/O =  1  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 4 in frame 2 (retrying in next anytime pass).
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 178 ~3                                                           2   128      0.73 sec  T/O =  2  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 228 ~3                                                           2   158      0.79 sec  T/O =  2  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 278 ~3                                                           2   179      0.86 sec  T/O =  2  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 5 in frame 2 (retrying in next anytime pass).
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 327 ~3                                                           2   208      0.93 sec  T/O =  3  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 377 ~3                                                           2   237      1.02 sec  T/O =  3  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 396 ~3                                                           2   243      1.06 sec  T/O =  3  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 6 in frame 2 (retrying in next anytime pass).
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 396 ~3                                                           0   243      1.06 sec  T/O =  4  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 3 : 0 4 0 0 ~399                                                         0   243      1.08 sec  T/O =  4  PRV =  6
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: All outputs solved or timed out in frame 3.
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Starting new anytime pass, reusing clauses.
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  3:16:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 1 : 0 4 ~399                                                             0     0      0.00 sec  T/O =  0  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 29 14 ~399                                                         7    40      0.05 sec  T/O =  0  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 54 26 ~399                                                         7    40      0.10 sec  T/O =  0  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 56 ~399                                                         7    70      0.16 sec  T/O =  0  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 74 ~399                                                         2    78      0.21 sec  T/O =  0  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 0 in frame 2 (retrying in next anytime pass).
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 123 ~399                                                        2   100      0.29 sec  T/O =  1  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 173 ~399                                                        2   128      0.35 sec  T/O =  1  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 203 ~399                                                        2   144      0.41 sec  T/O =  1  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 4 in frame 2 (retrying in next anytime pass).
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 252 ~399                                                        2   177      0.54 sec  T/O =  2  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 289 ~399                                                        2   190      0.61 sec  T/O =  2  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 5 in frame 2 (retrying in next anytime pass).
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 338 ~399                                                        2   218      0.70 sec  T/O =  3  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 388 ~399                                                        2   245      0.78 sec  T/O =  3  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 409 ~399                                                        2   254      0.81 sec  T/O =  3  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 6 in frame 2 (retrying in next anytime pass).
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 66 409 ~399                                                        0   254      0.81 sec  T/O =  4  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 3 : 0 4 0 62 ~808                                                        0   254      0.85 sec  T/O =  4  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: All outputs solved or timed out in frame 3.
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Starting new anytime pass, reusing clauses.
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 1 : 0 4 ~870                                                             0     0      0.05 sec  T/O =  0  PRV =  6
+SBY  3:16:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 28 14 ~870                                                         6    24      0.11 sec  T/O =  0  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 33 56 ~870                                                         6    62      0.20 sec  T/O =  0  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 39 97 ~870                                                         3    86      0.33 sec  T/O =  0  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 142 ~870                                                        3   110      0.44 sec  T/O =  0  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 145 ~870                                                        2   112      0.45 sec  T/O =  0  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 0 in frame 2 (retrying in next anytime pass).
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 194 ~870                                                        2   138      0.55 sec  T/O =  1  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 244 ~870                                                        2   166      0.64 sec  T/O =  1  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 294 ~870                                                        2   186      0.73 sec  T/O =  1  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 344 ~870                                                        2   213      0.80 sec  T/O =  1  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 369 ~870                                                        2   227      0.85 sec  T/O =  1  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 4 in frame 2 (retrying in next anytime pass).
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 418 ~870                                                        2   254      0.96 sec  T/O =  2  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 468 ~870                                                        2   277      1.06 sec  T/O =  2  PRV =  6
+SBY  3:16:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 518 ~870                                                        2   302      1.14 sec  T/O =  2  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 568 ~870                                                        2   332      1.22 sec  T/O =  2  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 591 ~870                                                        2   345      1.26 sec  T/O =  2  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 5 in frame 2 (retrying in next anytime pass).
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 640 ~870                                                        2   369      1.35 sec  T/O =  3  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 690 ~870                                                        2   394      1.45 sec  T/O =  3  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 740 ~870                                                        2   419      1.55 sec  T/O =  3  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 790 ~870                                                        2   447      1.63 sec  T/O =  3  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 807 ~870                                                        2   456      1.66 sec  T/O =  3  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 6 in frame 2 (retrying in next anytime pass).
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 42 807 ~870                                                        0   456      1.66 sec  T/O =  4  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 3 : 0 4 0 38 ~1641                                                       0   456      1.73 sec  T/O =  4  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: All outputs solved or timed out in frame 3.
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Starting new anytime pass, reusing clauses.
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 1 : 0 4 ~1679                                                            0     0      0.07 sec  T/O =  0  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 7 45 ~1679                                                         3    54      0.24 sec  T/O =  0  PRV =  6
+SBY  3:16:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 17 80 ~1679                                                        3    69      0.37 sec  T/O =  0  PRV =  6
+SBY  3:16:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 28 114 ~1679                                                       3    93      0.49 sec  T/O =  0  PRV =  6
+SBY  3:16:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 30 160 ~1679                                                       3   119      0.68 sec  T/O =  0  PRV =  6
+SBY  3:16:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 37 200 ~1679                                                       3   144      0.84 sec  T/O =  0  PRV =  6
+SBY  3:16:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 41 205 ~1679                                                       3   144      0.87 sec  T/O =  0  PRV =  6
+SBY  3:16:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Timing out on output 0 in frame 2 (retrying in next anytime pass).
+SBY  3:16:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 41 254 ~1679                                                       2   172      0.99 sec  T/O =  1  PRV =  6
+SBY  3:16:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 41 304 ~1679                                                       2   195      1.12 sec  T/O =  1  PRV =  6
+SBY  3:16:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 41 354 ~1679                                                       2   225      1.21 sec  T/O =  1  PRV =  6
+SBY  3:16:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 41 404 ~1679                                                       2   245      1.31 sec  T/O =  1  PRV =  6
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 41 440 ~1679                                                       2   267      1.44 sec  T/O =  1  PRV =  6
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Proved output 4 in frame 2.
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Proved output 5 in frame 2.
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Proved output 6 in frame 2.
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 3 : 0 4 0 37 ~2103                                                       0   267      1.63 sec  T/O =  1  PRV =  9
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Starting new anytime pass, reusing clauses.
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 1 : 0 4 ~2140                                                            0     0      0.09 sec  T/O =  0  PRV =  9
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 2 : 0 4 1 ~2140                                                          1     2      0.12 sec  T/O =  0  PRV =  9
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Proved output 0 in frame 2.
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: 3 : 0 4 0 0 ~2141                                                        0     2      0.22 sec  T/O =  0  PRV = 10
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Block =   24  Oblig =  4555  Clause =  2197  Call = 26854 (sat=83.0%)  Cex =   0  Start =  85
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: SAT solving =     1.63 sec ( 29.44 %)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: unsat     =     0.22 sec (  3.93 %)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: sat       =     1.42 sec ( 25.51 %)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Generalize  =     3.66 sec ( 65.96 %)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Push clause =     0.08 sec (  1.44 %)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Ternary sim =     2.06 sec ( 37.21 %)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Containment =     0.04 sec (  0.77 %)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: CNF compute =     0.10 sec (  1.86 %)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: TOTAL       =     5.55 sec (100.00 %)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Property proved.  Time =     5.56 sec
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Counter-example is not available.
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: finished (returncode=0)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] engine_0: Status returned by engine: PASS
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:06 (6)
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] summary: Elapsed process time unvailable on Windows
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] summary: engine_0 (abc pdr) returned PASS
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] summary: engine_0 did not produce any traces
+SBY  3:16:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\imem\aalu_imem] DONE (PASS, rc=0)

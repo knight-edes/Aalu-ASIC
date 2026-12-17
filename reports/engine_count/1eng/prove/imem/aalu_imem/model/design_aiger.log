@@ -1,0 +1,581 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_aiger.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_imem'. Setting top module to aalu_imem.
+
+2.1. Analyzing design hierarchy..
+Top module:  \aalu_imem
+
+2.2. Analyzing design hierarchy..
+Top module:  \aalu_imem
+Removed 0 unused modules.
+Module aalu_imem directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing SETUNDEF pass (replace undef values with defined constants).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+<suppressed ~4 debug messages>
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 26 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 26 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_SHARE pass.
+
+6.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+6.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+6.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+6.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+Performed a total of 0 changes.
+
+6.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 26 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+6.14. Executing OPT_SHARE pass.
+
+6.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+6.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+6.18. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing TECHMAP pass (map to technology primitives).
+
+7.1. Executing Verilog-2005 frontend: C:\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+7.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $ff.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $or.
+No more expansions possible.
+<suppressed ~94 debug messages>
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 145 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+8.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+8.5. Finished fast OPT passes.
+
+9. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \mem in module \aalu_imem:
+  created 64 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 126 $mux cells.
+  write interface: 64 write mux blocks.
+
+10. Executing FORMALFF pass.
+
+11. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1336 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[62][0][0]$1334 ($mux).
+Mapping aalu_imem.$memory\mem$wren[62][0][0]$1332 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1330 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[61][0][0]$1328 ($mux).
+Mapping aalu_imem.$memory\mem$wren[61][0][0]$1326 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1324 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[60][0][0]$1322 ($mux).
+Mapping aalu_imem.$memory\mem$wren[60][0][0]$1320 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1318 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[59][0][0]$1316 ($mux).
+Mapping aalu_imem.$memory\mem$wren[59][0][0]$1314 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1312 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[58][0][0]$1310 ($mux).
+Mapping aalu_imem.$memory\mem$wren[58][0][0]$1308 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1306 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[57][0][0]$1304 ($mux).
+Mapping aalu_imem.$memory\mem$wren[57][0][0]$1302 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1300 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[56][0][0]$1298 ($mux).
+Mapping aalu_imem.$memory\mem$wren[56][0][0]$1296 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1294 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1292 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[55][0][0]$1290 ($mux).
+Mapping aalu_imem.$memory\mem$wren[55][0][0]$1288 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1286 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[54][0][0]$1284 ($mux).
+Mapping aalu_imem.$memory\mem$wren[54][0][0]$1282 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1280 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[53][0][0]$1278 ($mux).
+Mapping aalu_imem.$memory\mem$wren[53][0][0]$1276 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1274 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[52][0][0]$1272 ($mux).
+Mapping aalu_imem.$memory\mem$wren[52][0][0]$1270 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1268 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[51][0][0]$1266 ($mux).
+Mapping aalu_imem.$memory\mem$wren[51][0][0]$1264 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1262 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[50][0][0]$1260 ($mux).
+Mapping aalu_imem.$memory\mem$wren[50][0][0]$1258 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1256 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[49][0][0]$1254 ($mux).
+Mapping aalu_imem.$memory\mem$wren[49][0][0]$1252 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1250 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[48][0][0]$1248 ($mux).
+Mapping aalu_imem.$memory\mem$wren[48][0][0]$1246 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1244 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1242 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1240 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[47][0][0]$1238 ($mux).
+Mapping aalu_imem.$memory\mem$wren[47][0][0]$1236 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1234 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[46][0][0]$1232 ($mux).
+Mapping aalu_imem.$memory\mem$wren[46][0][0]$1230 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1228 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[45][0][0]$1226 ($mux).
+Mapping aalu_imem.$memory\mem$wren[45][0][0]$1224 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1222 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[44][0][0]$1220 ($mux).
+Mapping aalu_imem.$memory\mem$wren[44][0][0]$1218 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1216 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[43][0][0]$1214 ($mux).
+Mapping aalu_imem.$memory\mem$wren[43][0][0]$1212 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1210 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[42][0][0]$1208 ($mux).
+Mapping aalu_imem.$memory\mem$wren[42][0][0]$1206 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1204 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[41][0][0]$1202 ($mux).
+Mapping aalu_imem.$memory\mem$wren[41][0][0]$1200 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1198 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[40][0][0]$1196 ($mux).
+Mapping aalu_imem.$memory\mem$wren[40][0][0]$1194 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1192 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1190 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[39][0][0]$1188 ($mux).
+Mapping aalu_imem.$memory\mem$wren[39][0][0]$1186 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1184 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[38][0][0]$1182 ($mux).
+Mapping aalu_imem.$memory\mem$wren[38][0][0]$1180 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1178 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[37][0][0]$1176 ($mux).
+Mapping aalu_imem.$memory\mem$wren[37][0][0]$1174 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1172 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[36][0][0]$1170 ($mux).
+Mapping aalu_imem.$memory\mem$wren[36][0][0]$1168 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1166 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[35][0][0]$1164 ($mux).
+Mapping aalu_imem.$memory\mem$wren[35][0][0]$1162 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1160 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[34][0][0]$1158 ($mux).
+Mapping aalu_imem.$memory\mem$wren[34][0][0]$1156 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1154 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[33][0][0]$1152 ($mux).
+Mapping aalu_imem.$memory\mem$wren[33][0][0]$1150 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1148 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[32][0][0]$1146 ($mux).
+Mapping aalu_imem.$memory\mem$wren[32][0][0]$1144 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1142 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1140 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1138 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$1136 ($eq).
+Mapping aalu_imem.$memory\mem$wrmux[31][0][0]$1134 ($mux).
+Mapping aalu_imem.$memory\mem$wren[31][0][0]$1132 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1130 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[30][0][0]$1128 ($mux).
+Mapping aalu_imem.$memory\mem$wren[30][0][0]$1126 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1124 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[29][0][0]$1122 ($mux).
+Mapping aalu_imem.$memory\mem$wren[29][0][0]$1120 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1118 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[28][0][0]$1116 ($mux).
+Mapping aalu_imem.$memory\mem$wren[28][0][0]$1114 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1112 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[27][0][0]$1110 ($mux).
+Mapping aalu_imem.$memory\mem$wren[27][0][0]$1108 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1106 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[26][0][0]$1104 ($mux).
+Mapping aalu_imem.$memory\mem$wren[26][0][0]$1102 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1100 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[25][0][0]$1098 ($mux).
+Mapping aalu_imem.$memory\mem$wren[25][0][0]$1096 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1094 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[24][0][0]$1092 ($mux).
+Mapping aalu_imem.$memory\mem$wren[24][0][0]$1090 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1088 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1086 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[23][0][0]$1084 ($mux).
+Mapping aalu_imem.$memory\mem$wren[23][0][0]$1082 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1080 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[22][0][0]$1078 ($mux).
+Mapping aalu_imem.$memory\mem$wren[22][0][0]$1076 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1074 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[21][0][0]$1072 ($mux).
+Mapping aalu_imem.$memory\mem$wren[21][0][0]$1070 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1068 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[20][0][0]$1066 ($mux).
+Mapping aalu_imem.$memory\mem$wren[20][0][0]$1064 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1062 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[19][0][0]$1060 ($mux).
+Mapping aalu_imem.$memory\mem$wren[19][0][0]$1058 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1056 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[18][0][0]$1054 ($mux).
+Mapping aalu_imem.$memory\mem$wren[18][0][0]$1052 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1050 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[17][0][0]$1048 ($mux).
+Mapping aalu_imem.$memory\mem$wren[17][0][0]$1046 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1044 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[16][0][0]$1042 ($mux).
+Mapping aalu_imem.$memory\mem$wren[16][0][0]$1040 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1038 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1036 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1034 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$1032 ($eq).
+Mapping aalu_imem.$memory\mem$wrmux[15][0][0]$1030 ($mux).
+Mapping aalu_imem.$memory\mem$wren[15][0][0]$1028 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1026 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[14][0][0]$1024 ($mux).
+Mapping aalu_imem.$memory\mem$wren[14][0][0]$1022 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1020 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[13][0][0]$1018 ($mux).
+Mapping aalu_imem.$memory\mem$wren[13][0][0]$1016 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1014 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[12][0][0]$1012 ($mux).
+Mapping aalu_imem.$memory\mem$wren[12][0][0]$1010 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1008 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[11][0][0]$1006 ($mux).
+Mapping aalu_imem.$memory\mem$wren[11][0][0]$1004 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$1002 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[10][0][0]$1000 ($mux).
+Mapping aalu_imem.$memory\mem$wren[10][0][0]$998 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$996 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[9][0][0]$994 ($mux).
+Mapping aalu_imem.$memory\mem$wren[9][0][0]$992 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$990 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[8][0][0]$988 ($mux).
+Mapping aalu_imem.$memory\mem$wren[8][0][0]$986 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$984 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$982 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$980 ($eq).
+Mapping aalu_imem.$memory\mem$wrmux[7][0][0]$978 ($mux).
+Mapping aalu_imem.$memory\mem$wren[7][0][0]$976 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$974 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$972 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[6][0][0]$970 ($mux).
+Mapping aalu_imem.$memory\mem$wren[6][0][0]$968 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$966 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$964 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$962 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[5][0][0]$960 ($mux).
+Mapping aalu_imem.$memory\mem$wren[5][0][0]$958 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$956 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$954 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[4][0][0]$952 ($mux).
+Mapping aalu_imem.$memory\mem$wren[4][0][0]$950 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$948 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$946 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$944 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$942 ($eq).
+Mapping aalu_imem.$memory\mem$wrmux[3][0][0]$940 ($mux).
+Mapping aalu_imem.$memory\mem$wren[3][0][0]$938 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$936 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$934 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[2][0][0]$932 ($mux).
+Mapping aalu_imem.$memory\mem$wren[2][0][0]$930 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$928 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$926 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$924 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$922 ($eq).
+Mapping aalu_imem.$memory\mem$wrmux[1][0][0]$920 ($mux).
+Mapping aalu_imem.$memory\mem$wren[1][0][0]$918 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$916 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$914 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$912 ($eq).
+Mapping aalu_imem.$memory\mem$wrmux[0][0][0]$910 ($mux).
+Mapping aalu_imem.$memory\mem$wren[0][0][0]$908 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$906 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$904 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$902 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$900 ($eq).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$898 ($eq).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$896 ($eq).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$894 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:100:addr_decode$892 ($and).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$890 ($eq).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$888 ($eq).
+Mapping aalu_imem.$auto$memory_map.cc:95:addr_decode$886 ($eq).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][31]$883 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][30]$880 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][29]$877 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][28]$874 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][27]$871 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][26]$868 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][25]$865 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][24]$862 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][23]$859 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][22]$856 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][21]$853 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][20]$850 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][19]$847 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][18]$844 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][17]$841 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][16]$838 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][15]$835 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][14]$832 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][13]$829 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][12]$826 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][11]$823 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][10]$820 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][9]$817 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][8]$814 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][7]$811 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][6]$808 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][5]$805 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][4]$802 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][3]$799 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][2]$796 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][1]$793 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][5][0]$790 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][15]$787 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][14]$784 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][13]$781 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][12]$778 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][11]$775 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][10]$772 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][9]$769 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][8]$766 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][7]$763 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][6]$760 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][5]$757 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][4]$754 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][3]$751 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][2]$748 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][1]$745 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][4][0]$742 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][3][7]$739 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][3][6]$736 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][3][5]$733 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][3][4]$730 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][3][3]$727 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][3][2]$724 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][3][1]$721 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][3][0]$718 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][2][3]$715 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][2][2]$712 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][2][1]$709 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][2][0]$706 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][1][1]$703 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][1][0]$700 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[1][0][0]$697 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][31]$694 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][30]$691 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][29]$688 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][28]$685 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][27]$682 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][26]$679 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][25]$676 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][24]$673 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][23]$670 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][22]$667 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][21]$664 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][20]$661 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][19]$658 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][18]$655 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][17]$652 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][16]$649 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][15]$646 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][14]$643 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][13]$640 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][12]$637 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][11]$634 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][10]$631 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][9]$628 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][8]$625 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][7]$622 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][6]$619 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][5]$616 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][4]$613 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][3]$610 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][2]$607 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][1]$604 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][5][0]$601 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][15]$598 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][14]$595 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][13]$592 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][12]$589 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][11]$586 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][10]$583 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][9]$580 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][8]$577 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][7]$574 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][6]$571 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][5]$568 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][4]$565 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][3]$562 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][2]$559 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][1]$556 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][4][0]$553 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][3][7]$550 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][3][6]$547 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][3][5]$544 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][3][4]$541 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][3][3]$538 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][3][2]$535 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][3][1]$532 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][3][0]$529 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][2][3]$526 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][2][2]$523 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][2][1]$520 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][2][0]$517 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][1][1]$514 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][1][0]$511 ($mux).
+Mapping aalu_imem.$memory\mem$rdmux[0][0][0]$508 ($mux).
+Mapping aalu_imem.$memory\mem$wren[63][0][0]$1338 ($and).
+Mapping aalu_imem.$memory\mem$wrmux[63][0][0]$1340 ($mux).
+
+12. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+13. Executing SETUNDEF pass (replace undef values with defined constants).
+
+14. Executing AIGMAP pass (map logic to AIG).
+Module aalu_imem: replaced 3175 cells with 22102 new cells, skipped 249 cells.
+  replaced 3 cell types:
+    3078 $_MUX_
+      41 $_OR_
+      56 $_XOR_
+  not replaced 8 cell types:
+     154 $_AND_
+       6 $_FF_
+      17 $_NOT_
+       1 $anyconst
+      65 $anyinit
+       2 $anyseq
+       3 $assert
+       1 $assume
+
+15. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 0 unused cells and 493 unused wires.
+<suppressed ~1 debug messages>
+
+16. Printing statistics.
+
+=== aalu_imem ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    22287 wires
+    23377 wire bits
+       75 public wires
+     1115 public wire bits
+        5 ports
+       30 port bits
+    22351 cells
+     9597   $_AND_
+        6   $_FF_
+    12676   $_NOT_
+        1   $anyconst
+       65   $anyinit
+        2   $anyseq
+        3   $assert
+        1   $assume
+
+17. Executing AIGER backend.
+
+End of script. Logfile hash: e33f6bf90b
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 4% 4x opt_merge (0 sec), 4% 4x opt_expr (0 sec), ...

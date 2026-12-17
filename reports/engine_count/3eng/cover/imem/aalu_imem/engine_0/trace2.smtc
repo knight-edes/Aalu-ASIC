@@ -1,0 +1,34 @@
+initial
+assume (= [$auto$async2sync.cc:107:execute$180] false)
+assume (= [$auto$async2sync.cc:116:execute$178] true)
+assume (= [$auto$async2sync.cc:116:execute$184] true)
+assume (= [$auto$async2sync.cc:116:execute$190] true)
+assume (= [$auto$async2sync.cc:116:execute$196] true)
+assume (= [$auto$async2sync.cc:116:execute$238] true)
+assume (= [$auto$async2sync.cc:116:execute$244] true)
+assume (= [$auto$async2sync.cc:116:execute$250] true)
+assume (= [f_written] false)
+assume (= (select [mem] #b011111) #b0000000000000000)
+assume (= (select [mem] #b000000) #b0000000000000000)
+assume (= (select [mem] #b011110) #b0000000000000000)
+
+state 0
+assume (= [clk] false)
+assume (= [fetch_addr] #b000000000000000000)
+assume (= [wr_addr] #b011111)
+assume (= [wr_data] #b0000000000000000)
+assume (= [wr_en] true)
+
+state 1
+assume (= [clk] false)
+assume (= [fetch_addr] #b011110011111011111)
+assume (= [wr_addr] #b011111)
+assume (= [wr_data] #b0000000000000000)
+assume (= [wr_en] true)
+
+state 2
+assume (= [clk] false)
+assume (= [fetch_addr] #b000000000000000000)
+assume (= [wr_addr] #b000000)
+assume (= [wr_data] #b0000000000000000)
+assume (= [wr_en] false)

@@ -1,0 +1,10 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\regfile\aalu_regfile/src/
+read_verilog -formal -sv aalu_regfile.v
+chparam -set NUM_ENGINES 4 aalu_regfile
+prep -top aalu_regfile
+setundef -anyseq
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

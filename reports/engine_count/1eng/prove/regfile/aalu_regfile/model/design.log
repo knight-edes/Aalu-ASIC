@@ -1,0 +1,2537 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: aalu_regfile.v
+Parsing formal SystemVerilog input from `aalu_regfile.v' to AST representation.
+Generating RTLIL representation for module `\aalu_regfile'.
+Successfully finished Verilog frontend.
+Parameter \NUM_ENGINES = 1
+
+2. Executing AST frontend in derive mode using pre-parsed AST for module `\aalu_regfile'.
+Parameter \NUM_ENGINES = 1
+Generating RTLIL representation for module `$paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000001'.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \aalu_regfile
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \aalu_regfile
+Removed 0 unused modules.
+Module aalu_regfile directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 76 switch rules as full_case in process $aalu_regfile.v:388$proc$2566 in module aalu_regfile.
+Marked 1 switch rules as full_case in process $aalu_regfile.v:236$proc$2563 in module aalu_regfile.
+Marked 2 switch rules as full_case in process $aalu_regfile.v:363$proc$2458 in module aalu_regfile.
+Marked 1 switch rules as full_case in process $aalu_regfile.v:230$proc$2454 in module aalu_regfile.
+Marked 7 switch rules as full_case in process $aalu_regfile.v:208$proc$2445 in module aalu_regfile.
+Marked 42 switch rules as full_case in process $aalu_regfile.v:75$proc$2416 in module aalu_regfile.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 19 redundant assignments.
+Promoted 192 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\aalu_regfile.$aalu_regfile.v:361$proc$3441'.
+  Set init value: \f_valid = 1'0
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~195 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:361$proc$3441'.
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+     1/193: $aalu_regfile.v:698$assert$3264_EN
+     2/193: $aalu_regfile.v:697$assert$3262_EN
+     3/193: $aalu_regfile.v:696$assert$3260_EN
+     4/193: $aalu_regfile.v:691$assert$3229_EN
+     5/193: $aalu_regfile.v:690$assert$3227_EN
+     6/193: $aalu_regfile.v:689$assert$3225_EN
+     7/193: $aalu_regfile.v:688$assert$3223_EN
+     8/193: $aalu_regfile.v:685$assert$3215_EN
+     9/193: $aalu_regfile.v:684$assert$3213_EN
+    10/193: $aalu_regfile.v:683$assert$3211_EN
+    11/193: $aalu_regfile.v:680$assert$3209_EN
+    12/193: $aalu_regfile.v:679$assert$3207_EN
+    13/193: $aalu_regfile.v:678$assert$3205_EN
+    14/193: $aalu_regfile.v:675$assert$3202_EN
+    15/193: $aalu_regfile.v:674$assert$3200_EN
+    16/193: $aalu_regfile.v:673$assert$3198_EN
+    17/193: $aalu_regfile.v:670$assert$3190_EN
+    18/193: $aalu_regfile.v:669$assert$3188_EN
+    19/193: $aalu_regfile.v:668$assert$3186_EN
+    20/193: $aalu_regfile.v:665$assert$3183_EN
+    21/193: $aalu_regfile.v:664$assert$3181_EN
+    22/193: $aalu_regfile.v:663$assert$3179_EN
+    23/193: $aalu_regfile.v:660$assert$3171_EN
+    24/193: $aalu_regfile.v:659$assert$3169_EN
+    25/193: $aalu_regfile.v:658$assert$3167_EN
+    26/193: $aalu_regfile.v:655$assert$3164_EN
+    27/193: $aalu_regfile.v:654$assert$3162_EN
+    28/193: $aalu_regfile.v:653$assert$3160_EN
+    29/193: $aalu_regfile.v:652$assert$3158_EN
+    30/193: $aalu_regfile.v:651$assert$3156_EN
+    31/193: $aalu_regfile.v:648$assert$3148_EN
+    32/193: $aalu_regfile.v:647$assert$3146_EN
+    33/193: $aalu_regfile.v:646$assert$3144_EN
+    34/193: $aalu_regfile.v:643$assert$3142_EN
+    35/193: $aalu_regfile.v:642$assert$3140_EN
+    36/193: $aalu_regfile.v:641$assert$3138_EN
+    37/193: $aalu_regfile.v:638$assert$3136_EN
+    38/193: $aalu_regfile.v:637$assert$3134_EN
+    39/193: $aalu_regfile.v:636$assert$3132_EN
+    40/193: $aalu_regfile.v:633$assert$3129_EN
+    41/193: $aalu_regfile.v:632$assert$3127_EN
+    42/193: $aalu_regfile.v:631$assert$3125_EN
+    43/193: $aalu_regfile.v:630$assert$3123_EN
+    44/193: $aalu_regfile.v:629$assert$3121_EN
+    45/193: $aalu_regfile.v:626$assert$3113_EN
+    46/193: $aalu_regfile.v:625$assert$3111_EN
+    47/193: $aalu_regfile.v:624$assert$3109_EN
+    48/193: $aalu_regfile.v:621$assert$3107_EN
+    49/193: $aalu_regfile.v:620$assert$3105_EN
+    50/193: $aalu_regfile.v:619$assert$3103_EN
+    51/193: $aalu_regfile.v:616$assert$3101_EN
+    52/193: $aalu_regfile.v:615$assert$3099_EN
+    53/193: $aalu_regfile.v:614$assert$3097_EN
+    54/193: $aalu_regfile.v:611$assert$3094_EN
+    55/193: $aalu_regfile.v:610$assert$3092_EN
+    56/193: $aalu_regfile.v:609$assert$3090_EN
+    57/193: $aalu_regfile.v:606$assert$3082_EN
+    58/193: $aalu_regfile.v:605$assert$3080_EN
+    59/193: $aalu_regfile.v:604$assert$3078_EN
+    60/193: $aalu_regfile.v:601$assert$3075_EN
+    61/193: $aalu_regfile.v:600$assert$3073_EN
+    62/193: $aalu_regfile.v:599$assert$3071_EN
+    63/193: $aalu_regfile.v:596$assert$3063_EN
+    64/193: $aalu_regfile.v:595$assert$3061_EN
+    65/193: $aalu_regfile.v:594$assert$3059_EN
+    66/193: $aalu_regfile.v:591$assert$3056_EN
+    67/193: $aalu_regfile.v:590$assert$3054_EN
+    68/193: $aalu_regfile.v:589$assert$3052_EN
+    69/193: $aalu_regfile.v:586$assert$3044_EN
+    70/193: $aalu_regfile.v:585$assert$3042_EN
+    71/193: $aalu_regfile.v:584$assert$3040_EN
+    72/193: $aalu_regfile.v:581$assert$3037_EN
+    73/193: $aalu_regfile.v:580$assert$3035_EN
+    74/193: $aalu_regfile.v:579$assert$3033_EN
+    75/193: $aalu_regfile.v:578$assert$3031_EN
+    76/193: $aalu_regfile.v:575$assert$3023_EN
+    77/193: $aalu_regfile.v:574$assert$3021_EN
+    78/193: $aalu_regfile.v:573$assert$3019_EN
+    79/193: $aalu_regfile.v:570$assert$3017_EN
+    80/193: $aalu_regfile.v:569$assert$3015_EN
+    81/193: $aalu_regfile.v:568$assert$3013_EN
+    82/193: $aalu_regfile.v:565$assert$3010_EN
+    83/193: $aalu_regfile.v:564$assert$3008_EN
+    84/193: $aalu_regfile.v:563$assert$3006_EN
+    85/193: $aalu_regfile.v:560$assert$2998_EN
+    86/193: $aalu_regfile.v:559$assert$2996_EN
+    87/193: $aalu_regfile.v:558$assert$2994_EN
+    88/193: $aalu_regfile.v:555$assert$2991_EN
+    89/193: $aalu_regfile.v:554$assert$2989_EN
+    90/193: $aalu_regfile.v:553$assert$2987_EN
+    91/193: $aalu_regfile.v:550$assert$2979_EN
+    92/193: $aalu_regfile.v:549$assert$2977_EN
+    93/193: $aalu_regfile.v:548$assert$2975_EN
+    94/193: $aalu_regfile.v:545$assert$2972_EN
+    95/193: $aalu_regfile.v:544$assert$2970_EN
+    96/193: $aalu_regfile.v:543$assert$2968_EN
+    97/193: $aalu_regfile.v:542$assert$2966_EN
+    98/193: $aalu_regfile.v:539$assert$2958_EN
+    99/193: $aalu_regfile.v:538$assert$2956_EN
+   100/193: $aalu_regfile.v:537$assert$2954_EN
+   101/193: $aalu_regfile.v:534$assert$2952_EN
+   102/193: $aalu_regfile.v:533$assert$2950_EN
+   103/193: $aalu_regfile.v:532$assert$2948_EN
+   104/193: $aalu_regfile.v:529$assert$2945_EN
+   105/193: $aalu_regfile.v:528$assert$2943_EN
+   106/193: $aalu_regfile.v:527$assert$2941_EN
+   107/193: $aalu_regfile.v:526$assert$2939_EN
+   108/193: $aalu_regfile.v:525$assert$2937_EN
+   109/193: $aalu_regfile.v:524$assert$2935_EN
+   110/193: $aalu_regfile.v:521$assert$2927_EN
+   111/193: $aalu_regfile.v:520$assert$2925_EN
+   112/193: $aalu_regfile.v:519$assert$2923_EN
+   113/193: $aalu_regfile.v:516$assert$2921_EN
+   114/193: $aalu_regfile.v:515$assert$2919_EN
+   115/193: $aalu_regfile.v:514$assert$2917_EN
+   116/193: $aalu_regfile.v:511$assert$2915_EN
+   117/193: $aalu_regfile.v:510$assert$2913_EN
+   118/193: $aalu_regfile.v:509$assert$2911_EN
+   119/193: $aalu_regfile.v:506$assert$2909_EN
+   120/193: $aalu_regfile.v:505$assert$2907_EN
+   121/193: $aalu_regfile.v:504$assert$2905_EN
+   122/193: $aalu_regfile.v:501$assert$2902_EN
+   123/193: $aalu_regfile.v:500$assert$2900_EN
+   124/193: $aalu_regfile.v:499$assert$2898_EN
+   125/193: $aalu_regfile.v:498$assert$2896_EN
+   126/193: $aalu_regfile.v:495$assert$2888_EN
+   127/193: $aalu_regfile.v:494$assert$2886_EN
+   128/193: $aalu_regfile.v:493$assert$2884_EN
+   129/193: $aalu_regfile.v:490$assert$2882_EN
+   130/193: $aalu_regfile.v:489$assert$2880_EN
+   131/193: $aalu_regfile.v:488$assert$2878_EN
+   132/193: $aalu_regfile.v:485$assert$2875_EN
+   133/193: $aalu_regfile.v:484$assert$2873_EN
+   134/193: $aalu_regfile.v:483$assert$2871_EN
+   135/193: $aalu_regfile.v:482$assert$2869_EN
+   136/193: $aalu_regfile.v:479$assert$2861_EN
+   137/193: $aalu_regfile.v:478$assert$2859_EN
+   138/193: $aalu_regfile.v:477$assert$2857_EN
+   139/193: $aalu_regfile.v:474$assert$2855_EN
+   140/193: $aalu_regfile.v:473$assert$2853_EN
+   141/193: $aalu_regfile.v:472$assert$2851_EN
+   142/193: $aalu_regfile.v:469$assert$2848_EN
+   143/193: $aalu_regfile.v:468$assert$2846_EN
+   144/193: $aalu_regfile.v:467$assert$2844_EN
+   145/193: $aalu_regfile.v:466$assert$2842_EN
+   146/193: $aalu_regfile.v:465$assert$2840_EN
+   147/193: $aalu_regfile.v:464$assert$2838_EN
+   148/193: $aalu_regfile.v:463$assert$2836_EN
+   149/193: $aalu_regfile.v:462$assert$2834_EN
+   150/193: $aalu_regfile.v:459$assert$2826_EN
+   151/193: $aalu_regfile.v:458$assert$2824_EN
+   152/193: $aalu_regfile.v:457$assert$2822_EN
+   153/193: $aalu_regfile.v:454$assert$2820_EN
+   154/193: $aalu_regfile.v:453$assert$2818_EN
+   155/193: $aalu_regfile.v:452$assert$2816_EN
+   156/193: $aalu_regfile.v:449$assert$2814_EN
+   157/193: $aalu_regfile.v:448$assert$2812_EN
+   158/193: $aalu_regfile.v:447$assert$2810_EN
+   159/193: $aalu_regfile.v:444$assert$2808_EN
+   160/193: $aalu_regfile.v:443$assert$2806_EN
+   161/193: $aalu_regfile.v:442$assert$2804_EN
+   162/193: $aalu_regfile.v:439$assert$2802_EN
+   163/193: $aalu_regfile.v:438$assert$2800_EN
+   164/193: $aalu_regfile.v:437$assert$2798_EN
+   165/193: $aalu_regfile.v:434$assert$2796_EN
+   166/193: $aalu_regfile.v:433$assert$2794_EN
+   167/193: $aalu_regfile.v:432$assert$2792_EN
+   168/193: $aalu_regfile.v:429$assert$2789_EN
+   169/193: $aalu_regfile.v:428$assert$2787_EN
+   170/193: $aalu_regfile.v:427$assert$2785_EN
+   171/193: $aalu_regfile.v:426$assert$2783_EN
+   172/193: $aalu_regfile.v:425$assert$2781_EN
+   173/193: $aalu_regfile.v:422$assert$2773_EN
+   174/193: $aalu_regfile.v:421$assert$2771_EN
+   175/193: $aalu_regfile.v:420$assert$2769_EN
+   176/193: $aalu_regfile.v:417$assert$2767_EN
+   177/193: $aalu_regfile.v:416$assert$2765_EN
+   178/193: $aalu_regfile.v:415$assert$2763_EN
+   179/193: $aalu_regfile.v:412$assert$2761_EN
+   180/193: $aalu_regfile.v:411$assert$2759_EN
+   181/193: $aalu_regfile.v:410$assert$2757_EN
+   182/193: $aalu_regfile.v:407$assert$2754_EN
+   183/193: $aalu_regfile.v:406$assert$2752_EN
+   184/193: $aalu_regfile.v:405$assert$2750_EN
+   185/193: $aalu_regfile.v:402$assert$2742_EN
+   186/193: $aalu_regfile.v:401$assert$2740_EN
+   187/193: $aalu_regfile.v:400$assert$2738_EN
+   188/193: $aalu_regfile.v:397$assert$2735_EN
+   189/193: $aalu_regfile.v:396$assert$2733_EN
+   190/193: $aalu_regfile.v:395$assert$2731_EN
+   191/193: $aalu_regfile.v:392$assert$2723_EN
+   192/193: $aalu_regfile.v:391$assert$2721_EN
+   193/193: $aalu_regfile.v:390$assert$2719_EN
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+     1/38: $0\status_sel[0:0]
+     2/38: $0\status_n[2:0]
+     3/38: $0\match_mask[15:0]
+     4/38: $0\match_val[15:0]
+     5/38: $0\edge_period[0:0]
+     6/38: $0\edge_mode[1:0]
+     7/38: $0\edge_pin[2:0]
+     8/38: $0\stuff_pol[0:0]
+     9/38: $0\stuff_mode[0:0]
+    10/38: $0\stuff_limit[2:0]
+    11/38: $0\line_mode[1:0]
+    12/38: $0\crc_init[15:0]
+    13/38: $0\crc_poly[15:0]
+    14/38: $0\crc_align[0:0]
+    15/38: $0\crc_len_m1[3:0]
+    16/38: $0\win_base[4:0]
+    17/38: $0\progbase[5:0]
+    18/38: $0\jmp_pin[2:0]
+    19/38: $0\in_base[2:0]
+    20/38: $0\side_pindir[0:0]
+    21/38: $0\side_en[0:0]
+    22/38: $0\sideset_count[2:0]
+    23/38: $0\sideset_base[2:0]
+    24/38: $0\set_count[2:0]
+    25/38: $0\set_base[2:0]
+    26/38: $0\out_count[3:0]
+    27/38: $0\out_base[2:0]
+    28/38: $0\pull_thresh[3:0]
+    29/38: $0\push_thresh[3:0]
+    30/38: $0\out_shiftdir[0:0]
+    31/38: $0\in_shiftdir[0:0]
+    32/38: $0\autopull[0:0]
+    33/38: $0\autopush[0:0]
+    34/38: $0\jmp_sel[2:0]
+    35/38: $0\wrap_top[4:0]
+    36/38: $0\wrap_bottom[4:0]
+    37/38: $0\clkdiv_frac[7:0]
+    38/38: $0\clkdiv_int[15:0]
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:385$proc$2552'.
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:384$proc$2541'.
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:383$proc$2530'.
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:382$proc$2519'.
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:381$proc$2508'.
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:363$proc$2458'.
+     1/6: $aalu_regfile.v:373$assert$2482_EN
+     2/6: $aalu_regfile.v:372$assert$2480_EN
+     3/6: $aalu_regfile.v:371$assert$2478_EN
+     4/6: $aalu_regfile.v:369$assert$2477_EN
+     5/6: $aalu_regfile.v:367$assert$2472_EN
+     6/6: $aalu_regfile.v:366$assert$2470_EN
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:362$proc$2457'.
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:230$proc$2454'.
+     1/1: $0\engine_en[0:0]
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+     1/23: $2\rx_pop[0:0]
+     2/23: $2\force_instr[15:0]
+     3/23: $2\force_valid[0:0]
+     4/23: $2\tx_wdata[15:0]
+     5/23: $2\tx_push[0:0]
+     6/23: $1\rx_pop[0:0]
+     7/23: $1\force_instr[15:0]
+     8/23: $1\force_valid[0:0]
+     9/23: $1\tx_wdata[15:0]
+    10/23: $1\tx_push[0:0]
+    11/23: $3\imem_wr_en[0:0]
+    12/23: $2\engine_restart[0:0]
+    13/23: $2\imem_wr_en[0:0]
+    14/23: $2\host_irq_clr[7:0]
+    15/23: $2\host_irq_set[7:0]
+    16/23: $2\fifo_flush[0:0]
+    17/23: $2\div_restart[0:0]
+    18/23: $1\imem_wr_en[0:0]
+    19/23: $1\host_irq_clr[7:0]
+    20/23: $1\host_irq_set[7:0]
+    21/23: $1\fifo_flush[0:0]
+    22/23: $1\div_restart[0:0]
+    23/23: $1\engine_restart[0:0]
+Creating decoders for process `\aalu_regfile.$aalu_regfile.v:75$proc$2416'.
+     1/83: $18\host_rdata[15:0] [15:13]
+     2/83: $18\host_rdata[15:0] [12]
+     3/83: $40\host_rdata[9:0] [7]
+     4/83: $40\host_rdata[9:0] [6]
+     5/83: $40\host_rdata[9:0] [5:3]
+     6/83: $40\host_rdata[9:0] [2:0]
+     7/83: $40\host_rdata[9:0] [8]
+     8/83: $18\host_rdata[15:0] [6]
+     9/83: $18\host_rdata[15:0] [5]
+    10/83: $18\host_rdata[15:0] [9:8]
+    11/83: $39\host_rdata[15:0]
+    12/83: $37\host_rdata[3:0] [2:0]
+    13/83: $18\host_rdata[15:0] [4]
+    14/83: $37\host_rdata[3:0] [3]
+    15/83: $18\host_rdata[15:0] [1:0]
+    16/83: $41\host_rdata[15:0]
+    17/83: $34\host_rdata[5:0] [2:0]
+    18/83: $34\host_rdata[5:0] [4:3]
+    19/83: $18\host_rdata[15:0] [3:2]
+    20/83: $33\host_rdata[4:0] [2:0]
+    21/83: $33\host_rdata[4:0] [3]
+    22/83: $34\host_rdata[5:0] [5]
+    23/83: $18\host_rdata[15:0] [7]
+    24/83: $18\host_rdata[15:0] [11:10]
+    25/83: $38\host_rdata[15:0]
+    26/83: $36\host_rdata[15:0]
+    27/83: $29\host_rdata[4:0] [3:0]
+    28/83: $33\host_rdata[4:0] [4]
+    29/83: $35\host_rdata[15:0]
+    30/83: $29\host_rdata[4:0] [4]
+    31/83: $32\host_rdata[1:0]
+    32/83: $26\host_rdata[5:0] [2:0]
+    33/83: $40\host_rdata[9:0] [9]
+    34/83: $25\host_rdata[7:0] [5:3]
+    35/83: $25\host_rdata[7:0] [2:0]
+    36/83: $25\host_rdata[7:0] [6]
+    37/83: $26\host_rdata[5:0] [5:3]
+    38/83: $24\host_rdata[5:0] [2:0]
+    39/83: $30\host_rdata[15:0]
+    40/83: $31\host_rdata[15:0]
+    41/83: $23\host_rdata[6:0] [2:0]
+    42/83: $28\host_rdata[4:0]
+    43/83: $23\host_rdata[6:0] [6:3]
+    44/83: $22\host_rdata[11:0] [3]
+    45/83: $22\host_rdata[11:0] [2]
+    46/83: $22\host_rdata[11:0] [1]
+    47/83: $22\host_rdata[11:0] [0]
+    48/83: $22\host_rdata[11:0] [7:4]
+    49/83: $27\host_rdata[5:0]
+    50/83: $22\host_rdata[11:0] [11:8]
+    51/83: $21\host_rdata[12:0] [4:0]
+    52/83: $21\host_rdata[12:0] [9:5]
+    53/83: $21\host_rdata[12:0] [12:10]
+    54/83: $24\host_rdata[5:0] [5:3]
+    55/83: $20\host_rdata[7:0]
+    56/83: $25\host_rdata[7:0] [7]
+    57/83: $19\host_rdata[15:0]
+    58/83: $6\host_error[0:0]
+    59/83: $5\host_error[0:0]
+    60/83: $17\host_rdata[15:0]
+    61/83: $4\host_error[0:0]
+    62/83: $16\host_rdata[15:0]
+    63/83: $15\host_rdata[15:0]
+    64/83: $14\host_rdata[15:0]
+    65/83: $13\host_rdata[15:0]
+    66/83: $12\host_rdata[15:0]
+    67/83: $11\host_rdata[15:0]
+    68/83: $10\host_rdata[15:0]
+    69/83: $9\host_rdata[15:0]
+    70/83: $8\host_rdata[15:0]
+    71/83: $7\host_rdata[15:0]
+    72/83: $6\host_rdata[15:0]
+    73/83: $5\host_rdata[15:0]
+    74/83: $4\host_rdata[15:0]
+    75/83: $3\host_rdata[15:0]
+    76/83: $3\host_error[0:0]
+    77/83: $3\i[31:0]
+    78/83: $2\host_error[0:0]
+    79/83: $2\host_rdata[15:0]
+    80/83: $2\i[31:0]
+    81/83: $1\host_error[0:0]
+    82/83: $1\host_rdata[15:0]
+    83/83: $1\i[31:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\aalu_regfile.\engine_restart' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\div_restart' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\fifo_flush' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\tx_push' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\rx_pop' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\force_valid' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\tx_wdata' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\force_instr' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\host_irq_set' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\host_irq_clr' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\imem_wr_en' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\j' from process `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+No latch inferred for signal `\aalu_regfile.\i' from process `\aalu_regfile.$aalu_regfile.v:75$proc$2416'.
+No latch inferred for signal `\aalu_regfile.\host_rdata' from process `\aalu_regfile.$aalu_regfile.v:75$proc$2416'.
+No latch inferred for signal `\aalu_regfile.\host_error' from process `\aalu_regfile.$aalu_regfile.v:75$proc$2416'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:390$2253$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8461' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:391$2254$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8462' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:391$2255$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8463' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:392$2256$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8464' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:400$2257$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8465' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:401$2258$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8466' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:401$2259$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8467' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:402$2260$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8468' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:410$2261$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8469' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:411$2262$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8470' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:411$2263$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8471' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:412$2264$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8472' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:415$2265$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8473' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:416$2266$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8474' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:416$2267$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8475' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:417$2268$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8476' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:420$2269$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8477' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:421$2270$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8478' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:421$2271$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8479' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:422$2272$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8480' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:432$2273$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8481' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:433$2274$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8482' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:433$2275$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8483' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:434$2276$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8484' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:437$2277$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8485' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:438$2278$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8486' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:438$2279$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8487' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:439$2280$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8488' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:442$2281$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8489' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:443$2282$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8490' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:443$2283$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8491' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:444$2284$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8492' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:447$2285$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8493' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:448$2286$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8494' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:448$2287$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8495' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:449$2288$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8496' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:452$2289$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8497' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:453$2290$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8498' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:453$2291$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8499' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:454$2292$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8500' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:457$2293$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8501' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:458$2294$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8502' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:458$2295$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8503' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:459$2296$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8504' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:472$2297$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8505' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:473$2298$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8506' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:473$2299$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8507' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:474$2300$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8508' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:477$2301$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8509' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:478$2302$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8510' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:478$2303$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8511' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:479$2304$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8512' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:488$2305$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8513' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:489$2306$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8514' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:489$2307$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8515' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:490$2308$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8516' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:493$2309$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8517' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:494$2310$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8518' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:494$2311$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8519' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:495$2312$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8520' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:504$2313$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8521' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:505$2314$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8522' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:505$2315$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8523' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:506$2316$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8524' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:509$2317$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8525' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:510$2318$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8526' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:510$2319$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8527' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:511$2320$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8528' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:514$2321$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8529' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:515$2322$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8530' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:515$2323$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8531' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:516$2324$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8532' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:519$2325$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8533' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:520$2326$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8534' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:520$2327$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8535' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:521$2328$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8536' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:532$2329$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8537' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:533$2330$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8538' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:533$2331$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8539' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:534$2332$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8540' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:537$2333$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8541' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:538$2334$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8542' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:538$2335$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8543' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:539$2336$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8544' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:548$2337$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8545' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:549$2338$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8546' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:549$2339$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8547' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:550$2340$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8548' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:558$2341$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8549' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:559$2342$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8550' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:559$2343$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8551' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:560$2344$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8552' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:568$2345$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8553' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:569$2346$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8554' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:569$2347$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8555' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:570$2348$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8556' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:573$2349$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8557' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:574$2350$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8558' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:574$2351$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8559' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:575$2352$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8560' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:584$2353$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8561' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:585$2354$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8562' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:585$2355$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8563' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:586$2356$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8564' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:594$2357$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8565' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:595$2358$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8566' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:595$2359$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8567' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:596$2360$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8568' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:604$2361$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8569' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:605$2362$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8570' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:605$2363$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8571' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:606$2364$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8572' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:614$2365$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8573' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:615$2366$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8574' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:615$2367$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8575' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:616$2368$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8576' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:619$2369$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8577' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:620$2370$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8578' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:620$2371$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8579' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:621$2372$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8580' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:624$2373$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8581' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:625$2374$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8582' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:625$2375$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8583' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:626$2376$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8584' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:636$2377$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8585' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:637$2378$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8586' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:637$2379$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8587' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:638$2380$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8588' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:641$2381$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8589' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:642$2382$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8590' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:642$2383$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8591' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:643$2384$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8592' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:646$2385$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8593' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:647$2386$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8594' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:647$2387$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8595' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:648$2388$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8596' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:658$2389$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8597' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:659$2390$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8598' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:659$2391$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8599' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:660$2392$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8600' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:668$2393$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8601' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:669$2394$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8602' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:669$2395$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8603' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:670$2396$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8604' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:678$2397$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8605' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:679$2398$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8606' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:679$2399$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8607' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:680$2400$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8608' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:683$2401$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8609' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:684$2402$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8610' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:684$2403$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8611' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:685$2404$0' using process `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+  created $dff cell `$procdff$8612' with positive edge clock.
+Creating register for signal `\aalu_regfile.\clkdiv_int' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8613' with positive edge clock.
+Creating register for signal `\aalu_regfile.\clkdiv_frac' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8614' with positive edge clock.
+Creating register for signal `\aalu_regfile.\wrap_bottom' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8615' with positive edge clock.
+Creating register for signal `\aalu_regfile.\wrap_top' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8616' with positive edge clock.
+Creating register for signal `\aalu_regfile.\jmp_sel' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8617' with positive edge clock.
+Creating register for signal `\aalu_regfile.\autopush' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8618' with positive edge clock.
+Creating register for signal `\aalu_regfile.\autopull' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8619' with positive edge clock.
+Creating register for signal `\aalu_regfile.\in_shiftdir' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8620' with positive edge clock.
+Creating register for signal `\aalu_regfile.\out_shiftdir' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8621' with positive edge clock.
+Creating register for signal `\aalu_regfile.\push_thresh' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8622' with positive edge clock.
+Creating register for signal `\aalu_regfile.\pull_thresh' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8623' with positive edge clock.
+Creating register for signal `\aalu_regfile.\out_base' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8624' with positive edge clock.
+Creating register for signal `\aalu_regfile.\out_count' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8625' with positive edge clock.
+Creating register for signal `\aalu_regfile.\set_base' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8626' with positive edge clock.
+Creating register for signal `\aalu_regfile.\set_count' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8627' with positive edge clock.
+Creating register for signal `\aalu_regfile.\sideset_base' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8628' with positive edge clock.
+Creating register for signal `\aalu_regfile.\sideset_count' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8629' with positive edge clock.
+Creating register for signal `\aalu_regfile.\side_en' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8630' with positive edge clock.
+Creating register for signal `\aalu_regfile.\side_pindir' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8631' with positive edge clock.
+Creating register for signal `\aalu_regfile.\in_base' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8632' with positive edge clock.
+Creating register for signal `\aalu_regfile.\jmp_pin' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8633' with positive edge clock.
+Creating register for signal `\aalu_regfile.\progbase' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8634' with positive edge clock.
+Creating register for signal `\aalu_regfile.\win_base' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8635' with positive edge clock.
+Creating register for signal `\aalu_regfile.\crc_len_m1' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8636' with positive edge clock.
+Creating register for signal `\aalu_regfile.\crc_align' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8637' with positive edge clock.
+Creating register for signal `\aalu_regfile.\crc_poly' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8638' with positive edge clock.
+Creating register for signal `\aalu_regfile.\crc_init' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8639' with positive edge clock.
+Creating register for signal `\aalu_regfile.\line_mode' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8640' with positive edge clock.
+Creating register for signal `\aalu_regfile.\stuff_limit' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8641' with positive edge clock.
+Creating register for signal `\aalu_regfile.\stuff_mode' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8642' with positive edge clock.
+Creating register for signal `\aalu_regfile.\stuff_pol' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8643' with positive edge clock.
+Creating register for signal `\aalu_regfile.\edge_pin' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8644' with positive edge clock.
+Creating register for signal `\aalu_regfile.\edge_mode' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8645' with positive edge clock.
+Creating register for signal `\aalu_regfile.\edge_period' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8646' with positive edge clock.
+Creating register for signal `\aalu_regfile.\match_val' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8647' with positive edge clock.
+Creating register for signal `\aalu_regfile.\match_mask' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8648' with positive edge clock.
+Creating register for signal `\aalu_regfile.\status_n' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8649' with positive edge clock.
+Creating register for signal `\aalu_regfile.\status_sel' using process `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+  created $dff cell `$procdff$8650' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:371$2249$0' using process `\aalu_regfile.$aalu_regfile.v:363$proc$2458'.
+  created $dff cell `$procdff$8651' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:372$2250$0' using process `\aalu_regfile.$aalu_regfile.v:363$proc$2458'.
+  created $dff cell `$procdff$8652' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:372$2251$0' using process `\aalu_regfile.$aalu_regfile.v:363$proc$2458'.
+  created $dff cell `$procdff$8653' with positive edge clock.
+Creating register for signal `\aalu_regfile.$past$aalu_regfile.v:373$2252$0' using process `\aalu_regfile.$aalu_regfile.v:363$proc$2458'.
+  created $dff cell `$procdff$8654' with positive edge clock.
+Creating register for signal `\aalu_regfile.\f_valid' using process `\aalu_regfile.$aalu_regfile.v:362$proc$2457'.
+  created $dff cell `$procdff$8655' with positive edge clock.
+Creating register for signal `\aalu_regfile.\engine_en' using process `\aalu_regfile.$aalu_regfile.v:230$proc$2454'.
+  created $dff cell `$procdff$8656' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `aalu_regfile.$aalu_regfile.v:361$proc$3441'.
+Found and cleaned up 136 empty switches in `\aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:388$proc$2566'.
+Found and cleaned up 3 empty switches in `\aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:236$proc$2563'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:385$proc$2552'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:384$proc$2541'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:383$proc$2530'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:382$proc$2519'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:381$proc$2508'.
+Found and cleaned up 5 empty switches in `\aalu_regfile.$aalu_regfile.v:363$proc$2458'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:363$proc$2458'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:362$proc$2457'.
+Found and cleaned up 2 empty switches in `\aalu_regfile.$aalu_regfile.v:230$proc$2454'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:230$proc$2454'.
+Found and cleaned up 7 empty switches in `\aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:208$proc$2445'.
+Found and cleaned up 42 empty switches in `\aalu_regfile.$aalu_regfile.v:75$proc$2416'.
+Removing empty process `aalu_regfile.$aalu_regfile.v:75$proc$2416'.
+Cleaned up 195 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_regfile.
+<suppressed ~243 debug messages>
+
+3.3. Executing FUTURE pass.
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_regfile.
+
+3.5. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_regfile...
+Found and reported 0 problems.
+
+3.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_regfile..
+Removed 26 unused cells and 1393 unused wires.
+<suppressed ~33 debug messages>
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_regfile.
+<suppressed ~2 debug messages>
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_regfile'.
+Computing hashes of 3411 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+Computing hashes of 1834 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+Computing hashes of 1765 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+Computing hashes of 1716 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+Computing hashes of 1714 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+<suppressed ~5091 debug messages>
+Removed a total of 1697 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_regfile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/19 on $pmux $procmux$5526.
+    dead port 2/19 on $pmux $procmux$5526.
+    dead port 3/19 on $pmux $procmux$5526.
+    dead port 4/19 on $pmux $procmux$5526.
+    dead port 5/19 on $pmux $procmux$5526.
+    dead port 6/19 on $pmux $procmux$5526.
+    dead port 7/19 on $pmux $procmux$5526.
+    dead port 8/19 on $pmux $procmux$5526.
+    dead port 9/19 on $pmux $procmux$5526.
+    dead port 10/19 on $pmux $procmux$5526.
+    dead port 11/19 on $pmux $procmux$5526.
+    dead port 12/19 on $pmux $procmux$5526.
+    dead port 13/19 on $pmux $procmux$5526.
+    dead port 14/19 on $pmux $procmux$5526.
+    dead port 15/19 on $pmux $procmux$5526.
+    dead port 16/19 on $pmux $procmux$5526.
+    dead port 17/19 on $pmux $procmux$5526.
+    dead port 18/19 on $pmux $procmux$5526.
+    dead port 2/2 on $mux $procmux$5523.
+    dead port 2/2 on $mux $procmux$7298.
+    dead port 1/2 on $mux $procmux$7296.
+    dead port 1/19 on $pmux $procmux$6363.
+    dead port 2/19 on $pmux $procmux$6363.
+    dead port 3/19 on $pmux $procmux$6363.
+    dead port 4/19 on $pmux $procmux$6363.
+    dead port 5/19 on $pmux $procmux$6363.
+    dead port 6/19 on $pmux $procmux$6363.
+    dead port 7/19 on $pmux $procmux$6363.
+    dead port 8/19 on $pmux $procmux$6363.
+    dead port 9/19 on $pmux $procmux$6363.
+    dead port 10/19 on $pmux $procmux$6363.
+    dead port 11/19 on $pmux $procmux$6363.
+    dead port 12/19 on $pmux $procmux$6363.
+    dead port 13/19 on $pmux $procmux$6363.
+    dead port 14/19 on $pmux $procmux$6363.
+    dead port 15/19 on $pmux $procmux$6363.
+    dead port 16/19 on $pmux $procmux$6363.
+    dead port 17/19 on $pmux $procmux$6363.
+    dead port 18/19 on $pmux $procmux$6363.
+    dead port 2/2 on $mux $procmux$6360.
+    dead port 2/2 on $mux $procmux$6358.
+    dead port 1/19 on $pmux $procmux$8005.
+    dead port 2/19 on $pmux $procmux$8005.
+    dead port 3/19 on $pmux $procmux$8005.
+    dead port 4/19 on $pmux $procmux$8005.
+    dead port 5/19 on $pmux $procmux$8005.
+    dead port 6/19 on $pmux $procmux$8005.
+    dead port 7/19 on $pmux $procmux$8005.
+    dead port 8/19 on $pmux $procmux$8005.
+    dead port 9/19 on $pmux $procmux$8005.
+    dead port 10/19 on $pmux $procmux$8005.
+    dead port 11/19 on $pmux $procmux$8005.
+    dead port 12/19 on $pmux $procmux$8005.
+    dead port 13/19 on $pmux $procmux$8005.
+    dead port 14/19 on $pmux $procmux$8005.
+    dead port 15/19 on $pmux $procmux$8005.
+    dead port 16/19 on $pmux $procmux$8005.
+    dead port 17/19 on $pmux $procmux$8005.
+    dead port 18/19 on $pmux $procmux$8005.
+    dead port 2/2 on $mux $procmux$6339.
+    dead port 1/2 on $mux $procmux$6337.
+    dead port 2/2 on $mux $procmux$7997.
+    dead port 2/2 on $mux $procmux$5498.
+    dead port 1/2 on $mux $procmux$5496.
+    dead port 1/2 on $mux $procmux$7995.
+    dead port 1/19 on $pmux $procmux$7277.
+    dead port 2/19 on $pmux $procmux$7277.
+    dead port 3/19 on $pmux $procmux$7277.
+    dead port 4/19 on $pmux $procmux$7277.
+    dead port 5/19 on $pmux $procmux$7277.
+    dead port 6/19 on $pmux $procmux$7277.
+    dead port 7/19 on $pmux $procmux$7277.
+    dead port 8/19 on $pmux $procmux$7277.
+    dead port 9/19 on $pmux $procmux$7277.
+    dead port 10/19 on $pmux $procmux$7277.
+    dead port 11/19 on $pmux $procmux$7277.
+    dead port 12/19 on $pmux $procmux$7277.
+    dead port 13/19 on $pmux $procmux$7277.
+    dead port 14/19 on $pmux $procmux$7277.
+    dead port 15/19 on $pmux $procmux$7277.
+    dead port 16/19 on $pmux $procmux$7277.
+    dead port 17/19 on $pmux $procmux$7277.
+    dead port 18/19 on $pmux $procmux$7277.
+    dead port 2/2 on $mux $procmux$7274.
+    dead port 2/2 on $mux $procmux$7272.
+    dead port 1/19 on $pmux $procmux$6318.
+    dead port 2/19 on $pmux $procmux$6318.
+    dead port 3/19 on $pmux $procmux$6318.
+    dead port 4/19 on $pmux $procmux$6318.
+    dead port 5/19 on $pmux $procmux$6318.
+    dead port 6/19 on $pmux $procmux$6318.
+    dead port 7/19 on $pmux $procmux$6318.
+    dead port 8/19 on $pmux $procmux$6318.
+    dead port 9/19 on $pmux $procmux$6318.
+    dead port 10/19 on $pmux $procmux$6318.
+    dead port 11/19 on $pmux $procmux$6318.
+    dead port 12/19 on $pmux $procmux$6318.
+    dead port 13/19 on $pmux $procmux$6318.
+    dead port 14/19 on $pmux $procmux$6318.
+    dead port 15/19 on $pmux $procmux$6318.
+    dead port 16/19 on $pmux $procmux$6318.
+    dead port 17/19 on $pmux $procmux$6318.
+    dead port 18/19 on $pmux $procmux$6318.
+    dead port 2/2 on $mux $procmux$7242.
+    dead port 2/2 on $mux $procmux$6315.
+    dead port 1/19 on $pmux $procmux$5477.
+    dead port 2/19 on $pmux $procmux$5477.
+    dead port 3/19 on $pmux $procmux$5477.
+    dead port 4/19 on $pmux $procmux$5477.
+    dead port 5/19 on $pmux $procmux$5477.
+    dead port 6/19 on $pmux $procmux$5477.
+    dead port 7/19 on $pmux $procmux$5477.
+    dead port 8/19 on $pmux $procmux$5477.
+    dead port 9/19 on $pmux $procmux$5477.
+    dead port 10/19 on $pmux $procmux$5477.
+    dead port 11/19 on $pmux $procmux$5477.
+    dead port 12/19 on $pmux $procmux$5477.
+    dead port 13/19 on $pmux $procmux$5477.
+    dead port 14/19 on $pmux $procmux$5477.
+    dead port 15/19 on $pmux $procmux$5477.
+    dead port 16/19 on $pmux $procmux$5477.
+    dead port 17/19 on $pmux $procmux$5477.
+    dead port 18/19 on $pmux $procmux$5477.
+    dead port 2/2 on $mux $procmux$6313.
+    dead port 2/2 on $mux $procmux$5474.
+    dead port 1/2 on $mux $procmux$7240.
+    dead port 2/2 on $mux $procmux$6290.
+    dead port 1/2 on $mux $procmux$6288.
+    dead port 1/19 on $pmux $procmux$7976.
+    dead port 2/19 on $pmux $procmux$7976.
+    dead port 3/19 on $pmux $procmux$7976.
+    dead port 4/19 on $pmux $procmux$7976.
+    dead port 5/19 on $pmux $procmux$7976.
+    dead port 6/19 on $pmux $procmux$7976.
+    dead port 7/19 on $pmux $procmux$7976.
+    dead port 8/19 on $pmux $procmux$7976.
+    dead port 9/19 on $pmux $procmux$7976.
+    dead port 10/19 on $pmux $procmux$7976.
+    dead port 11/19 on $pmux $procmux$7976.
+    dead port 12/19 on $pmux $procmux$7976.
+    dead port 13/19 on $pmux $procmux$7976.
+    dead port 14/19 on $pmux $procmux$7976.
+    dead port 15/19 on $pmux $procmux$7976.
+    dead port 16/19 on $pmux $procmux$7976.
+    dead port 17/19 on $pmux $procmux$7976.
+    dead port 18/19 on $pmux $procmux$7976.
+    dead port 2/2 on $mux $procmux$5453.
+    dead port 1/2 on $mux $procmux$5451.
+    dead port 2/2 on $mux $procmux$7968.
+    dead port 1/2 on $mux $procmux$7966.
+    dead port 1/19 on $pmux $procmux$6269.
+    dead port 2/19 on $pmux $procmux$6269.
+    dead port 3/19 on $pmux $procmux$6269.
+    dead port 4/19 on $pmux $procmux$6269.
+    dead port 5/19 on $pmux $procmux$6269.
+    dead port 6/19 on $pmux $procmux$6269.
+    dead port 7/19 on $pmux $procmux$6269.
+    dead port 8/19 on $pmux $procmux$6269.
+    dead port 9/19 on $pmux $procmux$6269.
+    dead port 10/19 on $pmux $procmux$6269.
+    dead port 11/19 on $pmux $procmux$6269.
+    dead port 12/19 on $pmux $procmux$6269.
+    dead port 13/19 on $pmux $procmux$6269.
+    dead port 14/19 on $pmux $procmux$6269.
+    dead port 15/19 on $pmux $procmux$6269.
+    dead port 16/19 on $pmux $procmux$6269.
+    dead port 17/19 on $pmux $procmux$6269.
+    dead port 18/19 on $pmux $procmux$6269.
+    dead port 1/19 on $pmux $procmux$7221.
+    dead port 2/19 on $pmux $procmux$7221.
+    dead port 3/19 on $pmux $procmux$7221.
+    dead port 4/19 on $pmux $procmux$7221.
+    dead port 5/19 on $pmux $procmux$7221.
+    dead port 6/19 on $pmux $procmux$7221.
+    dead port 7/19 on $pmux $procmux$7221.
+    dead port 8/19 on $pmux $procmux$7221.
+    dead port 9/19 on $pmux $procmux$7221.
+    dead port 10/19 on $pmux $procmux$7221.
+    dead port 11/19 on $pmux $procmux$7221.
+    dead port 12/19 on $pmux $procmux$7221.
+    dead port 13/19 on $pmux $procmux$7221.
+    dead port 14/19 on $pmux $procmux$7221.
+    dead port 15/19 on $pmux $procmux$7221.
+    dead port 16/19 on $pmux $procmux$7221.
+    dead port 17/19 on $pmux $procmux$7221.
+    dead port 18/19 on $pmux $procmux$7221.
+    dead port 2/2 on $mux $procmux$6266.
+    dead port 2/2 on $mux $procmux$6264.
+    dead port 2/2 on $mux $procmux$6248.
+    dead port 1/2 on $mux $procmux$6246.
+    dead port 2/2 on $mux $procmux$7218.
+    dead port 2/2 on $mux $procmux$7216.
+    dead port 1/19 on $pmux $procmux$5432.
+    dead port 2/19 on $pmux $procmux$5432.
+    dead port 3/19 on $pmux $procmux$5432.
+    dead port 4/19 on $pmux $procmux$5432.
+    dead port 5/19 on $pmux $procmux$5432.
+    dead port 6/19 on $pmux $procmux$5432.
+    dead port 7/19 on $pmux $procmux$5432.
+    dead port 8/19 on $pmux $procmux$5432.
+    dead port 9/19 on $pmux $procmux$5432.
+    dead port 10/19 on $pmux $procmux$5432.
+    dead port 11/19 on $pmux $procmux$5432.
+    dead port 12/19 on $pmux $procmux$5432.
+    dead port 13/19 on $pmux $procmux$5432.
+    dead port 14/19 on $pmux $procmux$5432.
+    dead port 15/19 on $pmux $procmux$5432.
+    dead port 16/19 on $pmux $procmux$5432.
+    dead port 17/19 on $pmux $procmux$5432.
+    dead port 18/19 on $pmux $procmux$5432.
+    dead port 2/2 on $mux $procmux$5429.
+    dead port 2/2 on $mux $procmux$5427.
+    dead port 2/2 on $mux $procmux$5417.
+    dead port 1/2 on $mux $procmux$5415.
+    dead port 2/2 on $mux $procmux$7186.
+    dead port 1/2 on $mux $procmux$7184.
+    dead port 1/19 on $pmux $procmux$6227.
+    dead port 2/19 on $pmux $procmux$6227.
+    dead port 3/19 on $pmux $procmux$6227.
+    dead port 4/19 on $pmux $procmux$6227.
+    dead port 5/19 on $pmux $procmux$6227.
+    dead port 6/19 on $pmux $procmux$6227.
+    dead port 7/19 on $pmux $procmux$6227.
+    dead port 8/19 on $pmux $procmux$6227.
+    dead port 9/19 on $pmux $procmux$6227.
+    dead port 10/19 on $pmux $procmux$6227.
+    dead port 11/19 on $pmux $procmux$6227.
+    dead port 12/19 on $pmux $procmux$6227.
+    dead port 13/19 on $pmux $procmux$6227.
+    dead port 14/19 on $pmux $procmux$6227.
+    dead port 15/19 on $pmux $procmux$6227.
+    dead port 16/19 on $pmux $procmux$6227.
+    dead port 17/19 on $pmux $procmux$6227.
+    dead port 18/19 on $pmux $procmux$6227.
+    dead port 1/19 on $pmux $procmux$7947.
+    dead port 2/19 on $pmux $procmux$7947.
+    dead port 3/19 on $pmux $procmux$7947.
+    dead port 4/19 on $pmux $procmux$7947.
+    dead port 5/19 on $pmux $procmux$7947.
+    dead port 6/19 on $pmux $procmux$7947.
+    dead port 7/19 on $pmux $procmux$7947.
+    dead port 8/19 on $pmux $procmux$7947.
+    dead port 9/19 on $pmux $procmux$7947.
+    dead port 10/19 on $pmux $procmux$7947.
+    dead port 11/19 on $pmux $procmux$7947.
+    dead port 12/19 on $pmux $procmux$7947.
+    dead port 13/19 on $pmux $procmux$7947.
+    dead port 14/19 on $pmux $procmux$7947.
+    dead port 15/19 on $pmux $procmux$7947.
+    dead port 16/19 on $pmux $procmux$7947.
+    dead port 17/19 on $pmux $procmux$7947.
+    dead port 18/19 on $pmux $procmux$7947.
+    dead port 2/2 on $mux $procmux$6224.
+    dead port 2/2 on $mux $procmux$6222.
+    dead port 1/19 on $pmux $procmux$5396.
+    dead port 2/19 on $pmux $procmux$5396.
+    dead port 3/19 on $pmux $procmux$5396.
+    dead port 4/19 on $pmux $procmux$5396.
+    dead port 5/19 on $pmux $procmux$5396.
+    dead port 6/19 on $pmux $procmux$5396.
+    dead port 7/19 on $pmux $procmux$5396.
+    dead port 8/19 on $pmux $procmux$5396.
+    dead port 9/19 on $pmux $procmux$5396.
+    dead port 10/19 on $pmux $procmux$5396.
+    dead port 11/19 on $pmux $procmux$5396.
+    dead port 12/19 on $pmux $procmux$5396.
+    dead port 13/19 on $pmux $procmux$5396.
+    dead port 14/19 on $pmux $procmux$5396.
+    dead port 15/19 on $pmux $procmux$5396.
+    dead port 16/19 on $pmux $procmux$5396.
+    dead port 17/19 on $pmux $procmux$5396.
+    dead port 18/19 on $pmux $procmux$5396.
+    dead port 2/2 on $mux $procmux$5393.
+    dead port 2/2 on $mux $procmux$5391.
+    dead port 2/2 on $mux $procmux$5381.
+    dead port 1/2 on $mux $procmux$5379.
+    dead port 2/2 on $mux $procmux$6209.
+    dead port 1/2 on $mux $procmux$6207.
+    dead port 2/2 on $mux $procmux$7944.
+    dead port 1/19 on $pmux $procmux$7165.
+    dead port 2/19 on $pmux $procmux$7165.
+    dead port 3/19 on $pmux $procmux$7165.
+    dead port 4/19 on $pmux $procmux$7165.
+    dead port 5/19 on $pmux $procmux$7165.
+    dead port 6/19 on $pmux $procmux$7165.
+    dead port 7/19 on $pmux $procmux$7165.
+    dead port 8/19 on $pmux $procmux$7165.
+    dead port 9/19 on $pmux $procmux$7165.
+    dead port 10/19 on $pmux $procmux$7165.
+    dead port 11/19 on $pmux $procmux$7165.
+    dead port 12/19 on $pmux $procmux$7165.
+    dead port 13/19 on $pmux $procmux$7165.
+    dead port 14/19 on $pmux $procmux$7165.
+    dead port 15/19 on $pmux $procmux$7165.
+    dead port 16/19 on $pmux $procmux$7165.
+    dead port 17/19 on $pmux $procmux$7165.
+    dead port 18/19 on $pmux $procmux$7165.
+    dead port 2/2 on $mux $procmux$7162.
+    dead port 2/2 on $mux $procmux$7160.
+    dead port 2/2 on $mux $procmux$7130.
+    dead port 1/2 on $mux $procmux$7128.
+    dead port 1/19 on $pmux $procmux$5360.
+    dead port 2/19 on $pmux $procmux$5360.
+    dead port 3/19 on $pmux $procmux$5360.
+    dead port 4/19 on $pmux $procmux$5360.
+    dead port 5/19 on $pmux $procmux$5360.
+    dead port 6/19 on $pmux $procmux$5360.
+    dead port 7/19 on $pmux $procmux$5360.
+    dead port 8/19 on $pmux $procmux$5360.
+    dead port 9/19 on $pmux $procmux$5360.
+    dead port 10/19 on $pmux $procmux$5360.
+    dead port 11/19 on $pmux $procmux$5360.
+    dead port 12/19 on $pmux $procmux$5360.
+    dead port 13/19 on $pmux $procmux$5360.
+    dead port 14/19 on $pmux $procmux$5360.
+    dead port 15/19 on $pmux $procmux$5360.
+    dead port 16/19 on $pmux $procmux$5360.
+    dead port 17/19 on $pmux $procmux$5360.
+    dead port 18/19 on $pmux $procmux$5360.
+    dead port 2/2 on $mux $procmux$5357.
+    dead port 2/2 on $mux $procmux$5355.
+    dead port 2/2 on $mux $procmux$5345.
+    dead port 1/2 on $mux $procmux$5343.
+    dead port 1/19 on $pmux $procmux$6188.
+    dead port 2/19 on $pmux $procmux$6188.
+    dead port 3/19 on $pmux $procmux$6188.
+    dead port 4/19 on $pmux $procmux$6188.
+    dead port 5/19 on $pmux $procmux$6188.
+    dead port 6/19 on $pmux $procmux$6188.
+    dead port 7/19 on $pmux $procmux$6188.
+    dead port 8/19 on $pmux $procmux$6188.
+    dead port 9/19 on $pmux $procmux$6188.
+    dead port 10/19 on $pmux $procmux$6188.
+    dead port 11/19 on $pmux $procmux$6188.
+    dead port 12/19 on $pmux $procmux$6188.
+    dead port 13/19 on $pmux $procmux$6188.
+    dead port 14/19 on $pmux $procmux$6188.
+    dead port 15/19 on $pmux $procmux$6188.
+    dead port 16/19 on $pmux $procmux$6188.
+    dead port 17/19 on $pmux $procmux$6188.
+    dead port 18/19 on $pmux $procmux$6188.
+    dead port 2/2 on $mux $procmux$6185.
+    dead port 2/2 on $mux $procmux$6168.
+    dead port 1/2 on $mux $procmux$6166.
+    dead port 1/19 on $pmux $procmux$5324.
+    dead port 2/19 on $pmux $procmux$5324.
+    dead port 3/19 on $pmux $procmux$5324.
+    dead port 4/19 on $pmux $procmux$5324.
+    dead port 5/19 on $pmux $procmux$5324.
+    dead port 6/19 on $pmux $procmux$5324.
+    dead port 7/19 on $pmux $procmux$5324.
+    dead port 8/19 on $pmux $procmux$5324.
+    dead port 9/19 on $pmux $procmux$5324.
+    dead port 10/19 on $pmux $procmux$5324.
+    dead port 11/19 on $pmux $procmux$5324.
+    dead port 12/19 on $pmux $procmux$5324.
+    dead port 13/19 on $pmux $procmux$5324.
+    dead port 14/19 on $pmux $procmux$5324.
+    dead port 15/19 on $pmux $procmux$5324.
+    dead port 16/19 on $pmux $procmux$5324.
+    dead port 17/19 on $pmux $procmux$5324.
+    dead port 18/19 on $pmux $procmux$5324.
+    dead port 1/19 on $pmux $procmux$7109.
+    dead port 2/19 on $pmux $procmux$7109.
+    dead port 3/19 on $pmux $procmux$7109.
+    dead port 4/19 on $pmux $procmux$7109.
+    dead port 5/19 on $pmux $procmux$7109.
+    dead port 6/19 on $pmux $procmux$7109.
+    dead port 7/19 on $pmux $procmux$7109.
+    dead port 8/19 on $pmux $procmux$7109.
+    dead port 9/19 on $pmux $procmux$7109.
+    dead port 10/19 on $pmux $procmux$7109.
+    dead port 11/19 on $pmux $procmux$7109.
+    dead port 12/19 on $pmux $procmux$7109.
+    dead port 13/19 on $pmux $procmux$7109.
+    dead port 14/19 on $pmux $procmux$7109.
+    dead port 15/19 on $pmux $procmux$7109.
+    dead port 16/19 on $pmux $procmux$7109.
+    dead port 17/19 on $pmux $procmux$7109.
+    dead port 18/19 on $pmux $procmux$7109.
+    dead port 2/2 on $mux $procmux$5321.
+    dead port 2/2 on $mux $procmux$5319.
+    dead port 2/2 on $mux $procmux$5309.
+    dead port 1/2 on $mux $procmux$5307.
+    dead port 2/2 on $mux $procmux$7106.
+    dead port 2/2 on $mux $procmux$7104.
+    dead port 2/2 on $mux $procmux$7075.
+    dead port 1/2 on $mux $procmux$7073.
+    dead port 2/2 on $mux $procmux$7912.
+    dead port 1/2 on $mux $procmux$7910.
+    dead port 1/19 on $pmux $procmux$6147.
+    dead port 2/19 on $pmux $procmux$6147.
+    dead port 3/19 on $pmux $procmux$6147.
+    dead port 4/19 on $pmux $procmux$6147.
+    dead port 5/19 on $pmux $procmux$6147.
+    dead port 6/19 on $pmux $procmux$6147.
+    dead port 7/19 on $pmux $procmux$6147.
+    dead port 8/19 on $pmux $procmux$6147.
+    dead port 9/19 on $pmux $procmux$6147.
+    dead port 10/19 on $pmux $procmux$6147.
+    dead port 11/19 on $pmux $procmux$6147.
+    dead port 12/19 on $pmux $procmux$6147.
+    dead port 13/19 on $pmux $procmux$6147.
+    dead port 14/19 on $pmux $procmux$6147.
+    dead port 15/19 on $pmux $procmux$6147.
+    dead port 16/19 on $pmux $procmux$6147.
+    dead port 17/19 on $pmux $procmux$6147.
+    dead port 18/19 on $pmux $procmux$6147.
+    dead port 2/2 on $mux $procmux$6144.
+    dead port 1/19 on $pmux $procmux$5288.
+    dead port 2/19 on $pmux $procmux$5288.
+    dead port 3/19 on $pmux $procmux$5288.
+    dead port 4/19 on $pmux $procmux$5288.
+    dead port 5/19 on $pmux $procmux$5288.
+    dead port 6/19 on $pmux $procmux$5288.
+    dead port 7/19 on $pmux $procmux$5288.
+    dead port 8/19 on $pmux $procmux$5288.
+    dead port 9/19 on $pmux $procmux$5288.
+    dead port 10/19 on $pmux $procmux$5288.
+    dead port 11/19 on $pmux $procmux$5288.
+    dead port 12/19 on $pmux $procmux$5288.
+    dead port 13/19 on $pmux $procmux$5288.
+    dead port 14/19 on $pmux $procmux$5288.
+    dead port 15/19 on $pmux $procmux$5288.
+    dead port 16/19 on $pmux $procmux$5288.
+    dead port 17/19 on $pmux $procmux$5288.
+    dead port 18/19 on $pmux $procmux$5288.
+    dead port 2/2 on $mux $procmux$5285.
+    dead port 2/2 on $mux $procmux$5283.
+    dead port 2/2 on $mux $procmux$5273.
+    dead port 1/2 on $mux $procmux$5271.
+    dead port 1/19 on $pmux $procmux$7054.
+    dead port 2/19 on $pmux $procmux$7054.
+    dead port 3/19 on $pmux $procmux$7054.
+    dead port 4/19 on $pmux $procmux$7054.
+    dead port 5/19 on $pmux $procmux$7054.
+    dead port 6/19 on $pmux $procmux$7054.
+    dead port 7/19 on $pmux $procmux$7054.
+    dead port 8/19 on $pmux $procmux$7054.
+    dead port 9/19 on $pmux $procmux$7054.
+    dead port 10/19 on $pmux $procmux$7054.
+    dead port 11/19 on $pmux $procmux$7054.
+    dead port 12/19 on $pmux $procmux$7054.
+    dead port 13/19 on $pmux $procmux$7054.
+    dead port 14/19 on $pmux $procmux$7054.
+    dead port 15/19 on $pmux $procmux$7054.
+    dead port 16/19 on $pmux $procmux$7054.
+    dead port 17/19 on $pmux $procmux$7054.
+    dead port 18/19 on $pmux $procmux$7054.
+    dead port 2/2 on $mux $procmux$7051.
+    dead port 2/2 on $mux $procmux$7049.
+    dead port 2/2 on $mux $procmux$6124.
+    dead port 1/2 on $mux $procmux$6122.
+    dead port 2/2 on $mux $procmux$7025.
+    dead port 1/2 on $mux $procmux$7023.
+    dead port 1/19 on $pmux $procmux$5252.
+    dead port 2/19 on $pmux $procmux$5252.
+    dead port 3/19 on $pmux $procmux$5252.
+    dead port 4/19 on $pmux $procmux$5252.
+    dead port 5/19 on $pmux $procmux$5252.
+    dead port 6/19 on $pmux $procmux$5252.
+    dead port 7/19 on $pmux $procmux$5252.
+    dead port 8/19 on $pmux $procmux$5252.
+    dead port 9/19 on $pmux $procmux$5252.
+    dead port 10/19 on $pmux $procmux$5252.
+    dead port 11/19 on $pmux $procmux$5252.
+    dead port 12/19 on $pmux $procmux$5252.
+    dead port 13/19 on $pmux $procmux$5252.
+    dead port 14/19 on $pmux $procmux$5252.
+    dead port 15/19 on $pmux $procmux$5252.
+    dead port 16/19 on $pmux $procmux$5252.
+    dead port 17/19 on $pmux $procmux$5252.
+    dead port 18/19 on $pmux $procmux$5252.
+    dead port 2/2 on $mux $procmux$5249.
+    dead port 1/19 on $pmux $procmux$7891.
+    dead port 2/19 on $pmux $procmux$7891.
+    dead port 3/19 on $pmux $procmux$7891.
+    dead port 4/19 on $pmux $procmux$7891.
+    dead port 5/19 on $pmux $procmux$7891.
+    dead port 6/19 on $pmux $procmux$7891.
+    dead port 7/19 on $pmux $procmux$7891.
+    dead port 8/19 on $pmux $procmux$7891.
+    dead port 9/19 on $pmux $procmux$7891.
+    dead port 10/19 on $pmux $procmux$7891.
+    dead port 11/19 on $pmux $procmux$7891.
+    dead port 12/19 on $pmux $procmux$7891.
+    dead port 13/19 on $pmux $procmux$7891.
+    dead port 14/19 on $pmux $procmux$7891.
+    dead port 15/19 on $pmux $procmux$7891.
+    dead port 16/19 on $pmux $procmux$7891.
+    dead port 17/19 on $pmux $procmux$7891.
+    dead port 18/19 on $pmux $procmux$7891.
+    dead port 2/2 on $mux $procmux$7888.
+    dead port 2/2 on $mux $procmux$7886.
+    dead port 2/2 on $mux $procmux$7853.
+    dead port 1/2 on $mux $procmux$7851.
+    dead port 2/2 on $mux $procmux$5233.
+    dead port 1/2 on $mux $procmux$5231.
+    dead port 1/19 on $pmux $procmux$6103.
+    dead port 2/19 on $pmux $procmux$6103.
+    dead port 3/19 on $pmux $procmux$6103.
+    dead port 4/19 on $pmux $procmux$6103.
+    dead port 5/19 on $pmux $procmux$6103.
+    dead port 6/19 on $pmux $procmux$6103.
+    dead port 7/19 on $pmux $procmux$6103.
+    dead port 8/19 on $pmux $procmux$6103.
+    dead port 9/19 on $pmux $procmux$6103.
+    dead port 10/19 on $pmux $procmux$6103.
+    dead port 11/19 on $pmux $procmux$6103.
+    dead port 12/19 on $pmux $procmux$6103.
+    dead port 13/19 on $pmux $procmux$6103.
+    dead port 14/19 on $pmux $procmux$6103.
+    dead port 15/19 on $pmux $procmux$6103.
+    dead port 16/19 on $pmux $procmux$6103.
+    dead port 17/19 on $pmux $procmux$6103.
+    dead port 18/19 on $pmux $procmux$6103.
+    dead port 2/2 on $mux $procmux$6100.
+    dead port 2/2 on $mux $procmux$6098.
+    dead port 2/2 on $mux $procmux$6080.
+    dead port 1/2 on $mux $procmux$6078.
+    dead port 1/19 on $pmux $procmux$7004.
+    dead port 2/19 on $pmux $procmux$7004.
+    dead port 3/19 on $pmux $procmux$7004.
+    dead port 4/19 on $pmux $procmux$7004.
+    dead port 5/19 on $pmux $procmux$7004.
+    dead port 6/19 on $pmux $procmux$7004.
+    dead port 7/19 on $pmux $procmux$7004.
+    dead port 8/19 on $pmux $procmux$7004.
+    dead port 9/19 on $pmux $procmux$7004.
+    dead port 10/19 on $pmux $procmux$7004.
+    dead port 11/19 on $pmux $procmux$7004.
+    dead port 12/19 on $pmux $procmux$7004.
+    dead port 13/19 on $pmux $procmux$7004.
+    dead port 14/19 on $pmux $procmux$7004.
+    dead port 15/19 on $pmux $procmux$7004.
+    dead port 16/19 on $pmux $procmux$7004.
+    dead port 17/19 on $pmux $procmux$7004.
+    dead port 18/19 on $pmux $procmux$7004.
+    dead port 2/2 on $mux $procmux$7001.
+    dead port 2/2 on $mux $procmux$6999.
+    dead port 1/19 on $pmux $procmux$5212.
+    dead port 2/19 on $pmux $procmux$5212.
+    dead port 3/19 on $pmux $procmux$5212.
+    dead port 4/19 on $pmux $procmux$5212.
+    dead port 5/19 on $pmux $procmux$5212.
+    dead port 6/19 on $pmux $procmux$5212.
+    dead port 7/19 on $pmux $procmux$5212.
+    dead port 8/19 on $pmux $procmux$5212.
+    dead port 9/19 on $pmux $procmux$5212.
+    dead port 10/19 on $pmux $procmux$5212.
+    dead port 11/19 on $pmux $procmux$5212.
+    dead port 12/19 on $pmux $procmux$5212.
+    dead port 13/19 on $pmux $procmux$5212.
+    dead port 14/19 on $pmux $procmux$5212.
+    dead port 15/19 on $pmux $procmux$5212.
+    dead port 16/19 on $pmux $procmux$5212.
+    dead port 17/19 on $pmux $procmux$5212.
+    dead port 18/19 on $pmux $procmux$5212.
+    dead port 2/2 on $mux $procmux$5209.
+    dead port 2/2 on $mux $procmux$6970.
+    dead port 1/2 on $mux $procmux$6968.
+    dead port 2/2 on $mux $procmux$5176.
+    dead port 2/2 on $mux $procmux$5167.
+    dead port 2/2 on $mux $procmux$5159.
+    dead port 2/2 on $mux $procmux$5152.
+    dead port 1/19 on $pmux $procmux$6059.
+    dead port 2/19 on $pmux $procmux$6059.
+    dead port 3/19 on $pmux $procmux$6059.
+    dead port 4/19 on $pmux $procmux$6059.
+    dead port 5/19 on $pmux $procmux$6059.
+    dead port 6/19 on $pmux $procmux$6059.
+    dead port 7/19 on $pmux $procmux$6059.
+    dead port 8/19 on $pmux $procmux$6059.
+    dead port 9/19 on $pmux $procmux$6059.
+    dead port 10/19 on $pmux $procmux$6059.
+    dead port 11/19 on $pmux $procmux$6059.
+    dead port 12/19 on $pmux $procmux$6059.
+    dead port 13/19 on $pmux $procmux$6059.
+    dead port 14/19 on $pmux $procmux$6059.
+    dead port 15/19 on $pmux $procmux$6059.
+    dead port 16/19 on $pmux $procmux$6059.
+    dead port 17/19 on $pmux $procmux$6059.
+    dead port 18/19 on $pmux $procmux$6059.
+    dead port 2/2 on $mux $procmux$5146.
+    dead port 1/19 on $pmux $procmux$7832.
+    dead port 2/19 on $pmux $procmux$7832.
+    dead port 3/19 on $pmux $procmux$7832.
+    dead port 4/19 on $pmux $procmux$7832.
+    dead port 5/19 on $pmux $procmux$7832.
+    dead port 6/19 on $pmux $procmux$7832.
+    dead port 7/19 on $pmux $procmux$7832.
+    dead port 8/19 on $pmux $procmux$7832.
+    dead port 9/19 on $pmux $procmux$7832.
+    dead port 10/19 on $pmux $procmux$7832.
+    dead port 11/19 on $pmux $procmux$7832.
+    dead port 12/19 on $pmux $procmux$7832.
+    dead port 13/19 on $pmux $procmux$7832.
+    dead port 14/19 on $pmux $procmux$7832.
+    dead port 15/19 on $pmux $procmux$7832.
+    dead port 16/19 on $pmux $procmux$7832.
+    dead port 17/19 on $pmux $procmux$7832.
+    dead port 18/19 on $pmux $procmux$7832.
+    dead port 2/2 on $mux $procmux$6056.
+    dead port 2/2 on $mux $procmux$6054.
+    dead port 2/2 on $mux $procmux$5136.
+    dead port 2/2 on $mux $procmux$6035.
+    dead port 2/2 on $mux $procmux$5126.
+    dead port 1/2 on $mux $procmux$6033.
+    dead port 2/2 on $mux $procmux$7829.
+    dead port 2/2 on $mux $procmux$7827.
+    dead port 1/6 on $pmux $procmux$5120.
+    dead port 2/6 on $pmux $procmux$5120.
+    dead port 3/6 on $pmux $procmux$5120.
+    dead port 4/6 on $pmux $procmux$5120.
+    dead port 5/6 on $pmux $procmux$5120.
+    dead port 2/2 on $mux $procmux$5098.
+    dead port 2/2 on $mux $procmux$5092.
+    dead port 2/2 on $mux $procmux$5086.
+    dead port 2/2 on $mux $procmux$5080.
+    dead port 2/2 on $mux $procmux$5074.
+    dead port 2/2 on $mux $procmux$7800.
+    dead port 1/2 on $mux $procmux$7798.
+    dead port 1/19 on $pmux $procmux$6949.
+    dead port 2/19 on $pmux $procmux$6949.
+    dead port 3/19 on $pmux $procmux$6949.
+    dead port 4/19 on $pmux $procmux$6949.
+    dead port 5/19 on $pmux $procmux$6949.
+    dead port 6/19 on $pmux $procmux$6949.
+    dead port 7/19 on $pmux $procmux$6949.
+    dead port 8/19 on $pmux $procmux$6949.
+    dead port 9/19 on $pmux $procmux$6949.
+    dead port 10/19 on $pmux $procmux$6949.
+    dead port 11/19 on $pmux $procmux$6949.
+    dead port 12/19 on $pmux $procmux$6949.
+    dead port 13/19 on $pmux $procmux$6949.
+    dead port 14/19 on $pmux $procmux$6949.
+    dead port 15/19 on $pmux $procmux$6949.
+    dead port 16/19 on $pmux $procmux$6949.
+    dead port 17/19 on $pmux $procmux$6949.
+    dead port 18/19 on $pmux $procmux$6949.
+    dead port 2/2 on $mux $procmux$6946.
+    dead port 2/2 on $mux $procmux$6944.
+    dead port 2/2 on $mux $procmux$6923.
+    dead port 1/2 on $mux $procmux$6921.
+    dead port 2/2 on $mux $procmux$8444.
+    dead port 1/19 on $pmux $procmux$6014.
+    dead port 2/19 on $pmux $procmux$6014.
+    dead port 3/19 on $pmux $procmux$6014.
+    dead port 4/19 on $pmux $procmux$6014.
+    dead port 5/19 on $pmux $procmux$6014.
+    dead port 6/19 on $pmux $procmux$6014.
+    dead port 7/19 on $pmux $procmux$6014.
+    dead port 8/19 on $pmux $procmux$6014.
+    dead port 9/19 on $pmux $procmux$6014.
+    dead port 10/19 on $pmux $procmux$6014.
+    dead port 11/19 on $pmux $procmux$6014.
+    dead port 12/19 on $pmux $procmux$6014.
+    dead port 13/19 on $pmux $procmux$6014.
+    dead port 14/19 on $pmux $procmux$6014.
+    dead port 15/19 on $pmux $procmux$6014.
+    dead port 16/19 on $pmux $procmux$6014.
+    dead port 17/19 on $pmux $procmux$6014.
+    dead port 18/19 on $pmux $procmux$6014.
+    dead port 2/2 on $mux $procmux$8438.
+    dead port 2/2 on $mux $procmux$6011.
+    dead port 2/2 on $mux $procmux$6009.
+    dead port 2/2 on $mux $procmux$5990.
+    dead port 1/2 on $mux $procmux$5988.
+    dead port 1/19 on $pmux $procmux$7779.
+    dead port 2/19 on $pmux $procmux$7779.
+    dead port 3/19 on $pmux $procmux$7779.
+    dead port 4/19 on $pmux $procmux$7779.
+    dead port 5/19 on $pmux $procmux$7779.
+    dead port 6/19 on $pmux $procmux$7779.
+    dead port 7/19 on $pmux $procmux$7779.
+    dead port 8/19 on $pmux $procmux$7779.
+    dead port 9/19 on $pmux $procmux$7779.
+    dead port 10/19 on $pmux $procmux$7779.
+    dead port 11/19 on $pmux $procmux$7779.
+    dead port 12/19 on $pmux $procmux$7779.
+    dead port 13/19 on $pmux $procmux$7779.
+    dead port 14/19 on $pmux $procmux$7779.
+    dead port 15/19 on $pmux $procmux$7779.
+    dead port 16/19 on $pmux $procmux$7779.
+    dead port 17/19 on $pmux $procmux$7779.
+    dead port 18/19 on $pmux $procmux$7779.
+    dead port 2/2 on $mux $procmux$7776.
+    dead port 1/19 on $pmux $procmux$6902.
+    dead port 2/19 on $pmux $procmux$6902.
+    dead port 3/19 on $pmux $procmux$6902.
+    dead port 4/19 on $pmux $procmux$6902.
+    dead port 5/19 on $pmux $procmux$6902.
+    dead port 6/19 on $pmux $procmux$6902.
+    dead port 7/19 on $pmux $procmux$6902.
+    dead port 8/19 on $pmux $procmux$6902.
+    dead port 9/19 on $pmux $procmux$6902.
+    dead port 10/19 on $pmux $procmux$6902.
+    dead port 11/19 on $pmux $procmux$6902.
+    dead port 12/19 on $pmux $procmux$6902.
+    dead port 13/19 on $pmux $procmux$6902.
+    dead port 14/19 on $pmux $procmux$6902.
+    dead port 15/19 on $pmux $procmux$6902.
+    dead port 16/19 on $pmux $procmux$6902.
+    dead port 17/19 on $pmux $procmux$6902.
+    dead port 18/19 on $pmux $procmux$6902.
+    dead port 2/2 on $mux $procmux$7774.
+    dead port 2/2 on $mux $procmux$6899.
+    dead port 2/2 on $mux $procmux$6897.
+    dead port 1/19 on $pmux $procmux$5969.
+    dead port 2/19 on $pmux $procmux$5969.
+    dead port 3/19 on $pmux $procmux$5969.
+    dead port 4/19 on $pmux $procmux$5969.
+    dead port 5/19 on $pmux $procmux$5969.
+    dead port 6/19 on $pmux $procmux$5969.
+    dead port 7/19 on $pmux $procmux$5969.
+    dead port 8/19 on $pmux $procmux$5969.
+    dead port 9/19 on $pmux $procmux$5969.
+    dead port 10/19 on $pmux $procmux$5969.
+    dead port 11/19 on $pmux $procmux$5969.
+    dead port 12/19 on $pmux $procmux$5969.
+    dead port 13/19 on $pmux $procmux$5969.
+    dead port 14/19 on $pmux $procmux$5969.
+    dead port 15/19 on $pmux $procmux$5969.
+    dead port 16/19 on $pmux $procmux$5969.
+    dead port 17/19 on $pmux $procmux$5969.
+    dead port 18/19 on $pmux $procmux$5969.
+    dead port 2/2 on $mux $procmux$7491.
+    dead port 2/2 on $mux $procmux$5966.
+    dead port 2/2 on $mux $procmux$7461.
+    dead port 2/2 on $mux $procmux$6875.
+    dead port 1/2 on $mux $procmux$6873.
+    dead port 1/2 on $mux $procmux$7459.
+    dead port 2/2 on $mux $procmux$7742.
+    dead port 1/2 on $mux $procmux$7740.
+    dead port 2/2 on $mux $procmux$8129.
+    dead port 1/2 on $mux $procmux$8127.
+    dead port 1/19 on $pmux $procmux$6455.
+    dead port 2/19 on $pmux $procmux$6455.
+    dead port 3/19 on $pmux $procmux$6455.
+    dead port 4/19 on $pmux $procmux$6455.
+    dead port 5/19 on $pmux $procmux$6455.
+    dead port 6/19 on $pmux $procmux$6455.
+    dead port 7/19 on $pmux $procmux$6455.
+    dead port 8/19 on $pmux $procmux$6455.
+    dead port 9/19 on $pmux $procmux$6455.
+    dead port 10/19 on $pmux $procmux$6455.
+    dead port 11/19 on $pmux $procmux$6455.
+    dead port 12/19 on $pmux $procmux$6455.
+    dead port 13/19 on $pmux $procmux$6455.
+    dead port 14/19 on $pmux $procmux$6455.
+    dead port 15/19 on $pmux $procmux$6455.
+    dead port 16/19 on $pmux $procmux$6455.
+    dead port 17/19 on $pmux $procmux$6455.
+    dead port 18/19 on $pmux $procmux$6455.
+    dead port 1/19 on $pmux $procmux$6553.
+    dead port 2/19 on $pmux $procmux$6553.
+    dead port 3/19 on $pmux $procmux$6553.
+    dead port 4/19 on $pmux $procmux$6553.
+    dead port 5/19 on $pmux $procmux$6553.
+    dead port 6/19 on $pmux $procmux$6553.
+    dead port 7/19 on $pmux $procmux$6553.
+    dead port 8/19 on $pmux $procmux$6553.
+    dead port 9/19 on $pmux $procmux$6553.
+    dead port 10/19 on $pmux $procmux$6553.
+    dead port 11/19 on $pmux $procmux$6553.
+    dead port 12/19 on $pmux $procmux$6553.
+    dead port 13/19 on $pmux $procmux$6553.
+    dead port 14/19 on $pmux $procmux$6553.
+    dead port 15/19 on $pmux $procmux$6553.
+    dead port 16/19 on $pmux $procmux$6553.
+    dead port 17/19 on $pmux $procmux$6553.
+    dead port 18/19 on $pmux $procmux$6553.
+    dead port 2/2 on $mux $procmux$8125.
+    dead port 2/2 on $mux $procmux$6550.
+    dead port 2/2 on $mux $procmux$6548.
+    dead port 2/2 on $mux $procmux$8406.
+    dead port 1/2 on $mux $procmux$8404.
+    dead port 2/2 on $mux $procmux$6522.
+    dead port 1/2 on $mux $procmux$6520.
+    dead port 2/2 on $mux $procmux$6452.
+    dead port 1/19 on $pmux $procmux$6854.
+    dead port 2/19 on $pmux $procmux$6854.
+    dead port 3/19 on $pmux $procmux$6854.
+    dead port 4/19 on $pmux $procmux$6854.
+    dead port 5/19 on $pmux $procmux$6854.
+    dead port 6/19 on $pmux $procmux$6854.
+    dead port 7/19 on $pmux $procmux$6854.
+    dead port 8/19 on $pmux $procmux$6854.
+    dead port 9/19 on $pmux $procmux$6854.
+    dead port 10/19 on $pmux $procmux$6854.
+    dead port 11/19 on $pmux $procmux$6854.
+    dead port 12/19 on $pmux $procmux$6854.
+    dead port 13/19 on $pmux $procmux$6854.
+    dead port 14/19 on $pmux $procmux$6854.
+    dead port 15/19 on $pmux $procmux$6854.
+    dead port 16/19 on $pmux $procmux$6854.
+    dead port 17/19 on $pmux $procmux$6854.
+    dead port 18/19 on $pmux $procmux$6854.
+    dead port 2/2 on $mux $procmux$5667.
+    dead port 1/2 on $mux $procmux$5665.
+    dead port 2/2 on $mux $procmux$6450.
+    dead port 2/2 on $mux $procmux$5937.
+    dead port 1/2 on $mux $procmux$5935.
+    dead port 1/19 on $pmux $procmux$7389.
+    dead port 2/19 on $pmux $procmux$7389.
+    dead port 3/19 on $pmux $procmux$7389.
+    dead port 4/19 on $pmux $procmux$7389.
+    dead port 5/19 on $pmux $procmux$7389.
+    dead port 6/19 on $pmux $procmux$7389.
+    dead port 7/19 on $pmux $procmux$7389.
+    dead port 8/19 on $pmux $procmux$7389.
+    dead port 9/19 on $pmux $procmux$7389.
+    dead port 10/19 on $pmux $procmux$7389.
+    dead port 11/19 on $pmux $procmux$7389.
+    dead port 12/19 on $pmux $procmux$7389.
+    dead port 13/19 on $pmux $procmux$7389.
+    dead port 14/19 on $pmux $procmux$7389.
+    dead port 15/19 on $pmux $procmux$7389.
+    dead port 16/19 on $pmux $procmux$7389.
+    dead port 17/19 on $pmux $procmux$7389.
+    dead port 18/19 on $pmux $procmux$7389.
+    dead port 2/2 on $mux $procmux$6851.
+    dead port 2/2 on $mux $procmux$8109.
+    dead port 2/2 on $mux $procmux$6849.
+    dead port 1/2 on $mux $procmux$8107.
+    dead port 2/2 on $mux $procmux$8105.
+    dead port 2/2 on $mux $procmux$6821.
+    dead port 2/2 on $mux $procmux$6427.
+    dead port 1/2 on $mux $procmux$6819.
+    dead port 1/19 on $pmux $procmux$7721.
+    dead port 2/19 on $pmux $procmux$7721.
+    dead port 3/19 on $pmux $procmux$7721.
+    dead port 4/19 on $pmux $procmux$7721.
+    dead port 5/19 on $pmux $procmux$7721.
+    dead port 6/19 on $pmux $procmux$7721.
+    dead port 7/19 on $pmux $procmux$7721.
+    dead port 8/19 on $pmux $procmux$7721.
+    dead port 9/19 on $pmux $procmux$7721.
+    dead port 10/19 on $pmux $procmux$7721.
+    dead port 11/19 on $pmux $procmux$7721.
+    dead port 12/19 on $pmux $procmux$7721.
+    dead port 13/19 on $pmux $procmux$7721.
+    dead port 14/19 on $pmux $procmux$7721.
+    dead port 15/19 on $pmux $procmux$7721.
+    dead port 16/19 on $pmux $procmux$7721.
+    dead port 17/19 on $pmux $procmux$7721.
+    dead port 18/19 on $pmux $procmux$7721.
+    dead port 1/2 on $mux $procmux$6425.
+    dead port 2/2 on $mux $procmux$8090.
+    dead port 2/2 on $mux $procmux$7718.
+    dead port 1/2 on $mux $procmux$8088.
+    dead port 2/2 on $mux $procmux$7716.
+    dead port 2/2 on $mux $procmux$8086.
+    dead port 2/2 on $mux $procmux$7386.
+    dead port 2/2 on $mux $procmux$7688.
+    dead port 1/2 on $mux $procmux$7686.
+    dead port 2/2 on $mux $procmux$7384.
+    dead port 1/19 on $pmux $procmux$5916.
+    dead port 2/19 on $pmux $procmux$5916.
+    dead port 3/19 on $pmux $procmux$5916.
+    dead port 4/19 on $pmux $procmux$5916.
+    dead port 5/19 on $pmux $procmux$5916.
+    dead port 6/19 on $pmux $procmux$5916.
+    dead port 7/19 on $pmux $procmux$5916.
+    dead port 8/19 on $pmux $procmux$5916.
+    dead port 9/19 on $pmux $procmux$5916.
+    dead port 10/19 on $pmux $procmux$5916.
+    dead port 11/19 on $pmux $procmux$5916.
+    dead port 12/19 on $pmux $procmux$5916.
+    dead port 13/19 on $pmux $procmux$5916.
+    dead port 14/19 on $pmux $procmux$5916.
+    dead port 15/19 on $pmux $procmux$5916.
+    dead port 16/19 on $pmux $procmux$5916.
+    dead port 17/19 on $pmux $procmux$5916.
+    dead port 18/19 on $pmux $procmux$5916.
+    dead port 2/2 on $mux $procmux$8072.
+    dead port 2/2 on $mux $procmux$5913.
+    dead port 1/19 on $pmux $procmux$7440.
+    dead port 2/19 on $pmux $procmux$7440.
+    dead port 3/19 on $pmux $procmux$7440.
+    dead port 4/19 on $pmux $procmux$7440.
+    dead port 5/19 on $pmux $procmux$7440.
+    dead port 6/19 on $pmux $procmux$7440.
+    dead port 7/19 on $pmux $procmux$7440.
+    dead port 8/19 on $pmux $procmux$7440.
+    dead port 9/19 on $pmux $procmux$7440.
+    dead port 10/19 on $pmux $procmux$7440.
+    dead port 11/19 on $pmux $procmux$7440.
+    dead port 12/19 on $pmux $procmux$7440.
+    dead port 13/19 on $pmux $procmux$7440.
+    dead port 14/19 on $pmux $procmux$7440.
+    dead port 15/19 on $pmux $procmux$7440.
+    dead port 16/19 on $pmux $procmux$7440.
+    dead port 17/19 on $pmux $procmux$7440.
+    dead port 18/19 on $pmux $procmux$7440.
+    dead port 2/2 on $mux $procmux$5911.
+    dead port 1/2 on $mux $procmux$8070.
+    dead port 1/19 on $pmux $procmux$5568.
+    dead port 2/19 on $pmux $procmux$5568.
+    dead port 3/19 on $pmux $procmux$5568.
+    dead port 4/19 on $pmux $procmux$5568.
+    dead port 5/19 on $pmux $procmux$5568.
+    dead port 6/19 on $pmux $procmux$5568.
+    dead port 7/19 on $pmux $procmux$5568.
+    dead port 8/19 on $pmux $procmux$5568.
+    dead port 9/19 on $pmux $procmux$5568.
+    dead port 10/19 on $pmux $procmux$5568.
+    dead port 11/19 on $pmux $procmux$5568.
+    dead port 12/19 on $pmux $procmux$5568.
+    dead port 13/19 on $pmux $procmux$5568.
+    dead port 14/19 on $pmux $procmux$5568.
+    dead port 15/19 on $pmux $procmux$5568.
+    dead port 16/19 on $pmux $procmux$5568.
+    dead port 17/19 on $pmux $procmux$5568.
+    dead port 18/19 on $pmux $procmux$5568.
+    dead port 2/2 on $mux $procmux$7437.
+    dead port 2/2 on $mux $procmux$5893.
+    dead port 2/2 on $mux $procmux$7354.
+    dead port 1/2 on $mux $procmux$5891.
+    dead port 2/2 on $mux $procmux$7435.
+    dead port 2/2 on $mux $procmux$8068.
+    dead port 1/19 on $pmux $procmux$5646.
+    dead port 2/19 on $pmux $procmux$5646.
+    dead port 3/19 on $pmux $procmux$5646.
+    dead port 4/19 on $pmux $procmux$5646.
+    dead port 5/19 on $pmux $procmux$5646.
+    dead port 6/19 on $pmux $procmux$5646.
+    dead port 7/19 on $pmux $procmux$5646.
+    dead port 8/19 on $pmux $procmux$5646.
+    dead port 9/19 on $pmux $procmux$5646.
+    dead port 10/19 on $pmux $procmux$5646.
+    dead port 11/19 on $pmux $procmux$5646.
+    dead port 12/19 on $pmux $procmux$5646.
+    dead port 13/19 on $pmux $procmux$5646.
+    dead port 14/19 on $pmux $procmux$5646.
+    dead port 15/19 on $pmux $procmux$5646.
+    dead port 16/19 on $pmux $procmux$5646.
+    dead port 17/19 on $pmux $procmux$5646.
+    dead port 18/19 on $pmux $procmux$5646.
+    dead port 1/19 on $pmux $procmux$6800.
+    dead port 2/19 on $pmux $procmux$6800.
+    dead port 3/19 on $pmux $procmux$6800.
+    dead port 4/19 on $pmux $procmux$6800.
+    dead port 5/19 on $pmux $procmux$6800.
+    dead port 6/19 on $pmux $procmux$6800.
+    dead port 7/19 on $pmux $procmux$6800.
+    dead port 8/19 on $pmux $procmux$6800.
+    dead port 9/19 on $pmux $procmux$6800.
+    dead port 10/19 on $pmux $procmux$6800.
+    dead port 11/19 on $pmux $procmux$6800.
+    dead port 12/19 on $pmux $procmux$6800.
+    dead port 13/19 on $pmux $procmux$6800.
+    dead port 14/19 on $pmux $procmux$6800.
+    dead port 15/19 on $pmux $procmux$6800.
+    dead port 16/19 on $pmux $procmux$6800.
+    dead port 17/19 on $pmux $procmux$6800.
+    dead port 18/19 on $pmux $procmux$6800.
+    dead port 2/2 on $mux $procmux$5565.
+    dead port 1/19 on $pmux $procmux$6501.
+    dead port 2/19 on $pmux $procmux$6501.
+    dead port 3/19 on $pmux $procmux$6501.
+    dead port 4/19 on $pmux $procmux$6501.
+    dead port 5/19 on $pmux $procmux$6501.
+    dead port 6/19 on $pmux $procmux$6501.
+    dead port 7/19 on $pmux $procmux$6501.
+    dead port 8/19 on $pmux $procmux$6501.
+    dead port 9/19 on $pmux $procmux$6501.
+    dead port 10/19 on $pmux $procmux$6501.
+    dead port 11/19 on $pmux $procmux$6501.
+    dead port 12/19 on $pmux $procmux$6501.
+    dead port 13/19 on $pmux $procmux$6501.
+    dead port 14/19 on $pmux $procmux$6501.
+    dead port 15/19 on $pmux $procmux$6501.
+    dead port 16/19 on $pmux $procmux$6501.
+    dead port 17/19 on $pmux $procmux$6501.
+    dead port 18/19 on $pmux $procmux$6501.
+    dead port 2/2 on $mux $procmux$6797.
+    dead port 2/2 on $mux $procmux$7330.
+    dead port 2/2 on $mux $procmux$6795.
+    dead port 1/2 on $mux $procmux$7352.
+    dead port 2/2 on $mux $procmux$5643.
+    dead port 2/2 on $mux $procmux$7328.
+    dead port 2/2 on $mux $procmux$6769.
+    dead port 1/2 on $mux $procmux$6767.
+    dead port 2/2 on $mux $procmux$5641.
+    dead port 2/2 on $mux $procmux$8380.
+    dead port 1/2 on $mux $procmux$8378.
+    dead port 1/19 on $pmux $procmux$5872.
+    dead port 2/19 on $pmux $procmux$5872.
+    dead port 3/19 on $pmux $procmux$5872.
+    dead port 4/19 on $pmux $procmux$5872.
+    dead port 5/19 on $pmux $procmux$5872.
+    dead port 6/19 on $pmux $procmux$5872.
+    dead port 7/19 on $pmux $procmux$5872.
+    dead port 8/19 on $pmux $procmux$5872.
+    dead port 9/19 on $pmux $procmux$5872.
+    dead port 10/19 on $pmux $procmux$5872.
+    dead port 11/19 on $pmux $procmux$5872.
+    dead port 12/19 on $pmux $procmux$5872.
+    dead port 13/19 on $pmux $procmux$5872.
+    dead port 14/19 on $pmux $procmux$5872.
+    dead port 15/19 on $pmux $procmux$5872.
+    dead port 16/19 on $pmux $procmux$5872.
+    dead port 17/19 on $pmux $procmux$5872.
+    dead port 18/19 on $pmux $procmux$5872.
+    dead port 1/19 on $pmux $procmux$8034.
+    dead port 2/19 on $pmux $procmux$8034.
+    dead port 3/19 on $pmux $procmux$8034.
+    dead port 4/19 on $pmux $procmux$8034.
+    dead port 5/19 on $pmux $procmux$8034.
+    dead port 6/19 on $pmux $procmux$8034.
+    dead port 7/19 on $pmux $procmux$8034.
+    dead port 8/19 on $pmux $procmux$8034.
+    dead port 9/19 on $pmux $procmux$8034.
+    dead port 10/19 on $pmux $procmux$8034.
+    dead port 11/19 on $pmux $procmux$8034.
+    dead port 12/19 on $pmux $procmux$8034.
+    dead port 13/19 on $pmux $procmux$8034.
+    dead port 14/19 on $pmux $procmux$8034.
+    dead port 15/19 on $pmux $procmux$8034.
+    dead port 16/19 on $pmux $procmux$8034.
+    dead port 17/19 on $pmux $procmux$8034.
+    dead port 18/19 on $pmux $procmux$8034.
+    dead port 2/2 on $mux $procmux$5869.
+    dead port 2/2 on $mux $procmux$5867.
+    dead port 2/2 on $mux $procmux$5626.
+    dead port 2/2 on $mux $procmux$5849.
+    dead port 1/2 on $mux $procmux$5847.
+    dead port 1/19 on $pmux $procmux$7667.
+    dead port 2/19 on $pmux $procmux$7667.
+    dead port 3/19 on $pmux $procmux$7667.
+    dead port 4/19 on $pmux $procmux$7667.
+    dead port 5/19 on $pmux $procmux$7667.
+    dead port 6/19 on $pmux $procmux$7667.
+    dead port 7/19 on $pmux $procmux$7667.
+    dead port 8/19 on $pmux $procmux$7667.
+    dead port 9/19 on $pmux $procmux$7667.
+    dead port 10/19 on $pmux $procmux$7667.
+    dead port 11/19 on $pmux $procmux$7667.
+    dead port 12/19 on $pmux $procmux$7667.
+    dead port 13/19 on $pmux $procmux$7667.
+    dead port 14/19 on $pmux $procmux$7667.
+    dead port 15/19 on $pmux $procmux$7667.
+    dead port 16/19 on $pmux $procmux$7667.
+    dead port 17/19 on $pmux $procmux$7667.
+    dead port 18/19 on $pmux $procmux$7667.
+    dead port 1/2 on $mux $procmux$5624.
+    dead port 2/2 on $mux $procmux$7664.
+    dead port 2/2 on $mux $procmux$7662.
+    dead port 2/2 on $mux $procmux$8026.
+    dead port 2/2 on $mux $procmux$6498.
+    dead port 2/2 on $mux $procmux$7631.
+    dead port 1/2 on $mux $procmux$7629.
+    dead port 1/2 on $mux $procmux$8024.
+    dead port 2/2 on $mux $procmux$6496.
+    dead port 1/19 on $pmux $procmux$6748.
+    dead port 2/19 on $pmux $procmux$6748.
+    dead port 3/19 on $pmux $procmux$6748.
+    dead port 4/19 on $pmux $procmux$6748.
+    dead port 5/19 on $pmux $procmux$6748.
+    dead port 6/19 on $pmux $procmux$6748.
+    dead port 7/19 on $pmux $procmux$6748.
+    dead port 8/19 on $pmux $procmux$6748.
+    dead port 9/19 on $pmux $procmux$6748.
+    dead port 10/19 on $pmux $procmux$6748.
+    dead port 11/19 on $pmux $procmux$6748.
+    dead port 12/19 on $pmux $procmux$6748.
+    dead port 13/19 on $pmux $procmux$6748.
+    dead port 14/19 on $pmux $procmux$6748.
+    dead port 15/19 on $pmux $procmux$6748.
+    dead port 16/19 on $pmux $procmux$6748.
+    dead port 17/19 on $pmux $procmux$6748.
+    dead port 18/19 on $pmux $procmux$6748.
+    dead port 2/2 on $mux $procmux$6745.
+    dead port 2/2 on $mux $procmux$6743.
+    dead port 2/2 on $mux $procmux$7410.
+    dead port 2/2 on $mux $procmux$6716.
+    dead port 1/19 on $pmux $procmux$5828.
+    dead port 2/19 on $pmux $procmux$5828.
+    dead port 3/19 on $pmux $procmux$5828.
+    dead port 4/19 on $pmux $procmux$5828.
+    dead port 5/19 on $pmux $procmux$5828.
+    dead port 6/19 on $pmux $procmux$5828.
+    dead port 7/19 on $pmux $procmux$5828.
+    dead port 8/19 on $pmux $procmux$5828.
+    dead port 9/19 on $pmux $procmux$5828.
+    dead port 10/19 on $pmux $procmux$5828.
+    dead port 11/19 on $pmux $procmux$5828.
+    dead port 12/19 on $pmux $procmux$5828.
+    dead port 13/19 on $pmux $procmux$5828.
+    dead port 14/19 on $pmux $procmux$5828.
+    dead port 15/19 on $pmux $procmux$5828.
+    dead port 16/19 on $pmux $procmux$5828.
+    dead port 17/19 on $pmux $procmux$5828.
+    dead port 18/19 on $pmux $procmux$5828.
+    dead port 1/2 on $mux $procmux$6714.
+    dead port 2/2 on $mux $procmux$5825.
+    dead port 2/2 on $mux $procmux$5823.
+    dead port 2/2 on $mux $procmux$6476.
+    dead port 2/2 on $mux $procmux$5814.
+    dead port 1/2 on $mux $procmux$5812.
+    dead port 1/2 on $mux $procmux$6474.
+    dead port 2/2 on $mux $procmux$5547.
+    dead port 1/2 on $mux $procmux$7408.
+    dead port 2/2 on $mux $procmux$8354.
+    dead port 1/2 on $mux $procmux$8352.
+    dead port 2/2 on $mux $procmux$8350.
+    dead port 1/2 on $mux $procmux$5545.
+    dead port 1/19 on $pmux $procmux$7610.
+    dead port 2/19 on $pmux $procmux$7610.
+    dead port 3/19 on $pmux $procmux$7610.
+    dead port 4/19 on $pmux $procmux$7610.
+    dead port 5/19 on $pmux $procmux$7610.
+    dead port 6/19 on $pmux $procmux$7610.
+    dead port 7/19 on $pmux $procmux$7610.
+    dead port 8/19 on $pmux $procmux$7610.
+    dead port 9/19 on $pmux $procmux$7610.
+    dead port 10/19 on $pmux $procmux$7610.
+    dead port 11/19 on $pmux $procmux$7610.
+    dead port 12/19 on $pmux $procmux$7610.
+    dead port 13/19 on $pmux $procmux$7610.
+    dead port 14/19 on $pmux $procmux$7610.
+    dead port 15/19 on $pmux $procmux$7610.
+    dead port 16/19 on $pmux $procmux$7610.
+    dead port 17/19 on $pmux $procmux$7610.
+    dead port 18/19 on $pmux $procmux$7610.
+    dead port 2/2 on $mux $procmux$7607.
+    dead port 2/2 on $mux $procmux$7605.
+    dead port 1/19 on $pmux $procmux$6406.
+    dead port 2/19 on $pmux $procmux$6406.
+    dead port 3/19 on $pmux $procmux$6406.
+    dead port 4/19 on $pmux $procmux$6406.
+    dead port 5/19 on $pmux $procmux$6406.
+    dead port 6/19 on $pmux $procmux$6406.
+    dead port 7/19 on $pmux $procmux$6406.
+    dead port 8/19 on $pmux $procmux$6406.
+    dead port 9/19 on $pmux $procmux$6406.
+    dead port 10/19 on $pmux $procmux$6406.
+    dead port 11/19 on $pmux $procmux$6406.
+    dead port 12/19 on $pmux $procmux$6406.
+    dead port 13/19 on $pmux $procmux$6406.
+    dead port 14/19 on $pmux $procmux$6406.
+    dead port 15/19 on $pmux $procmux$6406.
+    dead port 16/19 on $pmux $procmux$6406.
+    dead port 17/19 on $pmux $procmux$6406.
+    dead port 18/19 on $pmux $procmux$6406.
+    dead port 1/19 on $pmux $procmux$6695.
+    dead port 2/19 on $pmux $procmux$6695.
+    dead port 3/19 on $pmux $procmux$6695.
+    dead port 4/19 on $pmux $procmux$6695.
+    dead port 5/19 on $pmux $procmux$6695.
+    dead port 6/19 on $pmux $procmux$6695.
+    dead port 7/19 on $pmux $procmux$6695.
+    dead port 8/19 on $pmux $procmux$6695.
+    dead port 9/19 on $pmux $procmux$6695.
+    dead port 10/19 on $pmux $procmux$6695.
+    dead port 11/19 on $pmux $procmux$6695.
+    dead port 12/19 on $pmux $procmux$6695.
+    dead port 13/19 on $pmux $procmux$6695.
+    dead port 14/19 on $pmux $procmux$6695.
+    dead port 15/19 on $pmux $procmux$6695.
+    dead port 16/19 on $pmux $procmux$6695.
+    dead port 17/19 on $pmux $procmux$6695.
+    dead port 18/19 on $pmux $procmux$6695.
+    dead port 1/19 on $pmux $procmux$5793.
+    dead port 2/19 on $pmux $procmux$5793.
+    dead port 3/19 on $pmux $procmux$5793.
+    dead port 4/19 on $pmux $procmux$5793.
+    dead port 5/19 on $pmux $procmux$5793.
+    dead port 6/19 on $pmux $procmux$5793.
+    dead port 7/19 on $pmux $procmux$5793.
+    dead port 8/19 on $pmux $procmux$5793.
+    dead port 9/19 on $pmux $procmux$5793.
+    dead port 10/19 on $pmux $procmux$5793.
+    dead port 11/19 on $pmux $procmux$5793.
+    dead port 12/19 on $pmux $procmux$5793.
+    dead port 13/19 on $pmux $procmux$5793.
+    dead port 14/19 on $pmux $procmux$5793.
+    dead port 15/19 on $pmux $procmux$5793.
+    dead port 16/19 on $pmux $procmux$5793.
+    dead port 17/19 on $pmux $procmux$5793.
+    dead port 18/19 on $pmux $procmux$5793.
+    dead port 2/2 on $mux $procmux$8325.
+    dead port 2/2 on $mux $procmux$5790.
+    dead port 2/2 on $mux $procmux$6692.
+    dead port 2/2 on $mux $procmux$6690.
+    dead port 2/2 on $mux $procmux$8055.
+    dead port 2/2 on $mux $procmux$6663.
+    dead port 2/2 on $mux $procmux$6403.
+    dead port 1/2 on $mux $procmux$6661.
+    dead port 1/2 on $mux $procmux$8053.
+    dead port 2/2 on $mux $procmux$7574.
+    dead port 1/2 on $mux $procmux$7572.
+    dead port 1/2 on $mux $procmux$8323.
+    dead port 2/2 on $mux $procmux$6401.
+    dead port 2/2 on $mux $procmux$8321.
+    dead port 2/2 on $mux $procmux$8297.
+    dead port 1/2 on $mux $procmux$8295.
+    dead port 2/2 on $mux $procmux$8293.
+    dead port 2/2 on $mux $procmux$8270.
+    dead port 1/2 on $mux $procmux$8268.
+    dead port 2/2 on $mux $procmux$8266.
+    dead port 2/2 on $mux $procmux$6384.
+    dead port 2/2 on $mux $procmux$8244.
+    dead port 2/2 on $mux $procmux$5760.
+    dead port 1/2 on $mux $procmux$6382.
+    dead port 1/2 on $mux $procmux$5758.
+    dead port 1/19 on $pmux $procmux$6642.
+    dead port 2/19 on $pmux $procmux$6642.
+    dead port 3/19 on $pmux $procmux$6642.
+    dead port 4/19 on $pmux $procmux$6642.
+    dead port 5/19 on $pmux $procmux$6642.
+    dead port 6/19 on $pmux $procmux$6642.
+    dead port 7/19 on $pmux $procmux$6642.
+    dead port 8/19 on $pmux $procmux$6642.
+    dead port 9/19 on $pmux $procmux$6642.
+    dead port 10/19 on $pmux $procmux$6642.
+    dead port 11/19 on $pmux $procmux$6642.
+    dead port 12/19 on $pmux $procmux$6642.
+    dead port 13/19 on $pmux $procmux$6642.
+    dead port 14/19 on $pmux $procmux$6642.
+    dead port 15/19 on $pmux $procmux$6642.
+    dead port 16/19 on $pmux $procmux$6642.
+    dead port 17/19 on $pmux $procmux$6642.
+    dead port 18/19 on $pmux $procmux$6642.
+    dead port 1/2 on $mux $procmux$8242.
+    dead port 2/2 on $mux $procmux$6639.
+    dead port 2/2 on $mux $procmux$6637.
+    dead port 2/2 on $mux $procmux$8240.
+    dead port 1/19 on $pmux $procmux$5605.
+    dead port 2/19 on $pmux $procmux$5605.
+    dead port 3/19 on $pmux $procmux$5605.
+    dead port 4/19 on $pmux $procmux$5605.
+    dead port 5/19 on $pmux $procmux$5605.
+    dead port 6/19 on $pmux $procmux$5605.
+    dead port 7/19 on $pmux $procmux$5605.
+    dead port 8/19 on $pmux $procmux$5605.
+    dead port 9/19 on $pmux $procmux$5605.
+    dead port 10/19 on $pmux $procmux$5605.
+    dead port 11/19 on $pmux $procmux$5605.
+    dead port 12/19 on $pmux $procmux$5605.
+    dead port 13/19 on $pmux $procmux$5605.
+    dead port 14/19 on $pmux $procmux$5605.
+    dead port 15/19 on $pmux $procmux$5605.
+    dead port 16/19 on $pmux $procmux$5605.
+    dead port 17/19 on $pmux $procmux$5605.
+    dead port 18/19 on $pmux $procmux$5605.
+    dead port 2/2 on $mux $procmux$6610.
+    dead port 1/2 on $mux $procmux$6608.
+    dead port 1/19 on $pmux $procmux$7553.
+    dead port 2/19 on $pmux $procmux$7553.
+    dead port 3/19 on $pmux $procmux$7553.
+    dead port 4/19 on $pmux $procmux$7553.
+    dead port 5/19 on $pmux $procmux$7553.
+    dead port 6/19 on $pmux $procmux$7553.
+    dead port 7/19 on $pmux $procmux$7553.
+    dead port 8/19 on $pmux $procmux$7553.
+    dead port 9/19 on $pmux $procmux$7553.
+    dead port 10/19 on $pmux $procmux$7553.
+    dead port 11/19 on $pmux $procmux$7553.
+    dead port 12/19 on $pmux $procmux$7553.
+    dead port 13/19 on $pmux $procmux$7553.
+    dead port 14/19 on $pmux $procmux$7553.
+    dead port 15/19 on $pmux $procmux$7553.
+    dead port 16/19 on $pmux $procmux$7553.
+    dead port 17/19 on $pmux $procmux$7553.
+    dead port 18/19 on $pmux $procmux$7553.
+    dead port 2/2 on $mux $procmux$7550.
+    dead port 2/2 on $mux $procmux$7548.
+    dead port 2/2 on $mux $procmux$5602.
+    dead port 2/2 on $mux $procmux$5600.
+    dead port 2/2 on $mux $procmux$7517.
+    dead port 1/2 on $mux $procmux$7515.
+    dead port 2/2 on $mux $procmux$8219.
+    dead port 1/19 on $pmux $procmux$5739.
+    dead port 2/19 on $pmux $procmux$5739.
+    dead port 3/19 on $pmux $procmux$5739.
+    dead port 4/19 on $pmux $procmux$5739.
+    dead port 5/19 on $pmux $procmux$5739.
+    dead port 6/19 on $pmux $procmux$5739.
+    dead port 7/19 on $pmux $procmux$5739.
+    dead port 8/19 on $pmux $procmux$5739.
+    dead port 9/19 on $pmux $procmux$5739.
+    dead port 10/19 on $pmux $procmux$5739.
+    dead port 11/19 on $pmux $procmux$5739.
+    dead port 12/19 on $pmux $procmux$5739.
+    dead port 13/19 on $pmux $procmux$5739.
+    dead port 14/19 on $pmux $procmux$5739.
+    dead port 15/19 on $pmux $procmux$5739.
+    dead port 16/19 on $pmux $procmux$5739.
+    dead port 17/19 on $pmux $procmux$5739.
+    dead port 18/19 on $pmux $procmux$5739.
+    dead port 1/2 on $mux $procmux$8217.
+    dead port 2/2 on $mux $procmux$5736.
+    dead port 2/2 on $mux $procmux$5734.
+    dead port 2/2 on $mux $procmux$8215.
+    dead port 2/2 on $mux $procmux$5719.
+    dead port 1/2 on $mux $procmux$5717.
+    dead port 2/2 on $mux $procmux$8195.
+    dead port 1/2 on $mux $procmux$8193.
+    dead port 2/2 on $mux $procmux$8191.
+    dead port 1/19 on $pmux $procmux$6589.
+    dead port 2/19 on $pmux $procmux$6589.
+    dead port 3/19 on $pmux $procmux$6589.
+    dead port 4/19 on $pmux $procmux$6589.
+    dead port 5/19 on $pmux $procmux$6589.
+    dead port 6/19 on $pmux $procmux$6589.
+    dead port 7/19 on $pmux $procmux$6589.
+    dead port 8/19 on $pmux $procmux$6589.
+    dead port 9/19 on $pmux $procmux$6589.
+    dead port 10/19 on $pmux $procmux$6589.
+    dead port 11/19 on $pmux $procmux$6589.
+    dead port 12/19 on $pmux $procmux$6589.
+    dead port 13/19 on $pmux $procmux$6589.
+    dead port 14/19 on $pmux $procmux$6589.
+    dead port 15/19 on $pmux $procmux$6589.
+    dead port 16/19 on $pmux $procmux$6589.
+    dead port 17/19 on $pmux $procmux$6589.
+    dead port 18/19 on $pmux $procmux$6589.
+    dead port 2/2 on $mux $procmux$6586.
+    dead port 2/2 on $mux $procmux$6584.
+    dead port 2/2 on $mux $procmux$8172.
+    dead port 2/2 on $mux $procmux$6574.
+    dead port 1/2 on $mux $procmux$6572.
+    dead port 1/2 on $mux $procmux$8170.
+    dead port 2/2 on $mux $procmux$8168.
+    dead port 1/19 on $pmux $procmux$5698.
+    dead port 2/19 on $pmux $procmux$5698.
+    dead port 3/19 on $pmux $procmux$5698.
+    dead port 4/19 on $pmux $procmux$5698.
+    dead port 5/19 on $pmux $procmux$5698.
+    dead port 6/19 on $pmux $procmux$5698.
+    dead port 7/19 on $pmux $procmux$5698.
+    dead port 8/19 on $pmux $procmux$5698.
+    dead port 9/19 on $pmux $procmux$5698.
+    dead port 10/19 on $pmux $procmux$5698.
+    dead port 11/19 on $pmux $procmux$5698.
+    dead port 12/19 on $pmux $procmux$5698.
+    dead port 13/19 on $pmux $procmux$5698.
+    dead port 14/19 on $pmux $procmux$5698.
+    dead port 15/19 on $pmux $procmux$5698.
+    dead port 16/19 on $pmux $procmux$5698.
+    dead port 17/19 on $pmux $procmux$5698.
+    dead port 18/19 on $pmux $procmux$5698.
+    dead port 2/2 on $mux $procmux$5695.
+    dead port 2/2 on $mux $procmux$8150.
+    dead port 1/19 on $pmux $procmux$7333.
+    dead port 2/19 on $pmux $procmux$7333.
+    dead port 3/19 on $pmux $procmux$7333.
+    dead port 4/19 on $pmux $procmux$7333.
+    dead port 5/19 on $pmux $procmux$7333.
+    dead port 6/19 on $pmux $procmux$7333.
+    dead port 7/19 on $pmux $procmux$7333.
+    dead port 8/19 on $pmux $procmux$7333.
+    dead port 9/19 on $pmux $procmux$7333.
+    dead port 10/19 on $pmux $procmux$7333.
+    dead port 11/19 on $pmux $procmux$7333.
+    dead port 12/19 on $pmux $procmux$7333.
+    dead port 13/19 on $pmux $procmux$7333.
+    dead port 14/19 on $pmux $procmux$7333.
+    dead port 15/19 on $pmux $procmux$7333.
+    dead port 16/19 on $pmux $procmux$7333.
+    dead port 17/19 on $pmux $procmux$7333.
+    dead port 18/19 on $pmux $procmux$7333.
+    dead port 1/2 on $mux $procmux$8148.
+    dead port 2/2 on $mux $procmux$5589.
+    dead port 1/19 on $pmux $procmux$7496.
+    dead port 2/19 on $pmux $procmux$7496.
+    dead port 3/19 on $pmux $procmux$7496.
+    dead port 4/19 on $pmux $procmux$7496.
+    dead port 5/19 on $pmux $procmux$7496.
+    dead port 6/19 on $pmux $procmux$7496.
+    dead port 7/19 on $pmux $procmux$7496.
+    dead port 8/19 on $pmux $procmux$7496.
+    dead port 9/19 on $pmux $procmux$7496.
+    dead port 10/19 on $pmux $procmux$7496.
+    dead port 11/19 on $pmux $procmux$7496.
+    dead port 12/19 on $pmux $procmux$7496.
+    dead port 13/19 on $pmux $procmux$7496.
+    dead port 14/19 on $pmux $procmux$7496.
+    dead port 15/19 on $pmux $procmux$7496.
+    dead port 16/19 on $pmux $procmux$7496.
+    dead port 17/19 on $pmux $procmux$7496.
+    dead port 18/19 on $pmux $procmux$7496.
+    dead port 2/2 on $mux $procmux$8146.
+    dead port 1/2 on $mux $procmux$5587.
+    dead port 2/2 on $mux $procmux$7493.
+Removed 1387 multiplexer ports.
+<suppressed ~2115 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_regfile.
+    New ctrl vector for $pmux cell $procmux$7918: { $auto$opt_reduce.cc:137:opt_pmux$8660 $procmux$7922_CMP $procmux$7923_CMP $procmux$7924_CMP $auto$opt_reduce.cc:137:opt_pmux$8658 }
+    New ctrl vector for $pmux cell $procmux$8385: { $auto$opt_reduce.cc:137:opt_pmux$8664 $auto$opt_reduce.cc:137:opt_pmux$8662 $procmux$8400_CMP }
+    New ctrl vector for $pmux cell $procmux$8359: { $auto$opt_reduce.cc:137:opt_pmux$8666 $procmux$8391_CMP $procmux$8392_CMP $procmux$8393_CMP $procmux$8394_CMP $procmux$8395_CMP $procmux$8396_CMP $procmux$8397_CMP $procmux$8398_CMP $procmux$8399_CMP $procmux$8400_CMP $procmux$8401_CMP $procmux$8402_CMP $procmux$8403_CMP }
+    New ctrl vector for $pmux cell $procmux$5140: $auto$opt_reduce.cc:137:opt_pmux$8668
+  Optimizing cells in module \aalu_regfile.
+Performed a total of 4 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_regfile'.
+Computing hashes of 1374 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+Computing hashes of 1314 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+<suppressed ~180 debug messages>
+Removed a total of 60 cells.
+
+3.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_regfile..
+Removed 0 unused cells and 2105 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_regfile.
+<suppressed ~1 debug messages>
+
+3.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_regfile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~933 debug messages>
+
+3.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_regfile.
+Performed a total of 0 changes.
+
+3.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_regfile'.
+Computing hashes of 1313 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+Removed a total of 0 cells.
+
+3.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_regfile..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_regfile.
+
+3.7.14. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.15. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_regfile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~933 debug messages>
+
+3.7.16. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_regfile.
+Performed a total of 0 changes.
+
+3.7.17. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_regfile'.
+Computing hashes of 1313 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+Removed a total of 0 cells.
+
+3.7.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_regfile..
+
+3.7.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_regfile.
+
+3.7.20. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 29 bits (of 32) from port B of cell aalu_regfile.$aalu_regfile.v:194$ge$2443 ($ge).
+Removed top 31 bits (of 32) from mux cell aalu_regfile.$aalu_regfile.v:381$ternary$2517 ($mux).
+Removed top 31 bits (of 32) from port B of cell aalu_regfile.$aalu_regfile.v:381$eq$2518 ($eq).
+Removed top 31 bits (of 32) from mux cell aalu_regfile.$aalu_regfile.v:382$ternary$2528 ($mux).
+Removed top 31 bits (of 32) from port B of cell aalu_regfile.$aalu_regfile.v:382$eq$2529 ($eq).
+Removed top 31 bits (of 32) from mux cell aalu_regfile.$aalu_regfile.v:383$ternary$2539 ($mux).
+Removed top 31 bits (of 32) from port B of cell aalu_regfile.$aalu_regfile.v:383$eq$2540 ($eq).
+Removed top 24 bits (of 32) from mux cell aalu_regfile.$aalu_regfile.v:384$ternary$2550 ($mux).
+Removed top 24 bits (of 32) from port B of cell aalu_regfile.$aalu_regfile.v:384$eq$2551 ($eq).
+Removed top 24 bits (of 32) from mux cell aalu_regfile.$aalu_regfile.v:385$ternary$2561 ($mux).
+Removed top 24 bits (of 32) from port B of cell aalu_regfile.$aalu_regfile.v:385$eq$2562 ($eq).
+Removed top 2 bits (of 3) from port B of cell aalu_regfile.$aalu_regfile.v:276$eq$2564 ($eq).
+Removed top 15 bits (of 16) from port B of cell aalu_regfile.$aalu_regfile.v:390$eq$2720 ($eq).
+Removed top 29 bits (of 32) from port B of cell aalu_regfile.$aalu_regfile.v:693$lt$3239 ($lt).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:695$eq$3257 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:700$eq$3274 ($eq).
+Removed top 29 bits (of 32) from port B of cell aalu_regfile.$aalu_regfile.v:700$ge$3276 ($ge).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:701$eq$3284 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:391$eq$3291 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:401$eq$3295 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:421$eq$3307 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:458$eq$3331 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:478$eq$3339 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:494$eq$3347 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:520$eq$3363 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:538$eq$3371 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:549$eq$3375 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:559$eq$3379 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:574$eq$3387 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:585$eq$3391 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:595$eq$3395 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:605$eq$3399 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:625$eq$3411 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:647$eq$3423 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:659$eq$3427 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:669$eq$3431 ($eq).
+Removed top 2 bits (of 8) from port B of cell aalu_regfile.$aalu_regfile.v:684$eq$3439 ($eq).
+Removed top 11 bits (of 16) from mux cell aalu_regfile.$procmux$5598 ($mux).
+Removed top 8 bits (of 16) from mux cell aalu_regfile.$procmux$5821 ($mux).
+Removed top 1 bits (of 5) from port B of cell aalu_regfile.$procmux$7928_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell aalu_regfile.$procmux$7929_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell aalu_regfile.$procmux$7930_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell aalu_regfile.$procmux$7931_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell aalu_regfile.$procmux$7932_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell aalu_regfile.$procmux$7933_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell aalu_regfile.$procmux$7934_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell aalu_regfile.$procmux$7935_CMP0 ($eq).
+Removed top 2 bits (of 5) from port B of cell aalu_regfile.$procmux$7936_CMP0 ($eq).
+Removed top 2 bits (of 5) from port B of cell aalu_regfile.$procmux$7937_CMP0 ($eq).
+Removed top 2 bits (of 5) from port B of cell aalu_regfile.$procmux$7938_CMP0 ($eq).
+Removed top 2 bits (of 5) from port B of cell aalu_regfile.$procmux$7939_CMP0 ($eq).
+Removed top 3 bits (of 5) from port B of cell aalu_regfile.$procmux$7940_CMP0 ($eq).
+Removed top 3 bits (of 5) from port B of cell aalu_regfile.$procmux$7941_CMP0 ($eq).
+Removed top 4 bits (of 5) from port B of cell aalu_regfile.$procmux$7942_CMP0 ($eq).
+Removed top 8 bits (of 16) from mux cell aalu_regfile.$procmux$8238 ($mux).
+Removed top 15 bits (of 16) from mux cell aalu_regfile.$procmux$8264 ($mux).
+Removed top 2 bits (of 16) from mux cell aalu_regfile.$procmux$8291 ($mux).
+Removed top 7 bits (of 16) from mux cell aalu_regfile.$procmux$8319 ($mux).
+Removed top 4 bits (of 8) from port B of cell aalu_regfile.$procmux$8386_CMP0 ($eq).
+Removed top 4 bits (of 8) from port B of cell aalu_regfile.$procmux$8387_CMP0 ($eq).
+Removed top 5 bits (of 8) from port B of cell aalu_regfile.$procmux$8388_CMP0 ($eq).
+Removed top 5 bits (of 8) from port B of cell aalu_regfile.$procmux$8389_CMP0 ($eq).
+Removed top 5 bits (of 8) from port B of cell aalu_regfile.$procmux$8390_CMP0 ($eq).
+Removed top 3 bits (of 8) from port B of cell aalu_regfile.$procmux$8391_CMP0 ($eq).
+Removed top 3 bits (of 8) from port B of cell aalu_regfile.$procmux$8392_CMP0 ($eq).
+Removed top 4 bits (of 8) from port B of cell aalu_regfile.$procmux$8393_CMP0 ($eq).
+Removed top 4 bits (of 8) from port B of cell aalu_regfile.$procmux$8394_CMP0 ($eq).
+Removed top 4 bits (of 8) from port B of cell aalu_regfile.$procmux$8395_CMP0 ($eq).
+Removed top 4 bits (of 8) from port B of cell aalu_regfile.$procmux$8396_CMP0 ($eq).
+Removed top 4 bits (of 8) from port B of cell aalu_regfile.$procmux$8397_CMP0 ($eq).
+Removed top 4 bits (of 8) from port B of cell aalu_regfile.$procmux$8398_CMP0 ($eq).
+Removed top 5 bits (of 8) from port B of cell aalu_regfile.$procmux$8399_CMP0 ($eq).
+Removed top 6 bits (of 8) from port B of cell aalu_regfile.$procmux$8400_CMP0 ($eq).
+Removed top 6 bits (of 8) from port B of cell aalu_regfile.$procmux$8401_CMP0 ($eq).
+Removed top 7 bits (of 8) from port B of cell aalu_regfile.$procmux$8402_CMP0 ($eq).
+Removed top 24 bits (of 32) from wire aalu_regfile.$aalu_regfile.v:385$ternary$2561_Y.
+Removed top 24 bits (of 32) from wire aalu_regfile.$aalu_regfile.v:384$ternary$2550_Y.
+Removed top 31 bits (of 32) from wire aalu_regfile.$aalu_regfile.v:383$ternary$2539_Y.
+Removed top 31 bits (of 32) from wire aalu_regfile.$aalu_regfile.v:382$ternary$2528_Y.
+Removed top 31 bits (of 32) from wire aalu_regfile.$aalu_regfile.v:381$ternary$2517_Y.
+Removed top 8 bits (of 16) from wire aalu_regfile.$41\host_rdata[15:0].
+Removed top 11 bits (of 16) from wire aalu_regfile.$39\host_rdata[15:0].
+Removed top 8 bits (of 16) from wire aalu_regfile.$8\host_rdata[15:0].
+Removed top 15 bits (of 16) from wire aalu_regfile.$7\host_rdata[15:0].
+Removed top 2 bits (of 16) from wire aalu_regfile.$6\host_rdata[15:0].
+Removed top 7 bits (of 16) from wire aalu_regfile.$5\host_rdata[15:0].
+
+3.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_regfile..
+Removed 0 unused cells and 11 unused wires.
+<suppressed ~1 debug messages>
+
+3.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.11. Executing OPT pass (performing simple optimizations).
+
+3.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_regfile.
+
+3.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_regfile'.
+Computing hashes of 1313 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+Removed a total of 0 cells.
+
+3.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_regfile..
+
+3.11.4. Finished fast OPT passes.
+
+3.12. Executing SORT pass.
+
+3.13. Printing statistics.
+
+=== aalu_regfile ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1081 wires
+     2654 wire bits
+       75 public wires
+      503 public wire bits
+       71 ports
+      468 port bits
+     1313 cells
+      218   $check
+      196   $dff
+      198   $eq
+        3   $ge
+       73   $logic_and
+       41   $logic_not
+        5   $logic_or
+        1   $lt
+      547   $mux
+       12   $not
+       13   $pmux
+        1   $reduce_bool
+        4   $reduce_or
+        1   $xor
+
+3.14. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_regfile...
+Found and reported 0 problems.
+
+4. Executing SETUNDEF pass (replace undef values with defined constants).
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_regfile'. Setting top module to aalu_regfile.
+
+5.1. Analyzing design hierarchy..
+Top module:  \aalu_regfile
+
+5.2. Analyzing design hierarchy..
+Top module:  \aalu_regfile
+Removed 0 unused modules.
+Module aalu_regfile directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6. Executing jny backend.
+
+7. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: d92de8e319
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 3% 7x opt_expr (0 sec), 3% 6x opt_clean (0 sec), ...

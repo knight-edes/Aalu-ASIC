@@ -1,0 +1,346 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: aalu_pinmux.v
+Parsing formal SystemVerilog input from `aalu_pinmux.v' to AST representation.
+Generating RTLIL representation for module `\aalu_pinmux'.
+Successfully finished Verilog frontend.
+Parameter \NUM_ENGINES = 1
+
+2. Executing AST frontend in derive mode using pre-parsed AST for module `\aalu_pinmux'.
+Parameter \NUM_ENGINES = 1
+Generating RTLIL representation for module `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000001'.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \aalu_pinmux
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \aalu_pinmux
+Removed 0 unused modules.
+Module aalu_pinmux directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $aalu_pinmux.v:44$proc$227 in module aalu_pinmux.
+Marked 1 switch rules as full_case in process $aalu_pinmux.v:31$proc$218 in module aalu_pinmux.
+Marked 1 switch rules as full_case in process $aalu_pinmux.v:12$proc$217 in module aalu_pinmux.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 10 redundant assignments.
+Promoted 22 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\aalu_pinmux.$aalu_pinmux.v:43$proc$338'.
+  Set init value: \f_history = 2'00
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~10 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:43$proc$338'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:28$proc$334'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:27$proc$330'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:72$proc$318'.
+     1/2: $aalu_pinmux.v:75$cover$325_EN
+     2/2: $aalu_pinmux.v:74$assert$322_EN
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:63$proc$314'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:63$proc$309'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:63$proc$304'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:63$proc$299'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:63$proc$294'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:63$proc$289'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:63$proc$284'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:63$proc$279'.
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:78$proc$246'.
+     1/4: $aalu_pinmux.v:82$cover$262_EN
+     2/4: $aalu_pinmux.v:81$assert$259_EN
+     3/4: $aalu_pinmux.v:80$assert$252_EN
+     4/4: $aalu_pinmux.v:79$assert$248_EN
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:44$proc$227'.
+     1/4: $aalu_pinmux.v:51$assert$243_EN
+     2/4: $aalu_pinmux.v:49$assert$241_EN
+     3/4: $aalu_pinmux.v:48$assert$239_EN
+     4/4: $aalu_pinmux.v:46$assert$235_EN
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:31$proc$218'.
+     1/4: $1\i[31:0]
+     2/4: $1\gpio_oe[31:0]
+     3/4: $1\gpio_out[31:0]
+     4/4: $1\contention[31:0]
+Creating decoders for process `\aalu_pinmux.$aalu_pinmux.v:12$proc$217'.
+     1/2: $0\sync2[31:0]
+     2/2: $0\sync1[31:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\aalu_pinmux.\mapped_oe[0]' from process `\aalu_pinmux.$aalu_pinmux.v:28$proc$334'.
+No latch inferred for signal `\aalu_pinmux.\mapped_out[0]' from process `\aalu_pinmux.$aalu_pinmux.v:27$proc$330'.
+No latch inferred for signal `\aalu_pinmux.\gpio_out' from process `\aalu_pinmux.$aalu_pinmux.v:31$proc$218'.
+No latch inferred for signal `\aalu_pinmux.\gpio_oe' from process `\aalu_pinmux.$aalu_pinmux.v:31$proc$218'.
+No latch inferred for signal `\aalu_pinmux.\contention' from process `\aalu_pinmux.$aalu_pinmux.v:31$proc$218'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\aalu_pinmux.\f_history' using process `\aalu_pinmux.$aalu_pinmux.v:44$proc$227'.
+  created $dff cell `$procdff$387' with positive edge clock.
+Creating register for signal `\aalu_pinmux.$past$aalu_pinmux.v:46$213$0' using process `\aalu_pinmux.$aalu_pinmux.v:44$proc$227'.
+  created $dff cell `$procdff$388' with positive edge clock.
+Creating register for signal `\aalu_pinmux.$past$aalu_pinmux.v:47$214$0' using process `\aalu_pinmux.$aalu_pinmux.v:44$proc$227'.
+  created $dff cell `$procdff$389' with positive edge clock.
+Creating register for signal `\aalu_pinmux.$past$aalu_pinmux.v:48$215$0' using process `\aalu_pinmux.$aalu_pinmux.v:44$proc$227'.
+  created $dff cell `$procdff$390' with positive edge clock.
+Creating register for signal `\aalu_pinmux.$past$aalu_pinmux.v:48$215$1' using process `\aalu_pinmux.$aalu_pinmux.v:44$proc$227'.
+  created $dff cell `$procdff$391' with positive edge clock.
+Creating register for signal `\aalu_pinmux.$past$aalu_pinmux.v:49$216$0' using process `\aalu_pinmux.$aalu_pinmux.v:44$proc$227'.
+  created $dff cell `$procdff$392' with positive edge clock.
+Creating register for signal `\aalu_pinmux.$past$aalu_pinmux.v:49$216$1' using process `\aalu_pinmux.$aalu_pinmux.v:44$proc$227'.
+  created $dff cell `$procdff$393' with positive edge clock.
+Creating register for signal `\aalu_pinmux.\sync1' using process `\aalu_pinmux.$aalu_pinmux.v:12$proc$217'.
+  created $dff cell `$procdff$394' with positive edge clock.
+Creating register for signal `\aalu_pinmux.\sync2' using process `\aalu_pinmux.$aalu_pinmux.v:12$proc$217'.
+  created $dff cell `$procdff$395' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:43$proc$338'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:28$proc$334'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:27$proc$330'.
+Found and cleaned up 2 empty switches in `\aalu_pinmux.$aalu_pinmux.v:72$proc$318'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:72$proc$318'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:63$proc$314'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:63$proc$309'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:63$proc$304'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:63$proc$299'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:63$proc$294'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:63$proc$289'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:63$proc$284'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:63$proc$279'.
+Found and cleaned up 2 empty switches in `\aalu_pinmux.$aalu_pinmux.v:78$proc$246'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:78$proc$246'.
+Found and cleaned up 4 empty switches in `\aalu_pinmux.$aalu_pinmux.v:44$proc$227'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:44$proc$227'.
+Found and cleaned up 1 empty switch in `\aalu_pinmux.$aalu_pinmux.v:31$proc$218'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:31$proc$218'.
+Found and cleaned up 1 empty switch in `\aalu_pinmux.$aalu_pinmux.v:12$proc$217'.
+Removing empty process `aalu_pinmux.$aalu_pinmux.v:12$proc$217'.
+Cleaned up 10 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+<suppressed ~30 debug messages>
+
+3.3. Executing FUTURE pass.
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.5. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_pinmux...
+Found and reported 0 problems.
+
+3.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+Removed 6 unused cells and 89 unused wires.
+<suppressed ~8 debug messages>
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 109 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Computing hashes of 105 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_pinmux..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~32 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_pinmux.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 105 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Computing hashes of 102 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+3.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+Removed 0 unused cells and 7 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_pinmux..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+3.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_pinmux.
+Performed a total of 0 changes.
+
+3.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 102 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.7.14. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 6) from port B of cell aalu_pinmux.$aalu_pinmux.v:22$sub$267 ($sub).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:25$or$270 ($or).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$aalu_pinmux.v:25$or$270 ($or).
+Removed top 24 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:25$or$270 ($or).
+Removed top 28 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:59$lt$272 ($lt).
+Removed top 31 bits (of 32) from port A of cell aalu_pinmux.$aalu_pinmux.v:60$add$276 ($add).
+Removed top 28 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:60$add$276 ($add).
+Removed top 27 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:60$shiftx$277 ($shiftx).
+Removed top 31 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:62$add$278 ($add).
+Removed top 27 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:62$add$278 ($add).
+Removed top 31 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:62$add$283 ($add).
+Removed top 27 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:62$add$283 ($add).
+Removed top 30 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:62$add$288 ($add).
+Removed top 27 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:62$add$288 ($add).
+Removed top 30 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:62$add$293 ($add).
+Removed top 27 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:62$add$293 ($add).
+Removed top 29 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:62$add$298 ($add).
+Removed top 27 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:62$add$298 ($add).
+Removed top 29 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:62$add$303 ($add).
+Removed top 27 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:62$add$303 ($add).
+Removed top 29 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:62$add$308 ($add).
+Removed top 27 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:62$add$308 ($add).
+Removed top 29 bits (of 32) from port B of cell aalu_pinmux.$aalu_pinmux.v:62$add$313 ($add).
+Removed top 27 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:62$add$313 ($add).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$aalu_pinmux.v:27$shl$331 ($shl).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$aalu_pinmux.v:27$shr$332 ($shr).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$aalu_pinmux.v:28$shl$335 ($shl).
+Removed top 24 bits (of 32) from port A of cell aalu_pinmux.$aalu_pinmux.v:28$shr$336 ($shr).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:25$shr$268 ($shr).
+Removed top 24 bits (of 32) from port Y of cell aalu_pinmux.$aalu_pinmux.v:25$shl$269 ($shl).
+Removed top 28 bits (of 32) from wire aalu_pinmux.$aalu_pinmux.v:59$add$273_Y.
+Removed top 24 bits (of 32) from wire aalu_pinmux.$aalu_pinmux.v:25$shl$269_Y.
+Removed top 24 bits (of 32) from wire aalu_pinmux.$aalu_pinmux.v:25$shr$268_Y.
+
+3.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+Removed 0 unused cells and 11 unused wires.
+<suppressed ~1 debug messages>
+
+3.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.11. Executing OPT pass (performing simple optimizations).
+
+3.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_pinmux.
+
+3.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_pinmux'.
+Computing hashes of 102 cells of `\aalu_pinmux'.
+Finding duplicate cells in `\aalu_pinmux'.
+Removed a total of 0 cells.
+
+3.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_pinmux..
+
+3.11.4. Finished fast OPT passes.
+
+3.12. Executing SORT pass.
+
+3.13. Printing statistics.
+
+=== aalu_pinmux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       97 wires
+      840 wire bits
+       34 public wires
+      481 public wire bits
+       11 ports
+      191 port bits
+      102 cells
+        9   $add
+        1   $and
+        1   $anyconst
+       18   $check
+        9   $dff
+       12   $eq
+        6   $logic_and
+        5   $logic_not
+        1   $lt
+       15   $mux
+        1   $not
+        3   $or
+       13   $shiftx
+        3   $shl
+        3   $shr
+        2   $sub
+
+3.14. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_pinmux...
+Found and reported 0 problems.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_pinmux'. Setting top module to aalu_pinmux.
+
+4.1. Analyzing design hierarchy..
+Top module:  \aalu_pinmux
+
+4.2. Analyzing design hierarchy..
+Top module:  \aalu_pinmux
+Removed 0 unused modules.
+Module aalu_pinmux directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5. Executing jny backend.
+
+6. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 32c90605b4
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 3% 6x opt_expr (0 sec), 3% 5x opt_clean (0 sec), ...

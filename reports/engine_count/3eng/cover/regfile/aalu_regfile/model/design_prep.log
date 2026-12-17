@@ -1,0 +1,305 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module aalu_regfile.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing ASYNC2SYNC pass.
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_regfile..
+Removed 1843 unused cells and 1843 unused wires.
+<suppressed ~1844 debug messages>
+
+7. Executing FORMALFF pass.
+Setting unused undefined initial value of aalu_regfile.$procdff$19513 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19514 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19517 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19518 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19521 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19522 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19525 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19526 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19529 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19530 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19533 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19534 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19537 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19538 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19541 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19542 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19545 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19546 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19549 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19550 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19553 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19554 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19557 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19558 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19561 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19562 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19565 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19566 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19569 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19570 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19573 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19574 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19577 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19578 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19581 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19582 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19585 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19586 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19589 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19590 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19593 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19594 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19597 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19598 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19601 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19602 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19605 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19606 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19609 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19610 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19613 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19614 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19617 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19618 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19621 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19622 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19625 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19626 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19629 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19630 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19633 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19634 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19637 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19638 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19641 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19642 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19645 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19646 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19649 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19650 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19653 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19654 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19657 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19658 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19661 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19662 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19665 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19666 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19669 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19670 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19673 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19674 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19677 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19678 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19681 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19682 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19685 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19686 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19689 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19690 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19693 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19694 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19697 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19698 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19701 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19702 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19705 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19706 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19709 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19710 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19713 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19714 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19717 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19718 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19721 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19722 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19725 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19726 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19729 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19730 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19733 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19734 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19737 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19738 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19741 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19742 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19745 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19746 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19749 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19750 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19753 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19754 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19757 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19758 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19761 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19762 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19765 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19766 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19769 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19770 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19773 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19774 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19777 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19778 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19781 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19782 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19785 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19786 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19789 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19790 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19793 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19794 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19797 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19798 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19801 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19802 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19805 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19806 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19809 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19810 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19813 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19814 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19817 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19818 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19821 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19822 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19825 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19826 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19829 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19830 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19833 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19834 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19837 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19838 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19841 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19842 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19845 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19846 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19849 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19850 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19853 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19854 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19857 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19858 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19861 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19862 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19865 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19866 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19869 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19870 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19873 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19874 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19877 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19878 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19881 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19882 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19885 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19886 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19889 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19890 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19893 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19894 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19897 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19898 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19901 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19902 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19905 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19906 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19909 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19910 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19913 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19914 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19917 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19918 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19921 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19922 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19925 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19926 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19929 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19930 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19933 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19934 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19937 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19938 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19941 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19942 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19945 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19946 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19949 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19950 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19953 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19954 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19957 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19958 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19961 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19962 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19965 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$19966 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$20083 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_regfile.$procdff$20084 ($dff) from 1'x to 1'0
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_regfile..
+Removed 3356 unused cells and 3356 unused wires.
+<suppressed ~3358 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_regfile...
+Found and reported 0 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_regfile.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_regfile'.
+Computing hashes of 1168 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+Computing hashes of 1152 cells of `\aalu_regfile'.
+Finding duplicate cells in `\aalu_regfile'.
+<suppressed ~48 debug messages>
+Removed a total of 16 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_regfile..
+Removed 0 unused cells and 16 unused wires.
+<suppressed ~1 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_regfile..
+Removed 0 unused cells and 153 unused wires.
+<suppressed ~1 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+End of script. Logfile hash: 69426720a7
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 5% 4x opt_clean (0 sec), 5% 3x chformal (0 sec), ...

@@ -1,0 +1,15 @@
+[options]
+mode cover
+depth 24
+timeout 600
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -formal -sv aalu_pinmux.v
+chparam -set NUM_ENGINES 3 aalu_pinmux
+prep -top aalu_pinmux
+
+[files]
+aalu_pinmux.v

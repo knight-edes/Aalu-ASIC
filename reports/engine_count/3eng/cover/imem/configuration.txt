@@ -1,0 +1,7 @@
+Mode: cover
+NUM_ENGINES: 3
+Module: imem
+Backend: smtbmc
+Engine: smtbmc boolector
+Depth: 24
+Timeout: 600 seconds

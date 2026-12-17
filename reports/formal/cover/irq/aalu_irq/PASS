@@ -1,4 +1,4 @@
-Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+Elapsed clock time [H:MM:SS (secs)]: 0:00:03 (3)
 Elapsed process time unvailable on Windows
 engine_0 (smtbmc boolector) returned pass
 cover trace: engine_0\trace0.vcd

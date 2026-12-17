@@ -8,17 +8,17 @@ module testbench(input clock, output reg genclock);
 `endif
   reg genclock = 1;
   reg [31:0] cycle = 0;
-  reg [11:0] PI_fetch_addr;
   reg [0:0] PI_wr_en;
-  reg [15:0] PI_wr_data;
-  wire [0:0] PI_clk = clock;
   reg [5:0] PI_wr_addr;
+  wire [0:0] PI_clk = clock;
+  reg [15:0] PI_wr_data;
+  reg [11:0] PI_fetch_addr;
   aalu_imem UUT (
-    .fetch_addr(PI_fetch_addr),
     .wr_en(PI_wr_en),
-    .wr_data(PI_wr_data),
+    .wr_addr(PI_wr_addr),
     .clk(PI_clk),
-    .wr_addr(PI_wr_addr)
+    .wr_data(PI_wr_data),
+    .fetch_addr(PI_fetch_addr)
   );
 `ifndef VERILATOR
   initial begin
@@ -51,26 +51,26 @@ module testbench(input clock, output reg genclock);
     UUT.mem[6'b011110] = 16'b0000000000000000;
 
     // state 0
-    PI_fetch_addr = 12'b000000000000;
     PI_wr_en = 1'b1;
-    PI_wr_data = 16'b0000000000000000;
     PI_wr_addr = 6'b011111;
+    PI_wr_data = 16'b0000000000000000;
+    PI_fetch_addr = 12'b000000000000;
   end
   always @(posedge clock) begin
     // state 1
     if (cycle == 0) begin
-      PI_fetch_addr <= 12'b011110011111;
       PI_wr_en <= 1'b1;
-      PI_wr_data <= 16'b0000000000000000;
       PI_wr_addr <= 6'b011111;
+      PI_wr_data <= 16'b0000000000000000;
+      PI_fetch_addr <= 12'b011110011111;
     end
 
     // state 2
     if (cycle == 1) begin
-      PI_fetch_addr <= 12'b000000000000;
       PI_wr_en <= 1'b0;
-      PI_wr_data <= 16'b0000000000000000;
       PI_wr_addr <= 6'b000000;
+      PI_wr_data <= 16'b0000000000000000;
+      PI_fetch_addr <= 12'b000000000000;
     end
 
     genclock <= cycle < 2;

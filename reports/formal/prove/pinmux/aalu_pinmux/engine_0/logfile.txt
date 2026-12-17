@@ -31,22 +31,22 @@ Proved output 24 in frame 1.
 2 : 0 4 38 ~22                                                           3    70      0.18 sec  T/O =  0  PRV = 22
 Proved output 0 in frame 2.
 3 : 0 2 2 49 ~58                                                         3    95      0.21 sec  T/O =  0  PRV = 23
-3 : 0 2 2 113 ~58                                                        3   151      0.23 sec  T/O =  0  PRV = 23
-3 : 0 2 2 163 ~58                                                        3   166      0.24 sec  T/O =  0  PRV = 23
-3 : 0 2 2 193 ~58                                                        3   167      0.25 sec  T/O =  0  PRV = 23
+3 : 0 2 2 113 ~58                                                        3   151      0.25 sec  T/O =  0  PRV = 23
+3 : 0 2 2 163 ~58                                                        3   166      0.26 sec  T/O =  0  PRV = 23
+3 : 0 2 2 193 ~58                                                        3   167      0.27 sec  T/O =  0  PRV = 23
 Proved output 1 in frame 3.
 Proved output 2 in frame 3.
-4 : 0 2 2 0 0 ~251                                                       0   167      0.25 sec  T/O =  0  PRV = 25
+4 : 0 2 2 0 0 ~251                                                       0   167      0.28 sec  T/O =  0  PRV = 25
 Block =   30  Oblig =   483  Clause =   257  Call =  1528 (sat=56.9%)  Cex =   0  Start =   3
-SAT solving =     0.09 sec ( 35.55 %)
-unsat     =     0.05 sec ( 19.92 %)
-sat       =     0.04 sec ( 15.62 %)
-Generalize  =     0.10 sec ( 39.06 %)
-Push clause =     0.00 sec (  0.78 %)
-Ternary sim =     0.00 sec (  0.00 %)
+SAT solving =     0.13 sec ( 45.04 %)
+unsat     =     0.06 sec ( 19.86 %)
+sat       =     0.07 sec ( 25.18 %)
+Generalize  =     0.14 sec ( 49.29 %)
+Push clause =     0.00 sec (  0.35 %)
+Ternary sim =     0.01 sec (  3.90 %)
 Containment =     0.00 sec (  0.00 %)
-CNF compute =     0.01 sec (  4.30 %)
+CNF compute =     0.00 sec (  0.71 %)
 Refinement  =     0.00 sec (  0.00 %)
-TOTAL       =     0.26 sec (100.00 %)
-Property proved.  Time =     0.27 sec
+TOTAL       =     0.28 sec (100.00 %)
+Property proved.  Time =     0.28 sec
 Counter-example is not available.

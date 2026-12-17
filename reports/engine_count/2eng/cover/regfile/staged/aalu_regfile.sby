@@ -1,0 +1,15 @@
+[options]
+mode cover
+depth 24
+timeout 600
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -formal -sv aalu_regfile.v
+chparam -set NUM_ENGINES 2 aalu_regfile
+prep -top aalu_regfile
+
+[files]
+aalu_regfile.v

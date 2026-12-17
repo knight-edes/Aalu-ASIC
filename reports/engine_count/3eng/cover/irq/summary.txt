@@ -1,0 +1,1 @@
+aalu_irq: PASS 0 0 (exit 0)

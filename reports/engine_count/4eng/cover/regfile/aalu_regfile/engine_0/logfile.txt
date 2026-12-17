@@ -1,0 +1,135 @@
+##   0:00:00  Solver: boolector
+##   0:00:00  Checking cover reachability in step 0..
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:701.9-701.116 (_witness_.check_aalu_regfile_v_701_cover_6438)
+##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:701.9-701.116 (_witness_.check_aalu_regfile_v_701_cover_5563)
+##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:701.9-701.116 (_witness_.check_aalu_regfile_v_701_cover_4688)
+##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:701.9-701.116 (_witness_.check_aalu_regfile_v_701_cover_3813)
+##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:700.9-700.116 (_witness_.check_aalu_regfile_v_700_cover_6428)
+##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:700.9-700.116 (_witness_.check_aalu_regfile_v_700_cover_5553)
+##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:700.9-700.116 (_witness_.check_aalu_regfile_v_700_cover_4678)
+##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:700.9-700.116 (_witness_.check_aalu_regfile_v_700_cover_3803)
+##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.48-699.70 (_witness_.check_aalu_regfile_v_699_cover_6427)
+##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace8.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace8.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.29-699.46 (_witness_.check_aalu_regfile_v_699_cover_6426)
+##   0:00:00  Writing trace to VCD file: engine_0/trace9.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace9.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace9.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.9-699.27 (_witness_.check_aalu_regfile_v_699_cover_6425)
+##   0:00:01  Writing trace to VCD file: engine_0/trace10.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace10.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace10.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.48-699.70 (_witness_.check_aalu_regfile_v_699_cover_5552)
+##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace11.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace11.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.29-699.46 (_witness_.check_aalu_regfile_v_699_cover_5551)
+##   0:00:01  Writing trace to VCD file: engine_0/trace12.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace12.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace12.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.9-699.27 (_witness_.check_aalu_regfile_v_699_cover_5550)
+##   0:00:01  Writing trace to VCD file: engine_0/trace13.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace13.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace13.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.48-699.70 (_witness_.check_aalu_regfile_v_699_cover_4677)
+##   0:00:01  Writing trace to VCD file: engine_0/trace14.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace14.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace14.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.29-699.46 (_witness_.check_aalu_regfile_v_699_cover_4676)
+##   0:00:01  Writing trace to VCD file: engine_0/trace15.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace15_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace15.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace15.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.9-699.27 (_witness_.check_aalu_regfile_v_699_cover_4675)
+##   0:00:01  Writing trace to VCD file: engine_0/trace16.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace16_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace16.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace16.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.48-699.70 (_witness_.check_aalu_regfile_v_699_cover_3802)
+##   0:00:01  Writing trace to VCD file: engine_0/trace17.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace17_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace17.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace17.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.29-699.46 (_witness_.check_aalu_regfile_v_699_cover_3801)
+##   0:00:01  Writing trace to VCD file: engine_0/trace18.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace18_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace18.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace18.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.9-699.27 (_witness_.check_aalu_regfile_v_699_cover_3800)
+##   0:00:01  Writing trace to VCD file: engine_0/trace19.vcd
+##   0:00:01  Writing trace to Verilog testbench: engine_0/trace19_tb.v
+##   0:00:01  Writing trace to constraints file: engine_0/trace19.smtc
+##   0:00:01  Writing trace to Yosys witness file: engine_0/trace19.yw
+##   0:00:01  Checking cover reachability in step 1..
+##   0:00:02  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:379.5-379.58 (_witness_.check_aalu_regfile_v_379_cover_3024)
+##   0:00:02  Writing trace to VCD file: engine_0/trace20.vcd
+##   0:00:02  Writing trace to Verilog testbench: engine_0/trace20_tb.v
+##   0:00:02  Writing trace to constraints file: engine_0/trace20.smtc
+##   0:00:02  Writing trace to Yosys witness file: engine_0/trace20.yw
+##   0:00:02  Checking cover reachability in step 1..
+##   0:00:02  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:378.5-378.42 (_witness_.check_aalu_regfile_v_378_cover_3021)
+##   0:00:02  Writing trace to VCD file: engine_0/trace21.vcd
+##   0:00:02  Writing trace to Verilog testbench: engine_0/trace21_tb.v
+##   0:00:02  Writing trace to constraints file: engine_0/trace21.smtc
+##   0:00:02  Writing trace to Yosys witness file: engine_0/trace21.yw
+##   0:00:02  Status: passed

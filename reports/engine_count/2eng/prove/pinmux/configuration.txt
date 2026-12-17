@@ -1,0 +1,7 @@
+Mode: prove
+NUM_ENGINES: 2
+Module: pinmux
+Backend: pdr
+Engine: abc pdr
+Depth: 24
+Timeout: 600 seconds

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-18T03:17:06" hostname="MSI" package="aalu_pinmux" id="0" name="default" tests="1" errors="0" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="default" time="0">
+</testcase>
+<system-out>SBY  3:17:04 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux'.
+SBY  3:17:04 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\staged\aalu_pinmux.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux\src\aalu_pinmux.v'.
+SBY  3:17:04 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: abc pdr
+SBY  3:17:04 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  3:17:05 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] base: finished (returncode=0)
+SBY  3:17:05 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  3:17:05 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] prep: finished (returncode=0)
+SBY  3:17:05 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux\model&amp; yosys -ql design_aiger.log design_aiger.ys&quot;
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [0] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [1] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [2] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [3] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [4] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [5] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [6] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [7] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [8] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [9] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [10] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [11] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [12] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [13] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [14] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [15] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [16] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [17] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [18] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\win_base [19] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [0] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [1] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [2] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [3] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [4] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [5] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [6] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [7] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [8] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [9] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [10] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [11] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [12] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [13] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [14] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [15] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [16] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [17] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [18] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [19] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [20] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [21] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [22] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [23] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [24] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [25] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [26] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [27] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [28] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [29] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [30] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_out [31] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [0] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [1] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [2] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [3] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [4] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [5] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [6] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [7] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [8] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [9] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [10] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [11] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [12] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [13] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [14] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [15] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [16] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [17] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [18] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [19] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [20] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [21] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [22] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [23] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [24] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [25] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [26] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [27] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [28] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [29] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [30] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating undriven bit aalu_pinmux.\engine_oe [31] like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: Warning: Treating a total of 84 undriven bits in aalu_pinmux like $anyseq.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] aig: finished (returncode=0)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux&amp; yosys-abc -c &quot;read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw&quot;&quot;
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: ======== ABC command line &quot;read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw&quot;
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Cannot open file &quot;abc.rc&quot;.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Cannot open file &quot;..\abc.rc&quot;.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Cannot open file &quot;..\..\abc.rc&quot;.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Warning: The last output is interpreted as a constraint.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 959. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: 1 : 0 43                                                                1    50      0.07 sec  T/O =  0  PRV =  0
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 3 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 4 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 5 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 6 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 7 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 8 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 9 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 10 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 11 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 12 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 13 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 14 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 15 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 16 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 17 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 18 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 19 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 20 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 21 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 22 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 23 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 24 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 25 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 26 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 27 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 28 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 29 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 30 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 31 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 32 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 33 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 34 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 35 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 36 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 37 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 38 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 39 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 40 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 41 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 42 in frame 1.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: 2 : 0 4 38 ~40                                                           3    90      0.20 sec  T/O =  0  PRV = 40
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 0 in frame 2.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: 3 : 0 2 2 49 ~76                                                         3   115      0.21 sec  T/O =  0  PRV = 41
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: 3 : 0 2 2 113 ~76                                                        3   171      0.23 sec  T/O =  0  PRV = 41
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: 3 : 0 2 2 163 ~76                                                        3   186      0.23 sec  T/O =  0  PRV = 41
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: 3 : 0 2 2 193 ~76                                                        3   187      0.24 sec  T/O =  0  PRV = 41
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 1 in frame 3.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Proved output 2 in frame 3.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: 4 : 0 2 2 0 0 ~269                                                       0   187      0.24 sec  T/O =  0  PRV = 43
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Block =   48  Oblig =   501  Clause =   275  Call =  1622 (sat=54.9%)  Cex =   0  Start =   3
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: SAT solving =     0.10 sec ( 42.04 %)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: unsat     =     0.07 sec ( 27.35 %)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: sat       =     0.04 sec ( 14.69 %)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Generalize  =     0.11 sec ( 44.49 %)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Push clause =     0.00 sec (  0.00 %)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Ternary sim =     0.01 sec (  2.45 %)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Containment =     0.00 sec (  0.00 %)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: CNF compute =     0.00 sec (  0.00 %)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: TOTAL       =     0.24 sec (100.00 %)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Property proved.  Time =     0.25 sec
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Counter-example is not available.
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: finished (returncode=0)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] engine_0: Status returned by engine: PASS
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] summary: Elapsed process time unvailable on Windows
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] summary: engine_0 (abc pdr) returned PASS
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] summary: engine_0 did not produce any traces
+SBY  3:17:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\prove\pinmux\aalu_pinmux] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

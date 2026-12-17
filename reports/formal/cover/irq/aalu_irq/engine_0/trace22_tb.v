@@ -9,18 +9,18 @@ module testbench(input clock, output reg genclock);
   reg genclock = 1;
   reg [31:0] cycle = 0;
   reg [15:0] PI_engine_clr;
-  reg [7:0] PI_host_set;
-  wire [0:0] PI_clk = clock;
   reg [0:0] PI_rst;
-  reg [7:0] PI_host_clr;
   reg [15:0] PI_engine_set;
+  wire [0:0] PI_clk = clock;
+  reg [7:0] PI_host_set;
+  reg [7:0] PI_host_clr;
   aalu_irq UUT (
     .engine_clr(PI_engine_clr),
-    .host_set(PI_host_set),
-    .clk(PI_clk),
     .rst(PI_rst),
-    .host_clr(PI_host_clr),
-    .engine_set(PI_engine_set)
+    .engine_set(PI_engine_set),
+    .clk(PI_clk),
+    .host_set(PI_host_set),
+    .host_clr(PI_host_clr)
   );
 `ifndef VERILATOR
   initial begin
@@ -93,28 +93,28 @@ module testbench(input clock, output reg genclock);
 
     // state 0
     PI_engine_clr = 16'b1000000000000000;
-    PI_host_set = 8'b00000000;
     PI_rst = 1'b0;
-    PI_host_clr = 8'b01111111;
     PI_engine_set = 16'b1111111000000000;
+    PI_host_set = 8'b00000000;
+    PI_host_clr = 8'b01111111;
   end
   always @(posedge clock) begin
     // state 1
     if (cycle == 0) begin
       PI_engine_clr <= 16'b0000000000000000;
-      PI_host_set <= 8'b00000000;
       PI_rst <= 1'b0;
-      PI_host_clr <= 8'b00000000;
       PI_engine_set <= 16'b0000000000000000;
+      PI_host_set <= 8'b00000000;
+      PI_host_clr <= 8'b00000000;
     end
 
     // state 2
     if (cycle == 1) begin
       PI_engine_clr <= 16'b0000000000000000;
-      PI_host_set <= 8'b00000000;
       PI_rst <= 1'b0;
-      PI_host_clr <= 8'b00000000;
       PI_engine_set <= 16'b0000000000000000;
+      PI_host_set <= 8'b00000000;
+      PI_host_clr <= 8'b00000000;
     end
 
     genclock <= cycle < 2;

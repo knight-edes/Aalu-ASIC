@@ -1,0 +1,24 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+Elapsed process time unvailable on Windows
+engine_0 (smtbmc boolector) returned pass
+cover trace: engine_0\trace0.vcd
+cover trace: engine_0\trace0.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_701_cover_3279 at aalu_regfile.v:701.9-701.116 step 1
+cover trace: engine_0\trace1.vcd
+cover trace: engine_0\trace1.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_700_cover_3269 at aalu_regfile.v:700.9-700.116 step 1
+cover trace: engine_0\trace2.vcd
+cover trace: engine_0\trace2.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_3268 at aalu_regfile.v:699.48-699.70 step 1
+cover trace: engine_0\trace3.vcd
+cover trace: engine_0\trace3.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_3267 at aalu_regfile.v:699.29-699.46 step 1
+cover trace: engine_0\trace4.vcd
+cover trace: engine_0\trace4.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_3266 at aalu_regfile.v:699.9-699.27 step 1
+cover trace: engine_0\trace5.vcd
+cover trace: engine_0\trace5.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_379_cover_2499 at aalu_regfile.v:379.5-379.58 step 1
+cover trace: engine_0\trace6.vcd
+cover trace: engine_0\trace6.yw
+  reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_378_cover_2496 at aalu_regfile.v:378.5-378.42 step 1

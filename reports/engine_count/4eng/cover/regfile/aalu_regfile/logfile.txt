@@ -1,0 +1,163 @@
+SBY  3:09:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile'.
+SBY  3:09:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\staged\aalu_regfile.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile\src\aalu_regfile.v'.
+SBY  3:09:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: smtbmc boolector
+SBY  3:09:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] base: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY  3:09:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] base: finished (returncode=0)
+SBY  3:09:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] prep: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile/model& yosys -ql design_prep.log design_prep.ys"
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] prep: finished (returncode=0)
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] smt2: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile/model& yosys -ql design_smt2.log design_smt2.ys"
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] smt2: finished (returncode=0)
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile& yosys-smtbmc -s boolector --presat --unroll -c --noprogress -t 24  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Solver: boolector
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:701.9-701.116 (_witness_.check_aalu_regfile_v_701_cover_6438)
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:701.9-701.116 (_witness_.check_aalu_regfile_v_701_cover_5563)
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:701.9-701.116 (_witness_.check_aalu_regfile_v_701_cover_4688)
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:701.9-701.116 (_witness_.check_aalu_regfile_v_701_cover_3813)
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:700.9-700.116 (_witness_.check_aalu_regfile_v_700_cover_6428)
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:700.9-700.116 (_witness_.check_aalu_regfile_v_700_cover_5553)
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:700.9-700.116 (_witness_.check_aalu_regfile_v_700_cover_4678)
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY  3:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:700.9-700.116 (_witness_.check_aalu_regfile_v_700_cover_3803)
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.48-699.70 (_witness_.check_aalu_regfile_v_699_cover_6427)
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace8.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.29-699.46 (_witness_.check_aalu_regfile_v_699_cover_6426)
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace9.vcd
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace9.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.9-699.27 (_witness_.check_aalu_regfile_v_699_cover_6425)
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace10.vcd
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace10.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.48-699.70 (_witness_.check_aalu_regfile_v_699_cover_5552)
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace11.vcd
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace11.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.29-699.46 (_witness_.check_aalu_regfile_v_699_cover_5551)
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace12.vcd
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace12.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace12.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.9-699.27 (_witness_.check_aalu_regfile_v_699_cover_5550)
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace13.vcd
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace13.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace13.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.48-699.70 (_witness_.check_aalu_regfile_v_699_cover_4677)
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace14.vcd
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace14.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace14.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.29-699.46 (_witness_.check_aalu_regfile_v_699_cover_4676)
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace15.vcd
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace15_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace15.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace15.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.9-699.27 (_witness_.check_aalu_regfile_v_699_cover_4675)
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace16.vcd
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace16_tb.v
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace16.smtc
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace16.yw
+SBY  3:09:43 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.48-699.70 (_witness_.check_aalu_regfile_v_699_cover_3802)
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace17.vcd
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace17_tb.v
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace17.smtc
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace17.yw
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.29-699.46 (_witness_.check_aalu_regfile_v_699_cover_3801)
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace18.vcd
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace18_tb.v
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace18.smtc
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace18.yw
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:699.9-699.27 (_witness_.check_aalu_regfile_v_699_cover_3800)
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace19.vcd
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace19_tb.v
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace19.smtc
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace19.yw
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:01  Checking cover reachability in step 1..
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:379.5-379.58 (_witness_.check_aalu_regfile_v_379_cover_3024)
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace20.vcd
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace20_tb.v
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace20.smtc
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace20.yw
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Checking cover reachability in step 1..
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Reached cover statement in step 1 at aalu_regfile: aalu_regfile.v:378.5-378.42 (_witness_.check_aalu_regfile_v_378_cover_3021)
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace21.vcd
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace21_tb.v
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace21.smtc
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace21.yw
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: ##   0:00:02  Status: passed
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: finished (returncode=0)
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] engine_0: Status returned by engine: pass
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:04 (4)
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary: Elapsed process time unvailable on Windows
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary: engine_0 (smtbmc boolector) returned pass
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile\engine_0\trace0.vcd
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary:   reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_701_cover_6438 at aalu_regfile.v:701.9-701.116 step 1
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile\engine_0\trace1.vcd
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary:   reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_701_cover_5563 at aalu_regfile.v:701.9-701.116 step 1
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile\engine_0\trace10.vcd
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary:   reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_6425 at aalu_regfile.v:699.9-699.27 step 1
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile\engine_0\trace11.vcd
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary:   reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_5552 at aalu_regfile.v:699.48-699.70 step 1
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile\engine_0\trace12.vcd
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary:   reached cover statement aalu_regfile._witness_.check_aalu_regfile_v_699_cover_5551 at aalu_regfile.v:699.29-699.46 step 1
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary: and 17 further traces
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] summary: see C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile/PASS for a complete summary
+SBY  3:09:44 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\cover\regfile\aalu_regfile] DONE (PASS, rc=0)

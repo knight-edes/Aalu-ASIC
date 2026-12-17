@@ -1,0 +1,289 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: aalu_imem.v
+Parsing formal SystemVerilog input from `aalu_imem.v' to AST representation.
+Generating RTLIL representation for module `\aalu_imem'.
+Successfully finished Verilog frontend.
+Parameter \NUM_ENGINES = 1
+
+2. Executing AST frontend in derive mode using pre-parsed AST for module `\aalu_imem'.
+Parameter \NUM_ENGINES = 1
+Generating RTLIL representation for module `$paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000001'.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \aalu_imem
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \aalu_imem
+Removed 0 unused modules.
+Module aalu_imem directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $aalu_imem.v:13$proc$59 in module aalu_imem.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 6 redundant assignments.
+Promoted 10 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\aalu_imem.$aalu_imem.v:23$proc$98'.
+  Set init value: \f_written = 1'0
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~4 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\aalu_imem.$aalu_imem.v:23$proc$98'.
+Creating decoders for process `\aalu_imem.$aalu_imem.v:38$proc$87'.
+     1/1: $aalu_imem.v:41$assert$93_EN
+Creating decoders for process `\aalu_imem.$aalu_imem.v:25$proc$67'.
+     1/3: $aalu_imem.v:30$assert$70_EN
+     2/3: $0\f_data[15:0]
+     3/3: $0\f_written[0:0]
+Creating decoders for process `\aalu_imem.$aalu_imem.v:13$proc$59'.
+     1/3: $1$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$65
+     2/3: $1$memwr$\mem$aalu_imem.v:14$58_DATA[15:0]$64
+     3/3: $1$memwr$\mem$aalu_imem.v:14$58_ADDR[5:0]$63
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\aalu_imem.\f_written' using process `\aalu_imem.$aalu_imem.v:25$proc$67'.
+  created $dff cell `$procdff$116' with positive edge clock.
+Creating register for signal `\aalu_imem.\f_data' using process `\aalu_imem.$aalu_imem.v:25$proc$67'.
+  created $dff cell `$procdff$117' with positive edge clock.
+Creating register for signal `\aalu_imem.$memwr$\mem$aalu_imem.v:14$58_ADDR' using process `\aalu_imem.$aalu_imem.v:13$proc$59'.
+  created $dff cell `$procdff$118' with positive edge clock.
+Creating register for signal `\aalu_imem.$memwr$\mem$aalu_imem.v:14$58_DATA' using process `\aalu_imem.$aalu_imem.v:13$proc$59'.
+  created $dff cell `$procdff$119' with positive edge clock.
+Creating register for signal `\aalu_imem.$memwr$\mem$aalu_imem.v:14$58_EN' using process `\aalu_imem.$aalu_imem.v:13$proc$59'.
+  created $dff cell `$procdff$120' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `aalu_imem.$aalu_imem.v:23$proc$98'.
+Found and cleaned up 1 empty switch in `\aalu_imem.$aalu_imem.v:38$proc$87'.
+Removing empty process `aalu_imem.$aalu_imem.v:38$proc$87'.
+Found and cleaned up 2 empty switches in `\aalu_imem.$aalu_imem.v:25$proc$67'.
+Removing empty process `aalu_imem.$aalu_imem.v:25$proc$67'.
+Found and cleaned up 1 empty switch in `\aalu_imem.$aalu_imem.v:13$proc$59'.
+Removing empty process `aalu_imem.$aalu_imem.v:13$proc$59'.
+Cleaned up 4 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+<suppressed ~1 debug messages>
+
+3.3. Executing FUTURE pass.
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+3.5. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_imem...
+Found and reported 0 problems.
+
+3.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 3 unused cells and 29 unused wires.
+<suppressed ~4 debug messages>
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 40 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Computing hashes of 37 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Computing hashes of 35 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+<suppressed ~15 debug messages>
+Removed a total of 5 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~14 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+    Consolidated identical input bits for $mux cell $procmux$108:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62
+      New ports: A=1'0, B=1'1, Y=$0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0]
+      New connections: $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [15:1] = { $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] $0$memwr$\mem$aalu_imem.v:14$58_EN[15:0]$62 [0] }
+  Optimizing cells in module \aalu_imem.
+Performed a total of 1 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 35 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+<suppressed ~1 debug messages>
+
+3.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~14 debug messages>
+
+3.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+Performed a total of 0 changes.
+
+3.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 34 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+3.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+3.7.14. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.15. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~14 debug messages>
+
+3.7.16. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+Performed a total of 0 changes.
+
+3.7.17. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 34 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+3.7.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+3.7.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+3.7.20. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing WREDUCE pass (reducing word size of cells).
+
+3.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+3.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.11. Executing OPT pass (performing simple optimizations).
+
+3.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+3.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 32 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+3.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+3.11.4. Finished fast OPT passes.
+
+3.12. Executing SORT pass.
+
+3.13. Printing statistics.
+
+=== aalu_imem ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+      155 wire bits
+        9 public wires
+       69 public wire bits
+        6 ports
+       46 port bits
+       32 cells
+        1   $anyconst
+        8   $check
+        2   $dff
+        5   $eq
+        6   $logic_and
+        1   $logic_not
+        1   $mem_v2
+        7   $mux
+        1   $ne
+
+3.14. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_imem...
+Found and reported 0 problems.
+
+4. Executing SETUNDEF pass (replace undef values with defined constants).
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_imem'. Setting top module to aalu_imem.
+
+5.1. Analyzing design hierarchy..
+Top module:  \aalu_imem
+
+5.2. Analyzing design hierarchy..
+Top module:  \aalu_imem
+Removed 0 unused modules.
+Module aalu_imem directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6. Executing jny backend.
+
+7. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: c2d61ade6c
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 3% 7x opt_expr (0 sec), 3% 6x opt_clean (0 sec), ...

@@ -1,0 +1,9 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+Elapsed process time unvailable on Windows
+engine_0 (smtbmc boolector) returned pass
+cover trace: engine_0\trace0.vcd
+cover trace: engine_0\trace0.yw
+  reached cover statement aalu_pinmux._witness_.check_aalu_pinmux_v_75_cover_325 at aalu_pinmux.v:75.9-75.67 step 1
+cover trace: engine_0\trace1.vcd
+cover trace: engine_0\trace1.yw
+  reached cover statement aalu_pinmux._witness_.check_aalu_pinmux_v_82_cover_262 at aalu_pinmux.v:82.5-82.59 step 1

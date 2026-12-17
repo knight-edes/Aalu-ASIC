@@ -1,0 +1,105 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module aalu_irq.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing ASYNC2SYNC pass.
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_irq..
+Removed 144 unused cells and 144 unused wires.
+<suppressed ~145 debug messages>
+
+7. Executing FORMALFF pass.
+Setting unused undefined initial value of aalu_irq.$procdff$1047 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1048 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1049 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1054 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1055 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1056 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1061 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1062 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1063 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1068 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1069 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1070 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1075 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1076 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1077 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1082 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1083 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1084 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1089 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1090 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1091 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1096 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1097 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1098 ($dff) from 1'x to 1'0
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_irq..
+Removed 155 unused cells and 155 unused wires.
+<suppressed ~156 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_irq...
+Found and reported 0 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_irq.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_irq'.
+Computing hashes of 294 cells of `\aalu_irq'.
+Finding duplicate cells in `\aalu_irq'.
+Computing hashes of 279 cells of `\aalu_irq'.
+Finding duplicate cells in `\aalu_irq'.
+Computing hashes of 272 cells of `\aalu_irq'.
+Finding duplicate cells in `\aalu_irq'.
+Computing hashes of 265 cells of `\aalu_irq'.
+Finding duplicate cells in `\aalu_irq'.
+Computing hashes of 258 cells of `\aalu_irq'.
+Finding duplicate cells in `\aalu_irq'.
+<suppressed ~108 debug messages>
+Removed a total of 36 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_irq..
+Removed 0 unused cells and 36 unused wires.
+<suppressed ~1 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_irq..
+Removed 0 unused cells and 8 unused wires.
+<suppressed ~1 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+End of script. Logfile hash: 903aa40ef5
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 5% 4x opt_clean (0 sec), 5% 3x chformal (0 sec), ...

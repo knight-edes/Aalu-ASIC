@@ -1,0 +1,75 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+Elapsed process time unvailable on Windows
+engine_0 (smtbmc boolector) returned pass
+cover trace: engine_0\trace0.vcd
+cover trace: engine_0\trace0.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_42_cover_703 at aalu_irq.v:42.9-42.50 step 2
+cover trace: engine_0\trace1.vcd
+cover trace: engine_0\trace1.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_42_cover_667 at aalu_irq.v:42.9-42.50 step 2
+cover trace: engine_0\trace10.vcd
+cover trace: engine_0\trace10.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_41_cover_628 at aalu_irq.v:41.9-41.75 step 2
+cover trace: engine_0\trace11.vcd
+cover trace: engine_0\trace11.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_41_cover_592 at aalu_irq.v:41.9-41.75 step 2
+cover trace: engine_0\trace12.vcd
+cover trace: engine_0\trace12.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_41_cover_556 at aalu_irq.v:41.9-41.75 step 2
+cover trace: engine_0\trace13.vcd
+cover trace: engine_0\trace13.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_41_cover_520 at aalu_irq.v:41.9-41.75 step 2
+cover trace: engine_0\trace14.vcd
+cover trace: engine_0\trace14.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_41_cover_484 at aalu_irq.v:41.9-41.75 step 2
+cover trace: engine_0\trace15.vcd
+cover trace: engine_0\trace15.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_41_cover_448 at aalu_irq.v:41.9-41.75 step 2
+cover trace: engine_0\trace16.vcd
+cover trace: engine_0\trace16.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_40_cover_698 at aalu_irq.v:40.9-40.59 step 2
+cover trace: engine_0\trace17.vcd
+cover trace: engine_0\trace17.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_40_cover_662 at aalu_irq.v:40.9-40.59 step 2
+cover trace: engine_0\trace18.vcd
+cover trace: engine_0\trace18.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_40_cover_626 at aalu_irq.v:40.9-40.59 step 2
+cover trace: engine_0\trace19.vcd
+cover trace: engine_0\trace19.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_40_cover_590 at aalu_irq.v:40.9-40.59 step 2
+cover trace: engine_0\trace2.vcd
+cover trace: engine_0\trace2.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_42_cover_631 at aalu_irq.v:42.9-42.50 step 2
+cover trace: engine_0\trace20.vcd
+cover trace: engine_0\trace20.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_40_cover_554 at aalu_irq.v:40.9-40.59 step 2
+cover trace: engine_0\trace21.vcd
+cover trace: engine_0\trace21.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_40_cover_518 at aalu_irq.v:40.9-40.59 step 2
+cover trace: engine_0\trace22.vcd
+cover trace: engine_0\trace22.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_40_cover_482 at aalu_irq.v:40.9-40.59 step 2
+cover trace: engine_0\trace23.vcd
+cover trace: engine_0\trace23.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_40_cover_446 at aalu_irq.v:40.9-40.59 step 2
+cover trace: engine_0\trace3.vcd
+cover trace: engine_0\trace3.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_42_cover_595 at aalu_irq.v:42.9-42.50 step 2
+cover trace: engine_0\trace4.vcd
+cover trace: engine_0\trace4.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_42_cover_559 at aalu_irq.v:42.9-42.50 step 2
+cover trace: engine_0\trace5.vcd
+cover trace: engine_0\trace5.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_42_cover_523 at aalu_irq.v:42.9-42.50 step 2
+cover trace: engine_0\trace6.vcd
+cover trace: engine_0\trace6.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_42_cover_487 at aalu_irq.v:42.9-42.50 step 2
+cover trace: engine_0\trace7.vcd
+cover trace: engine_0\trace7.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_42_cover_451 at aalu_irq.v:42.9-42.50 step 2
+cover trace: engine_0\trace8.vcd
+cover trace: engine_0\trace8.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_41_cover_700 at aalu_irq.v:41.9-41.75 step 2
+cover trace: engine_0\trace9.vcd
+cover trace: engine_0\trace9.yw
+  reached cover statement aalu_irq._witness_.check_aalu_irq_v_41_cover_664 at aalu_irq.v:41.9-41.75 step 2
