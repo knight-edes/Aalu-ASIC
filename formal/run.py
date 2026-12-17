@@ -75,15 +75,19 @@ ap.add_argument(
 ap.add_argument(
     "--backend",
     choices=["smtbmc", "pdr"],
-    default="smtbmc",
+    default=None,
 )
 
+ap.add_argument("--engines", type=int, choices=range(1,5), default=2)
 a = ap.parse_args()
 
 
 # --------------------------------------------------
 # Argument validation
 # --------------------------------------------------
+
+if a.backend is None:
+    a.backend = "pdr" if a.mode == "prove" else "smtbmc"
 
 if a.depth < 2:
     ap.error("depth must be >= 2")
@@ -151,6 +155,7 @@ stage.mkdir(exist_ok=True)
 
 config = (
     f"Mode: {a.mode}\n"
+    f"NUM_ENGINES: {a.engines}\n"
     f"Module: {a.module}\n"
     f"Backend: {a.backend}\n"
     f"Engine: {engine}\n"
@@ -266,7 +271,9 @@ for n in selected:
         f"[script]\n"
         f"read_verilog -formal -sv "
         + " ".join(files)
-        + f"\nprep -top {top}\n"
+        + "\n"
+        + (f"chparam -set NUM_ENGINES {a.engines} {top}\n" if n in ("imem", "irq", "pinmux") else "")
+        + f"prep -top {top}\n"
         + ("setundef -anyseq\n" if a.backend == "pdr" else "")
         + "\n[files]\n"
         + "\n".join(files)

@@ -32,13 +32,13 @@ Module aalu_irq directly or indirectly contains formal properties -> setting "ke
 
         +----------Local Count, excluding submodules.
         | 
-      224 wires
-      391 wire bits
-       50 public wires
-      147 public wire bits
+      205 wires
+      359 wire bits
+       67 public wires
+      179 public wire bits
         7 ports
-       90 port bits
-      243 cells
+       58 port bits
+      207 cells
         1   $and
        25   $anyinit
         1   $assume
@@ -46,10 +46,11 @@ Module aalu_irq directly or indirectly contains formal properties -> setting "ke
        26   $ff
        72   $logic_and
        17   $logic_not
-       64   $logic_or
+       16   $logic_or
         2   $mux
         2   $not
-        9   $or
+        5   $or
+       16   $reduce_or
 
 6. Executing SMT2 backend.
 
@@ -58,6 +59,6 @@ Module aalu_irq directly or indirectly contains formal properties -> setting "ke
 6.2. Executing DEMUXMAP pass.
 Creating SMT-LIBv2 representation of module aalu_irq.
 
-End of script. Logfile hash: 564852ef52
+End of script. Logfile hash: 9bcda2ea1a
 Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
 Time spent: 11% 2x write_smt2 (0 sec), 11% 2x read_rtlil (0 sec), ...

@@ -12,297 +12,307 @@
 Parsing formal SystemVerilog input from `aalu_irq.v' to AST representation.
 Generating RTLIL representation for module `\aalu_irq'.
 Successfully finished Verilog frontend.
+Parameter \NUM_ENGINES = 2
 
-2. Executing PREP pass.
+2. Executing AST frontend in derive mode using pre-parsed AST for module `\aalu_irq'.
+Parameter \NUM_ENGINES = 2
+Generating RTLIL representation for module `$paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000010'.
 
-2.1. Executing HIERARCHY pass (managing design hierarchy).
+3. Executing PREP pass.
 
-2.1.1. Analyzing design hierarchy..
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
 Top module:  \aalu_irq
 
-2.1.2. Analyzing design hierarchy..
+3.1.2. Analyzing design hierarchy..
 Top module:  \aalu_irq
 Removed 0 unused modules.
 Module aalu_irq directly or indirectly contains formal properties -> setting "keep" attribute.
 
-2.2. Executing PROC pass (convert processes to netlists).
+3.2. Executing PROC pass (convert processes to netlists).
 
-2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
 Cleaned up 0 empty switches.
 
-2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
-Marked 3 switch rules as full_case in process $aalu_irq.v:21$proc$358 in module aalu_irq.
-Marked 3 switch rules as full_case in process $aalu_irq.v:21$proc$318 in module aalu_irq.
-Marked 3 switch rules as full_case in process $aalu_irq.v:21$proc$278 in module aalu_irq.
-Marked 3 switch rules as full_case in process $aalu_irq.v:21$proc$238 in module aalu_irq.
-Marked 3 switch rules as full_case in process $aalu_irq.v:21$proc$198 in module aalu_irq.
-Marked 3 switch rules as full_case in process $aalu_irq.v:21$proc$158 in module aalu_irq.
-Marked 3 switch rules as full_case in process $aalu_irq.v:21$proc$118 in module aalu_irq.
-Marked 3 switch rules as full_case in process $aalu_irq.v:21$proc$78 in module aalu_irq.
-Marked 1 switch rules as full_case in process $aalu_irq.v:10$proc$65 in module aalu_irq.
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 3 switch rules as full_case in process $aalu_irq.v:35$proc$679 in module aalu_irq.
+Marked 3 switch rules as full_case in process $aalu_irq.v:35$proc$643 in module aalu_irq.
+Marked 3 switch rules as full_case in process $aalu_irq.v:35$proc$607 in module aalu_irq.
+Marked 3 switch rules as full_case in process $aalu_irq.v:35$proc$571 in module aalu_irq.
+Marked 3 switch rules as full_case in process $aalu_irq.v:35$proc$535 in module aalu_irq.
+Marked 3 switch rules as full_case in process $aalu_irq.v:35$proc$499 in module aalu_irq.
+Marked 3 switch rules as full_case in process $aalu_irq.v:35$proc$463 in module aalu_irq.
+Marked 3 switch rules as full_case in process $aalu_irq.v:35$proc$427 in module aalu_irq.
+Marked 1 switch rules as full_case in process $aalu_irq.v:18$proc$418 in module aalu_irq.
 Removed a total of 0 dead cases.
 
-2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
 Removed 1 redundant assignment.
-Promoted 58 assignments to connections.
+Promoted 61 assignments to connections.
 
-2.2.4. Executing PROC_INIT pass (extract init attributes).
-Found init rule in `\aalu_irq.$aalu_irq.v:15$proc$390'.
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\aalu_irq.$aalu_irq.v:23$proc$711'.
   Set init value: \f_valid = 1'0
 
-2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
 
-2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
 Converted 0 switches.
 <suppressed ~33 debug messages>
 
-2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
-Creating decoders for process `\aalu_irq.$aalu_irq.v:15$proc$390'.
-Creating decoders for process `\aalu_irq.$aalu_irq.v:21$proc$358'.
-     1/7: $aalu_irq.v:28$cover$378_EN
-     2/7: $aalu_irq.v:27$cover$375_EN
-     3/7: $aalu_irq.v:26$cover$373_EN
-     4/7: $aalu_irq.v:25$assert$371_EN
-     5/7: $aalu_irq.v:24$assert$369_EN
-     6/7: $aalu_irq.v:23$assert$368_EN
-     7/7: $aalu_irq.v:22$assert$366_EN
-Creating decoders for process `\aalu_irq.$aalu_irq.v:21$proc$318'.
-     1/7: $aalu_irq.v:28$cover$338_EN
-     2/7: $aalu_irq.v:27$cover$335_EN
-     3/7: $aalu_irq.v:26$cover$333_EN
-     4/7: $aalu_irq.v:25$assert$331_EN
-     5/7: $aalu_irq.v:24$assert$329_EN
-     6/7: $aalu_irq.v:23$assert$328_EN
-     7/7: $aalu_irq.v:22$assert$326_EN
-Creating decoders for process `\aalu_irq.$aalu_irq.v:21$proc$278'.
-     1/7: $aalu_irq.v:28$cover$298_EN
-     2/7: $aalu_irq.v:27$cover$295_EN
-     3/7: $aalu_irq.v:26$cover$293_EN
-     4/7: $aalu_irq.v:25$assert$291_EN
-     5/7: $aalu_irq.v:24$assert$289_EN
-     6/7: $aalu_irq.v:23$assert$288_EN
-     7/7: $aalu_irq.v:22$assert$286_EN
-Creating decoders for process `\aalu_irq.$aalu_irq.v:21$proc$238'.
-     1/7: $aalu_irq.v:28$cover$258_EN
-     2/7: $aalu_irq.v:27$cover$255_EN
-     3/7: $aalu_irq.v:26$cover$253_EN
-     4/7: $aalu_irq.v:25$assert$251_EN
-     5/7: $aalu_irq.v:24$assert$249_EN
-     6/7: $aalu_irq.v:23$assert$248_EN
-     7/7: $aalu_irq.v:22$assert$246_EN
-Creating decoders for process `\aalu_irq.$aalu_irq.v:21$proc$198'.
-     1/7: $aalu_irq.v:28$cover$218_EN
-     2/7: $aalu_irq.v:27$cover$215_EN
-     3/7: $aalu_irq.v:26$cover$213_EN
-     4/7: $aalu_irq.v:25$assert$211_EN
-     5/7: $aalu_irq.v:24$assert$209_EN
-     6/7: $aalu_irq.v:23$assert$208_EN
-     7/7: $aalu_irq.v:22$assert$206_EN
-Creating decoders for process `\aalu_irq.$aalu_irq.v:21$proc$158'.
-     1/7: $aalu_irq.v:28$cover$178_EN
-     2/7: $aalu_irq.v:27$cover$175_EN
-     3/7: $aalu_irq.v:26$cover$173_EN
-     4/7: $aalu_irq.v:25$assert$171_EN
-     5/7: $aalu_irq.v:24$assert$169_EN
-     6/7: $aalu_irq.v:23$assert$168_EN
-     7/7: $aalu_irq.v:22$assert$166_EN
-Creating decoders for process `\aalu_irq.$aalu_irq.v:21$proc$118'.
-     1/7: $aalu_irq.v:28$cover$138_EN
-     2/7: $aalu_irq.v:27$cover$135_EN
-     3/7: $aalu_irq.v:26$cover$133_EN
-     4/7: $aalu_irq.v:25$assert$131_EN
-     5/7: $aalu_irq.v:24$assert$129_EN
-     6/7: $aalu_irq.v:23$assert$128_EN
-     7/7: $aalu_irq.v:22$assert$126_EN
-Creating decoders for process `\aalu_irq.$aalu_irq.v:21$proc$78'.
-     1/7: $aalu_irq.v:28$cover$98_EN
-     2/7: $aalu_irq.v:27$cover$95_EN
-     3/7: $aalu_irq.v:26$cover$93_EN
-     4/7: $aalu_irq.v:25$assert$91_EN
-     5/7: $aalu_irq.v:24$assert$89_EN
-     6/7: $aalu_irq.v:23$assert$88_EN
-     7/7: $aalu_irq.v:22$assert$86_EN
-Creating decoders for process `\aalu_irq.$aalu_irq.v:16$proc$69'.
-Creating decoders for process `\aalu_irq.$aalu_irq.v:10$proc$65'.
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\aalu_irq.$aalu_irq.v:23$proc$711'.
+Creating decoders for process `\aalu_irq.$aalu_irq.v:35$proc$679'.
+     1/7: $aalu_irq.v:42$cover$699_EN
+     2/7: $aalu_irq.v:41$cover$696_EN
+     3/7: $aalu_irq.v:40$cover$694_EN
+     4/7: $aalu_irq.v:39$assert$692_EN
+     5/7: $aalu_irq.v:38$assert$690_EN
+     6/7: $aalu_irq.v:37$assert$689_EN
+     7/7: $aalu_irq.v:36$assert$687_EN
+Creating decoders for process `\aalu_irq.$aalu_irq.v:35$proc$643'.
+     1/7: $aalu_irq.v:42$cover$663_EN
+     2/7: $aalu_irq.v:41$cover$660_EN
+     3/7: $aalu_irq.v:40$cover$658_EN
+     4/7: $aalu_irq.v:39$assert$656_EN
+     5/7: $aalu_irq.v:38$assert$654_EN
+     6/7: $aalu_irq.v:37$assert$653_EN
+     7/7: $aalu_irq.v:36$assert$651_EN
+Creating decoders for process `\aalu_irq.$aalu_irq.v:35$proc$607'.
+     1/7: $aalu_irq.v:42$cover$627_EN
+     2/7: $aalu_irq.v:41$cover$624_EN
+     3/7: $aalu_irq.v:40$cover$622_EN
+     4/7: $aalu_irq.v:39$assert$620_EN
+     5/7: $aalu_irq.v:38$assert$618_EN
+     6/7: $aalu_irq.v:37$assert$617_EN
+     7/7: $aalu_irq.v:36$assert$615_EN
+Creating decoders for process `\aalu_irq.$aalu_irq.v:35$proc$571'.
+     1/7: $aalu_irq.v:42$cover$591_EN
+     2/7: $aalu_irq.v:41$cover$588_EN
+     3/7: $aalu_irq.v:40$cover$586_EN
+     4/7: $aalu_irq.v:39$assert$584_EN
+     5/7: $aalu_irq.v:38$assert$582_EN
+     6/7: $aalu_irq.v:37$assert$581_EN
+     7/7: $aalu_irq.v:36$assert$579_EN
+Creating decoders for process `\aalu_irq.$aalu_irq.v:35$proc$535'.
+     1/7: $aalu_irq.v:42$cover$555_EN
+     2/7: $aalu_irq.v:41$cover$552_EN
+     3/7: $aalu_irq.v:40$cover$550_EN
+     4/7: $aalu_irq.v:39$assert$548_EN
+     5/7: $aalu_irq.v:38$assert$546_EN
+     6/7: $aalu_irq.v:37$assert$545_EN
+     7/7: $aalu_irq.v:36$assert$543_EN
+Creating decoders for process `\aalu_irq.$aalu_irq.v:35$proc$499'.
+     1/7: $aalu_irq.v:42$cover$519_EN
+     2/7: $aalu_irq.v:41$cover$516_EN
+     3/7: $aalu_irq.v:40$cover$514_EN
+     4/7: $aalu_irq.v:39$assert$512_EN
+     5/7: $aalu_irq.v:38$assert$510_EN
+     6/7: $aalu_irq.v:37$assert$509_EN
+     7/7: $aalu_irq.v:36$assert$507_EN
+Creating decoders for process `\aalu_irq.$aalu_irq.v:35$proc$463'.
+     1/7: $aalu_irq.v:42$cover$483_EN
+     2/7: $aalu_irq.v:41$cover$480_EN
+     3/7: $aalu_irq.v:40$cover$478_EN
+     4/7: $aalu_irq.v:39$assert$476_EN
+     5/7: $aalu_irq.v:38$assert$474_EN
+     6/7: $aalu_irq.v:37$assert$473_EN
+     7/7: $aalu_irq.v:36$assert$471_EN
+Creating decoders for process `\aalu_irq.$aalu_irq.v:35$proc$427'.
+     1/7: $aalu_irq.v:42$cover$447_EN
+     2/7: $aalu_irq.v:41$cover$444_EN
+     3/7: $aalu_irq.v:40$cover$442_EN
+     4/7: $aalu_irq.v:39$assert$440_EN
+     5/7: $aalu_irq.v:38$assert$438_EN
+     6/7: $aalu_irq.v:37$assert$437_EN
+     7/7: $aalu_irq.v:36$assert$435_EN
+Creating decoders for process `\aalu_irq.$aalu_irq.v:24$proc$422'.
+Creating decoders for process `\aalu_irq.$aalu_irq.v:18$proc$418'.
      1/1: $0\flags[7:0]
+Creating decoders for process `\aalu_irq.$aalu_irq.v:10$proc$413'.
 
-2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\aalu_irq.\c' from process `\aalu_irq.$aalu_irq.v:10$proc$413'.
+No latch inferred for signal `\aalu_irq.\i' from process `\aalu_irq.$aalu_irq.v:10$proc$413'.
+No latch inferred for signal `\aalu_irq.\s' from process `\aalu_irq.$aalu_irq.v:10$proc$413'.
 
-2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:22$50$0' using process `\aalu_irq.$aalu_irq.v:21$proc$358'.
-  created $dff cell `$procdff$722' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:23$51$0' using process `\aalu_irq.$aalu_irq.v:21$proc$358'.
-  created $dff cell `$procdff$723' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:24$52$0' using process `\aalu_irq.$aalu_irq.v:21$proc$358'.
-  created $dff cell `$procdff$724' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:25$53$0' using process `\aalu_irq.$aalu_irq.v:21$proc$358'.
-  created $dff cell `$procdff$725' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:26$54$0' using process `\aalu_irq.$aalu_irq.v:21$proc$358'.
-  created $dff cell `$procdff$726' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:27$55$0' using process `\aalu_irq.$aalu_irq.v:21$proc$358'.
-  created $dff cell `$procdff$727' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:28$56$0' using process `\aalu_irq.$aalu_irq.v:21$proc$358'.
-  created $dff cell `$procdff$728' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:22$43$0' using process `\aalu_irq.$aalu_irq.v:21$proc$318'.
-  created $dff cell `$procdff$729' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:23$44$0' using process `\aalu_irq.$aalu_irq.v:21$proc$318'.
-  created $dff cell `$procdff$730' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:24$45$0' using process `\aalu_irq.$aalu_irq.v:21$proc$318'.
-  created $dff cell `$procdff$731' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:25$46$0' using process `\aalu_irq.$aalu_irq.v:21$proc$318'.
-  created $dff cell `$procdff$732' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:26$47$0' using process `\aalu_irq.$aalu_irq.v:21$proc$318'.
-  created $dff cell `$procdff$733' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:27$48$0' using process `\aalu_irq.$aalu_irq.v:21$proc$318'.
-  created $dff cell `$procdff$734' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:28$49$0' using process `\aalu_irq.$aalu_irq.v:21$proc$318'.
-  created $dff cell `$procdff$735' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:22$36$0' using process `\aalu_irq.$aalu_irq.v:21$proc$278'.
-  created $dff cell `$procdff$736' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:23$37$0' using process `\aalu_irq.$aalu_irq.v:21$proc$278'.
-  created $dff cell `$procdff$737' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:24$38$0' using process `\aalu_irq.$aalu_irq.v:21$proc$278'.
-  created $dff cell `$procdff$738' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:25$39$0' using process `\aalu_irq.$aalu_irq.v:21$proc$278'.
-  created $dff cell `$procdff$739' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:26$40$0' using process `\aalu_irq.$aalu_irq.v:21$proc$278'.
-  created $dff cell `$procdff$740' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:27$41$0' using process `\aalu_irq.$aalu_irq.v:21$proc$278'.
-  created $dff cell `$procdff$741' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:28$42$0' using process `\aalu_irq.$aalu_irq.v:21$proc$278'.
-  created $dff cell `$procdff$742' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:22$29$0' using process `\aalu_irq.$aalu_irq.v:21$proc$238'.
-  created $dff cell `$procdff$743' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:23$30$0' using process `\aalu_irq.$aalu_irq.v:21$proc$238'.
-  created $dff cell `$procdff$744' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:24$31$0' using process `\aalu_irq.$aalu_irq.v:21$proc$238'.
-  created $dff cell `$procdff$745' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:25$32$0' using process `\aalu_irq.$aalu_irq.v:21$proc$238'.
-  created $dff cell `$procdff$746' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:26$33$0' using process `\aalu_irq.$aalu_irq.v:21$proc$238'.
-  created $dff cell `$procdff$747' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:27$34$0' using process `\aalu_irq.$aalu_irq.v:21$proc$238'.
-  created $dff cell `$procdff$748' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:28$35$0' using process `\aalu_irq.$aalu_irq.v:21$proc$238'.
-  created $dff cell `$procdff$749' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:22$22$0' using process `\aalu_irq.$aalu_irq.v:21$proc$198'.
-  created $dff cell `$procdff$750' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:23$23$0' using process `\aalu_irq.$aalu_irq.v:21$proc$198'.
-  created $dff cell `$procdff$751' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:24$24$0' using process `\aalu_irq.$aalu_irq.v:21$proc$198'.
-  created $dff cell `$procdff$752' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:25$25$0' using process `\aalu_irq.$aalu_irq.v:21$proc$198'.
-  created $dff cell `$procdff$753' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:26$26$0' using process `\aalu_irq.$aalu_irq.v:21$proc$198'.
-  created $dff cell `$procdff$754' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:27$27$0' using process `\aalu_irq.$aalu_irq.v:21$proc$198'.
-  created $dff cell `$procdff$755' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:28$28$0' using process `\aalu_irq.$aalu_irq.v:21$proc$198'.
-  created $dff cell `$procdff$756' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:22$15$0' using process `\aalu_irq.$aalu_irq.v:21$proc$158'.
-  created $dff cell `$procdff$757' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:23$16$0' using process `\aalu_irq.$aalu_irq.v:21$proc$158'.
-  created $dff cell `$procdff$758' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:24$17$0' using process `\aalu_irq.$aalu_irq.v:21$proc$158'.
-  created $dff cell `$procdff$759' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:25$18$0' using process `\aalu_irq.$aalu_irq.v:21$proc$158'.
-  created $dff cell `$procdff$760' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:26$19$0' using process `\aalu_irq.$aalu_irq.v:21$proc$158'.
-  created $dff cell `$procdff$761' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:27$20$0' using process `\aalu_irq.$aalu_irq.v:21$proc$158'.
-  created $dff cell `$procdff$762' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:28$21$0' using process `\aalu_irq.$aalu_irq.v:21$proc$158'.
-  created $dff cell `$procdff$763' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:22$8$0' using process `\aalu_irq.$aalu_irq.v:21$proc$118'.
-  created $dff cell `$procdff$764' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:23$9$0' using process `\aalu_irq.$aalu_irq.v:21$proc$118'.
-  created $dff cell `$procdff$765' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:24$10$0' using process `\aalu_irq.$aalu_irq.v:21$proc$118'.
-  created $dff cell `$procdff$766' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:25$11$0' using process `\aalu_irq.$aalu_irq.v:21$proc$118'.
-  created $dff cell `$procdff$767' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:26$12$0' using process `\aalu_irq.$aalu_irq.v:21$proc$118'.
-  created $dff cell `$procdff$768' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:27$13$0' using process `\aalu_irq.$aalu_irq.v:21$proc$118'.
-  created $dff cell `$procdff$769' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:28$14$0' using process `\aalu_irq.$aalu_irq.v:21$proc$118'.
-  created $dff cell `$procdff$770' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:22$1$0' using process `\aalu_irq.$aalu_irq.v:21$proc$78'.
-  created $dff cell `$procdff$771' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:23$2$0' using process `\aalu_irq.$aalu_irq.v:21$proc$78'.
-  created $dff cell `$procdff$772' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:24$3$0' using process `\aalu_irq.$aalu_irq.v:21$proc$78'.
-  created $dff cell `$procdff$773' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:25$4$0' using process `\aalu_irq.$aalu_irq.v:21$proc$78'.
-  created $dff cell `$procdff$774' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:26$5$0' using process `\aalu_irq.$aalu_irq.v:21$proc$78'.
-  created $dff cell `$procdff$775' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:27$6$0' using process `\aalu_irq.$aalu_irq.v:21$proc$78'.
-  created $dff cell `$procdff$776' with positive edge clock.
-Creating register for signal `\aalu_irq.$past$aalu_irq.v:28$7$0' using process `\aalu_irq.$aalu_irq.v:21$proc$78'.
-  created $dff cell `$procdff$777' with positive edge clock.
-Creating register for signal `\aalu_irq.\f_valid' using process `\aalu_irq.$aalu_irq.v:16$proc$69'.
-  created $dff cell `$procdff$778' with positive edge clock.
-Creating register for signal `\aalu_irq.\flags' using process `\aalu_irq.$aalu_irq.v:10$proc$65'.
-  created $dff cell `$procdff$779' with positive edge clock.
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:36$406$0' using process `\aalu_irq.$aalu_irq.v:35$proc$679'.
+  created $dff cell `$procdff$1043' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:37$407$0' using process `\aalu_irq.$aalu_irq.v:35$proc$679'.
+  created $dff cell `$procdff$1044' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:38$408$0' using process `\aalu_irq.$aalu_irq.v:35$proc$679'.
+  created $dff cell `$procdff$1045' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:39$409$0' using process `\aalu_irq.$aalu_irq.v:35$proc$679'.
+  created $dff cell `$procdff$1046' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:40$410$0' using process `\aalu_irq.$aalu_irq.v:35$proc$679'.
+  created $dff cell `$procdff$1047' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:41$411$0' using process `\aalu_irq.$aalu_irq.v:35$proc$679'.
+  created $dff cell `$procdff$1048' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:42$412$0' using process `\aalu_irq.$aalu_irq.v:35$proc$679'.
+  created $dff cell `$procdff$1049' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:36$399$0' using process `\aalu_irq.$aalu_irq.v:35$proc$643'.
+  created $dff cell `$procdff$1050' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:37$400$0' using process `\aalu_irq.$aalu_irq.v:35$proc$643'.
+  created $dff cell `$procdff$1051' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:38$401$0' using process `\aalu_irq.$aalu_irq.v:35$proc$643'.
+  created $dff cell `$procdff$1052' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:39$402$0' using process `\aalu_irq.$aalu_irq.v:35$proc$643'.
+  created $dff cell `$procdff$1053' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:40$403$0' using process `\aalu_irq.$aalu_irq.v:35$proc$643'.
+  created $dff cell `$procdff$1054' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:41$404$0' using process `\aalu_irq.$aalu_irq.v:35$proc$643'.
+  created $dff cell `$procdff$1055' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:42$405$0' using process `\aalu_irq.$aalu_irq.v:35$proc$643'.
+  created $dff cell `$procdff$1056' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:36$392$0' using process `\aalu_irq.$aalu_irq.v:35$proc$607'.
+  created $dff cell `$procdff$1057' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:37$393$0' using process `\aalu_irq.$aalu_irq.v:35$proc$607'.
+  created $dff cell `$procdff$1058' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:38$394$0' using process `\aalu_irq.$aalu_irq.v:35$proc$607'.
+  created $dff cell `$procdff$1059' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:39$395$0' using process `\aalu_irq.$aalu_irq.v:35$proc$607'.
+  created $dff cell `$procdff$1060' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:40$396$0' using process `\aalu_irq.$aalu_irq.v:35$proc$607'.
+  created $dff cell `$procdff$1061' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:41$397$0' using process `\aalu_irq.$aalu_irq.v:35$proc$607'.
+  created $dff cell `$procdff$1062' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:42$398$0' using process `\aalu_irq.$aalu_irq.v:35$proc$607'.
+  created $dff cell `$procdff$1063' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:36$385$0' using process `\aalu_irq.$aalu_irq.v:35$proc$571'.
+  created $dff cell `$procdff$1064' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:37$386$0' using process `\aalu_irq.$aalu_irq.v:35$proc$571'.
+  created $dff cell `$procdff$1065' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:38$387$0' using process `\aalu_irq.$aalu_irq.v:35$proc$571'.
+  created $dff cell `$procdff$1066' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:39$388$0' using process `\aalu_irq.$aalu_irq.v:35$proc$571'.
+  created $dff cell `$procdff$1067' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:40$389$0' using process `\aalu_irq.$aalu_irq.v:35$proc$571'.
+  created $dff cell `$procdff$1068' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:41$390$0' using process `\aalu_irq.$aalu_irq.v:35$proc$571'.
+  created $dff cell `$procdff$1069' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:42$391$0' using process `\aalu_irq.$aalu_irq.v:35$proc$571'.
+  created $dff cell `$procdff$1070' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:36$378$0' using process `\aalu_irq.$aalu_irq.v:35$proc$535'.
+  created $dff cell `$procdff$1071' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:37$379$0' using process `\aalu_irq.$aalu_irq.v:35$proc$535'.
+  created $dff cell `$procdff$1072' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:38$380$0' using process `\aalu_irq.$aalu_irq.v:35$proc$535'.
+  created $dff cell `$procdff$1073' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:39$381$0' using process `\aalu_irq.$aalu_irq.v:35$proc$535'.
+  created $dff cell `$procdff$1074' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:40$382$0' using process `\aalu_irq.$aalu_irq.v:35$proc$535'.
+  created $dff cell `$procdff$1075' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:41$383$0' using process `\aalu_irq.$aalu_irq.v:35$proc$535'.
+  created $dff cell `$procdff$1076' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:42$384$0' using process `\aalu_irq.$aalu_irq.v:35$proc$535'.
+  created $dff cell `$procdff$1077' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:36$371$0' using process `\aalu_irq.$aalu_irq.v:35$proc$499'.
+  created $dff cell `$procdff$1078' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:37$372$0' using process `\aalu_irq.$aalu_irq.v:35$proc$499'.
+  created $dff cell `$procdff$1079' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:38$373$0' using process `\aalu_irq.$aalu_irq.v:35$proc$499'.
+  created $dff cell `$procdff$1080' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:39$374$0' using process `\aalu_irq.$aalu_irq.v:35$proc$499'.
+  created $dff cell `$procdff$1081' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:40$375$0' using process `\aalu_irq.$aalu_irq.v:35$proc$499'.
+  created $dff cell `$procdff$1082' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:41$376$0' using process `\aalu_irq.$aalu_irq.v:35$proc$499'.
+  created $dff cell `$procdff$1083' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:42$377$0' using process `\aalu_irq.$aalu_irq.v:35$proc$499'.
+  created $dff cell `$procdff$1084' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:36$364$0' using process `\aalu_irq.$aalu_irq.v:35$proc$463'.
+  created $dff cell `$procdff$1085' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:37$365$0' using process `\aalu_irq.$aalu_irq.v:35$proc$463'.
+  created $dff cell `$procdff$1086' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:38$366$0' using process `\aalu_irq.$aalu_irq.v:35$proc$463'.
+  created $dff cell `$procdff$1087' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:39$367$0' using process `\aalu_irq.$aalu_irq.v:35$proc$463'.
+  created $dff cell `$procdff$1088' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:40$368$0' using process `\aalu_irq.$aalu_irq.v:35$proc$463'.
+  created $dff cell `$procdff$1089' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:41$369$0' using process `\aalu_irq.$aalu_irq.v:35$proc$463'.
+  created $dff cell `$procdff$1090' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:42$370$0' using process `\aalu_irq.$aalu_irq.v:35$proc$463'.
+  created $dff cell `$procdff$1091' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:36$357$0' using process `\aalu_irq.$aalu_irq.v:35$proc$427'.
+  created $dff cell `$procdff$1092' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:37$358$0' using process `\aalu_irq.$aalu_irq.v:35$proc$427'.
+  created $dff cell `$procdff$1093' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:38$359$0' using process `\aalu_irq.$aalu_irq.v:35$proc$427'.
+  created $dff cell `$procdff$1094' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:39$360$0' using process `\aalu_irq.$aalu_irq.v:35$proc$427'.
+  created $dff cell `$procdff$1095' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:40$361$0' using process `\aalu_irq.$aalu_irq.v:35$proc$427'.
+  created $dff cell `$procdff$1096' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:41$362$0' using process `\aalu_irq.$aalu_irq.v:35$proc$427'.
+  created $dff cell `$procdff$1097' with positive edge clock.
+Creating register for signal `\aalu_irq.$past$aalu_irq.v:42$363$0' using process `\aalu_irq.$aalu_irq.v:35$proc$427'.
+  created $dff cell `$procdff$1098' with positive edge clock.
+Creating register for signal `\aalu_irq.\f_valid' using process `\aalu_irq.$aalu_irq.v:24$proc$422'.
+  created $dff cell `$procdff$1099' with positive edge clock.
+Creating register for signal `\aalu_irq.\flags' using process `\aalu_irq.$aalu_irq.v:18$proc$418'.
+  created $dff cell `$procdff$1100' with positive edge clock.
 
-2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
 
-2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
-Removing empty process `aalu_irq.$aalu_irq.v:15$proc$390'.
-Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:21$proc$358'.
-Removing empty process `aalu_irq.$aalu_irq.v:21$proc$358'.
-Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:21$proc$318'.
-Removing empty process `aalu_irq.$aalu_irq.v:21$proc$318'.
-Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:21$proc$278'.
-Removing empty process `aalu_irq.$aalu_irq.v:21$proc$278'.
-Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:21$proc$238'.
-Removing empty process `aalu_irq.$aalu_irq.v:21$proc$238'.
-Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:21$proc$198'.
-Removing empty process `aalu_irq.$aalu_irq.v:21$proc$198'.
-Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:21$proc$158'.
-Removing empty process `aalu_irq.$aalu_irq.v:21$proc$158'.
-Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:21$proc$118'.
-Removing empty process `aalu_irq.$aalu_irq.v:21$proc$118'.
-Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:21$proc$78'.
-Removing empty process `aalu_irq.$aalu_irq.v:21$proc$78'.
-Removing empty process `aalu_irq.$aalu_irq.v:16$proc$69'.
-Found and cleaned up 1 empty switch in `\aalu_irq.$aalu_irq.v:10$proc$65'.
-Removing empty process `aalu_irq.$aalu_irq.v:10$proc$65'.
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `aalu_irq.$aalu_irq.v:23$proc$711'.
+Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:35$proc$679'.
+Removing empty process `aalu_irq.$aalu_irq.v:35$proc$679'.
+Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:35$proc$643'.
+Removing empty process `aalu_irq.$aalu_irq.v:35$proc$643'.
+Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:35$proc$607'.
+Removing empty process `aalu_irq.$aalu_irq.v:35$proc$607'.
+Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:35$proc$571'.
+Removing empty process `aalu_irq.$aalu_irq.v:35$proc$571'.
+Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:35$proc$535'.
+Removing empty process `aalu_irq.$aalu_irq.v:35$proc$535'.
+Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:35$proc$499'.
+Removing empty process `aalu_irq.$aalu_irq.v:35$proc$499'.
+Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:35$proc$463'.
+Removing empty process `aalu_irq.$aalu_irq.v:35$proc$463'.
+Found and cleaned up 4 empty switches in `\aalu_irq.$aalu_irq.v:35$proc$427'.
+Removing empty process `aalu_irq.$aalu_irq.v:35$proc$427'.
+Removing empty process `aalu_irq.$aalu_irq.v:24$proc$422'.
+Found and cleaned up 1 empty switch in `\aalu_irq.$aalu_irq.v:18$proc$418'.
+Removing empty process `aalu_irq.$aalu_irq.v:18$proc$418'.
+Removing empty process `aalu_irq.$aalu_irq.v:10$proc$413'.
 Cleaned up 33 empty switches.
 
-2.2.12. Executing OPT_EXPR pass (perform const folding).
+3.2.12. Executing OPT_EXPR pass (perform const folding).
 Optimizing module aalu_irq.
 
-2.3. Executing FUTURE pass.
+3.3. Executing FUTURE pass.
 
-2.4. Executing OPT_EXPR pass (perform const folding).
+3.4. Executing OPT_EXPR pass (perform const folding).
 Optimizing module aalu_irq.
 
-2.5. Executing CHECK pass (checking for obvious problems).
+3.5. Executing CHECK pass (checking for obvious problems).
 Checking module aalu_irq...
 Found and reported 0 problems.
 
-2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.6. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \aalu_irq..
-Removed 0 unused cells and 262 unused wires.
+Removed 0 unused cells and 265 unused wires.
 <suppressed ~1 debug messages>
 
-2.7. Executing OPT pass (performing simple optimizations).
+3.7. Executing OPT pass (performing simple optimizations).
 
-2.7.1. Executing OPT_EXPR pass (perform const folding).
+3.7.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module aalu_irq.
 
-2.7.2. Executing OPT_MERGE pass (detect identical cells).
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\aalu_irq'.
-Computing hashes of 454 cells of `\aalu_irq'.
+Computing hashes of 418 cells of `\aalu_irq'.
 Finding duplicate cells in `\aalu_irq'.
-Computing hashes of 415 cells of `\aalu_irq'.
+Computing hashes of 379 cells of `\aalu_irq'.
 Finding duplicate cells in `\aalu_irq'.
 <suppressed ~117 debug messages>
 Removed a total of 39 cells.
 
-2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \aalu_irq..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
@@ -310,30 +320,30 @@ Running muxtree optimizer on module \aalu_irq..
 Removed 0 multiplexer ports.
 <suppressed ~186 debug messages>
 
-2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \aalu_irq.
 Performed a total of 0 changes.
 
-2.7.5. Executing OPT_MERGE pass (detect identical cells).
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\aalu_irq'.
-Computing hashes of 415 cells of `\aalu_irq'.
+Computing hashes of 379 cells of `\aalu_irq'.
 Finding duplicate cells in `\aalu_irq'.
-Computing hashes of 392 cells of `\aalu_irq'.
+Computing hashes of 356 cells of `\aalu_irq'.
 Finding duplicate cells in `\aalu_irq'.
 <suppressed ~69 debug messages>
 Removed a total of 23 cells.
 
-2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \aalu_irq..
 Removed 0 unused cells and 62 unused wires.
 <suppressed ~1 debug messages>
 
-2.7.7. Executing OPT_EXPR pass (perform const folding).
+3.7.7. Executing OPT_EXPR pass (perform const folding).
 Optimizing module aalu_irq.
 
-2.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+3.7.8. Rerunning OPT passes. (Maybe there is more to do..)
 
-2.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+3.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \aalu_irq..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
@@ -341,93 +351,94 @@ Running muxtree optimizer on module \aalu_irq..
 Removed 0 multiplexer ports.
 <suppressed ~140 debug messages>
 
-2.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+3.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \aalu_irq.
 Performed a total of 0 changes.
 
-2.7.11. Executing OPT_MERGE pass (detect identical cells).
+3.7.11. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\aalu_irq'.
-Computing hashes of 392 cells of `\aalu_irq'.
+Computing hashes of 356 cells of `\aalu_irq'.
 Finding duplicate cells in `\aalu_irq'.
 Removed a total of 0 cells.
 
-2.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \aalu_irq..
 
-2.7.13. Executing OPT_EXPR pass (perform const folding).
+3.7.13. Executing OPT_EXPR pass (perform const folding).
 Optimizing module aalu_irq.
 
-2.7.14. Finished fast OPT passes. (There is nothing left to do.)
+3.7.14. Finished fast OPT passes. (There is nothing left to do.)
 
-2.8. Executing WREDUCE pass (reducing word size of cells).
+3.8. Executing WREDUCE pass (reducing word size of cells).
 
-2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.9. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \aalu_irq..
 
-2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+3.10. Executing MEMORY_COLLECT pass (generating $mem cells).
 
-2.11. Executing OPT pass (performing simple optimizations).
+3.11. Executing OPT pass (performing simple optimizations).
 
-2.11.1. Executing OPT_EXPR pass (perform const folding).
+3.11.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module aalu_irq.
 
-2.11.2. Executing OPT_MERGE pass (detect identical cells).
+3.11.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\aalu_irq'.
-Computing hashes of 392 cells of `\aalu_irq'.
+Computing hashes of 356 cells of `\aalu_irq'.
 Finding duplicate cells in `\aalu_irq'.
 Removed a total of 0 cells.
 
-2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+3.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \aalu_irq..
 
-2.11.4. Finished fast OPT passes.
+3.11.4. Finished fast OPT passes.
 
-2.12. Executing SORT pass.
+3.12. Executing SORT pass.
 
-2.13. Printing statistics.
+3.13. Printing statistics.
 
 === aalu_irq ===
 
         +----------Local Count, excluding submodules.
         | 
-      342 wires
-      509 wire bits
-       26 public wires
-      123 public wire bits
+      323 wires
+      477 wire bits
+       43 public wires
+      155 public wire bits
         7 ports
-       90 port bits
-      392 cells
+       58 port bits
+      356 cells
         1   $and
        56   $check
        58   $dff
         8   $eq
        72   $logic_and
        17   $logic_not
-       64   $logic_or
+       16   $logic_or
       106   $mux
         1   $not
-        9   $or
+        5   $or
+       16   $reduce_or
 
-2.14. Executing CHECK pass (checking for obvious problems).
+3.14. Executing CHECK pass (checking for obvious problems).
 Checking module aalu_irq...
 Found and reported 0 problems.
 
-3. Executing HIERARCHY pass (managing design hierarchy).
+4. Executing HIERARCHY pass (managing design hierarchy).
 Attribute `top' found on module `aalu_irq'. Setting top module to aalu_irq.
 
-3.1. Analyzing design hierarchy..
+4.1. Analyzing design hierarchy..
 Top module:  \aalu_irq
 
-3.2. Analyzing design hierarchy..
+4.2. Analyzing design hierarchy..
 Top module:  \aalu_irq
 Removed 0 unused modules.
 Module aalu_irq directly or indirectly contains formal properties -> setting "keep" attribute.
 
-4. Executing jny backend.
+5. Executing jny backend.
 
-5. Executing RTLIL backend.
+6. Executing RTLIL backend.
 Output filename: ../model/design.il
 
-End of script. Logfile hash: 222c556eac
+End of script. Logfile hash: 7e66796517
 Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
 Time spent: 3% 6x opt_expr (0 sec), 3% 5x opt_clean (0 sec), ...

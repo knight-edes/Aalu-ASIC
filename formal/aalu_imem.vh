@@ -11,10 +11,10 @@ always @(posedge clk) begin
     cover(f_written && wr_en && wr_addr != f_addr);
     cover(f_written && f_addr == 0);
     cover(f_written && f_addr == 63);
-    cover(f_written && fetch_addr == {4{f_addr}});
+    cover(f_written && fetch_addr == {NUM_ENGINES{f_addr}});
 end
 genvar f_p, f_q;
-generate for (f_p=0; f_p<4; f_p=f_p+1) begin : f_read
+generate for (f_p=0; f_p<NUM_ENGINES; f_p=f_p+1) begin : f_read
     always @(posedge clk) begin
         assert(fetch_data[16*f_p +: 16] == mem[fetch_addr[6*f_p +: 6]]);
         if (f_written && fetch_addr[6*f_p +: 6] == f_addr)

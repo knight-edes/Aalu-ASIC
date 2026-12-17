@@ -1,0 +1,108 @@
+#! 
+:ivl_version "14.0 (devel)" "(s20260301-1548-gda458dc92-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\OSS-CA~1\lib\ivl\system.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\va_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2009.vpi";
+S_000001f74772e130 .scope package, "$unit" "$unit" 2 1;
+ .timescale -9 -12;
+S_000001f7475fd320 .scope module, "aalu_imem" "aalu_imem" 3 4;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /INPUT 1 "wr_en";
+    .port_info 2 /INPUT 6 "wr_addr";
+    .port_info 3 /INPUT 16 "wr_data";
+    .port_info 4 /INPUT 24 "fetch_addr";
+    .port_info 5 /OUTPUT 64 "fetch_data";
+P_000001f7475fad20 .param/l "NUM_ENGINES" 0 3 4, +C4<00000000000000000000000000000100>;
+o000001f74760d368 .functor BUFZ 1, c4<z>; HiZ drive
+v000001f7476566b0_0 .net "clk", o000001f74760d368;  0 drivers
+o000001f74760d398 .functor BUFZ 24, c4<zzzzzzzzzzzzzzzzzzzzzzzz>; HiZ drive
+v000001f747657100_0 .net "fetch_addr", 23 0, o000001f74760d398;  0 drivers
+v000001f747656b80_0 .net8 "fetch_data", 63 0, L_000001f7476581d0;  1 drivers, strength-aware
+v000001f747656c30 .array/4u "mem", 63 0, 15 0;
+o000001f74760d3f8 .functor BUFZ 6, c4<zzzzzz>; HiZ drive
+v000001f747657310_0 .net "wr_addr", 5 0, o000001f74760d3f8;  0 drivers
+o000001f74760d428 .functor BUFZ 16, c4<zzzzzzzzzzzzzzzz>; HiZ drive
+v000001f7476571b0_0 .net "wr_data", 15 0, o000001f74760d428;  0 drivers
+o000001f74760d458 .functor BUFZ 1, c4<z>; HiZ drive
+v000001f747656760_0 .net "wr_en", o000001f74760d458;  0 drivers
+E_000001f7475fb160 .event posedge, v000001f7476566b0_0;
+L_000001f7476575f0 .part o000001f74760d398, 0, 6;
+L_000001f747657af0 .part o000001f74760d398, 6, 6;
+L_000001f7476583b0 .part o000001f74760d398, 12, 6;
+L_000001f7476581d0 .concat8 [ 16 16 16 16], L_000001f74772e680, L_000001f74772e910, L_000001f7476093f0, L_000001f747609470;
+L_000001f747658270 .part o000001f74760d398, 18, 6;
+S_000001f7475fd580 .scope generate, "ports[0]" "ports[0]" 3 16, 3 16 0, S_000001f7475fd320;
+ .timescale -9 -12;
+P_000001f7475faae0 .param/l "i" 1 3 16, +C4<00>;
+L_000001f74772e680 .functor BUFZ 16, L_000001f747657910, C4<0000000000000000>, C4<0000000000000000>, C4<0000000000000000>;
+v000001f74772e460_0 .net *"_ivl_0", 15 0, L_000001f747657910;  1 drivers
+v000001f747608490_0 .net *"_ivl_2", 5 0, L_000001f7476575f0;  1 drivers
+v000001f747608540_0 .net *"_ivl_3", 7 0, L_000001f747657c30;  1 drivers
+L_000001f747658478 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v000001f7476085f0_0 .net *"_ivl_6", 1 0, L_000001f747658478;  1 drivers
+v000001f7476086a0_0 .net *"_ivl_8", 15 0, L_000001f74772e680;  1 drivers
+L_000001f747657910 .array/port v000001f747656c30, L_000001f747657c30;
+L_000001f747657c30 .concat [ 6 2 0 0], L_000001f7476575f0, L_000001f747658478;
+S_000001f747608750 .scope generate, "ports[1]" "ports[1]" 3 16, 3 16 0, S_000001f7475fd320;
+ .timescale -9 -12;
+P_000001f7475fad60 .param/l "i" 1 3 16, +C4<01>;
+L_000001f74772e910 .functor BUFZ 16, L_000001f7476579b0, C4<0000000000000000>, C4<0000000000000000>, C4<0000000000000000>;
+v000001f7476089b0_0 .net *"_ivl_0", 15 0, L_000001f7476579b0;  1 drivers
+v000001f747608a60_0 .net *"_ivl_2", 5 0, L_000001f747657af0;  1 drivers
+v000001f747608b10_0 .net *"_ivl_3", 7 0, L_000001f747658130;  1 drivers
+L_000001f7476584c0 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v000001f747608bc0_0 .net *"_ivl_6", 1 0, L_000001f7476584c0;  1 drivers
+v000001f747608c70_0 .net *"_ivl_8", 15 0, L_000001f74772e910;  1 drivers
+L_000001f7476579b0 .array/port v000001f747656c30, L_000001f747658130;
+L_000001f747658130 .concat [ 6 2 0 0], L_000001f747657af0, L_000001f7476584c0;
+S_000001f747608d20 .scope generate, "ports[2]" "ports[2]" 3 16, 3 16 0, S_000001f7475fd320;
+ .timescale -9 -12;
+P_000001f7475fb0e0 .param/l "i" 1 3 16, +C4<010>;
+L_000001f7476093f0 .functor BUFZ 16, L_000001f747657730, C4<0000000000000000>, C4<0000000000000000>, C4<0000000000000000>;
+v000001f747608f80_0 .net *"_ivl_0", 15 0, L_000001f747657730;  1 drivers
+v000001f747609030_0 .net *"_ivl_2", 5 0, L_000001f7476583b0;  1 drivers
+v000001f7476090e0_0 .net *"_ivl_3", 7 0, L_000001f747658090;  1 drivers
+L_000001f747658508 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v000001f747656e40_0 .net *"_ivl_6", 1 0, L_000001f747658508;  1 drivers
+v000001f747656ad0_0 .net *"_ivl_8", 15 0, L_000001f7476093f0;  1 drivers
+L_000001f747657730 .array/port v000001f747656c30, L_000001f747658090;
+L_000001f747658090 .concat [ 6 2 0 0], L_000001f7476583b0, L_000001f747658508;
+S_000001f747609190 .scope generate, "ports[3]" "ports[3]" 3 16, 3 16 0, S_000001f7475fd320;
+ .timescale -9 -12;
+P_000001f7475faa20 .param/l "i" 1 3 16, +C4<011>;
+L_000001f747609470 .functor BUFZ 16, L_000001f747657a50, C4<0000000000000000>, C4<0000000000000000>, C4<0000000000000000>;
+v000001f747656fa0_0 .net *"_ivl_0", 15 0, L_000001f747657a50;  1 drivers
+v000001f747657260_0 .net *"_ivl_2", 5 0, L_000001f747658270;  1 drivers
+v000001f747657050_0 .net *"_ivl_3", 7 0, L_000001f747657b90;  1 drivers
+L_000001f747658550 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v000001f747656600_0 .net *"_ivl_6", 1 0, L_000001f747658550;  1 drivers
+v000001f747656ef0_0 .net *"_ivl_8", 15 0, L_000001f747609470;  1 drivers
+L_000001f747657a50 .array/port v000001f747656c30, L_000001f747657b90;
+L_000001f747657b90 .concat [ 6 2 0 0], L_000001f747658270, L_000001f747658550;
+    .scope S_000001f7475fd320;
+T_0 ;
+    %wait E_000001f7475fb160;
+    %load/vec4 v000001f747656760_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %load/vec4 v000001f7476571b0_0;
+    %load/vec4 v000001f747657310_0;
+    %pad/u 8;
+    %ix/vec4 3;
+    %ix/load 4, 0, 0; Constant delay
+    %assign/vec4/a/d v000001f747656c30, 0, 4;
+T_0.0 ;
+    %jmp T_0;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    "C:\Users\mayan\Desktop\Aalu-ASIC\src\aalu_imem.v";

@@ -32,20 +32,20 @@ Module aalu_imem directly or indirectly contains formal properties -> setting "k
 
         +----------Local Count, excluding submodules.
         | 
-       44 wires
-      225 wire bits
+       38 wires
+      175 wire bits
        10 public wires
-      141 public wire bits
+       97 public wire bits
         6 ports
-      112 port bits
-       47 cells
+       68 port bits
+       39 cells
         1   $anyconst
         2   $anyseq
         1   $assume
-        8   $cover
-        7   $eq
-       10   $ff
-       10   $logic_and
+        6   $cover
+        5   $eq
+        8   $ff
+        8   $logic_and
         1   $logic_not
         1   $mem_v2
         4   $mux
@@ -59,6 +59,6 @@ Module aalu_imem directly or indirectly contains formal properties -> setting "k
 6.2. Executing DEMUXMAP pass.
 Creating SMT-LIBv2 representation of module aalu_imem.
 
-End of script. Logfile hash: 6ef2b1047b
+End of script. Logfile hash: 95071aae9b
 Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
 Time spent: 11% 2x write_smt2 (0 sec), 11% 2x read_rtlil (0 sec), ...

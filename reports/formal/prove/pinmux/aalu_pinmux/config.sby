@@ -7,6 +7,7 @@ abc pdr
 
 [script]
 read_verilog -formal -sv aalu_pinmux.v
+chparam -set NUM_ENGINES 2 aalu_pinmux
 prep -top aalu_pinmux
 setundef -anyseq
 

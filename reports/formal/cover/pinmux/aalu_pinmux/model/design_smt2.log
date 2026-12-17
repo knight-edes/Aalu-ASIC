@@ -32,31 +32,32 @@ Module aalu_pinmux directly or indirectly contains formal properties -> setting 
 
         +----------Local Count, excluding submodules.
         | 
-      121 wires
-     2120 wire bits
-       47 public wires
-      767 public wire bits
+       77 wires
+     1105 wire bits
+       32 public wires
+      501 public wire bits
        11 ports
-      278 port bits
-      108 cells
-        3   $add
-       10   $and
+      220 port bits
+       68 cells
+        1   $add
+        4   $and
         1   $anyconst
         2   $anyinit
         1   $assume
-        3   $cover
-        3   $eq
-        4   $ff
+        4   $cover
+        1   $eq
+        5   $ff
         8   $logic_and
-        1   $logic_not
-        4   $lt
+        2   $logic_not
+        2   $lt
         6   $mux
-        4   $not
-       20   $or
-        6   $shiftx
-       12   $shl
-       12   $shr
-        8   $sub
+        2   $not
+        8   $or
+        1   $reduce_and
+        4   $shiftx
+        6   $shl
+        6   $shr
+        4   $sub
 
 6. Executing SMT2 backend.
 
@@ -65,6 +66,6 @@ Module aalu_pinmux directly or indirectly contains formal properties -> setting 
 6.2. Executing DEMUXMAP pass.
 Creating SMT-LIBv2 representation of module aalu_pinmux.
 
-End of script. Logfile hash: 75004ae785
+End of script. Logfile hash: 1f91ad062c
 Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
 Time spent: 11% 2x write_smt2 (0 sec), 11% 2x read_rtlil (0 sec), ...

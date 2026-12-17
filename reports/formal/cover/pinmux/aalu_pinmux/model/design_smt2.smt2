@@ -2,282 +2,214 @@
 ; yosys-smt2-module aalu_pinmux
 (declare-sort |aalu_pinmux_s| 0)
 (declare-fun |aalu_pinmux_is| (|aalu_pinmux_s|) Bool)
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$732"], "smtbool": false, "smtname": 0, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |aalu_pinmux#0| (|aalu_pinmux_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$732
-; yosys-smt2-register $auto$async2sync.cc:116:execute$732 1
-(define-fun |aalu_pinmux_n $auto$async2sync.cc:116:execute$732| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#0| state)) #b1))
-(declare-fun |aalu_pinmux#1| (|aalu_pinmux_s|) Bool) ; \clk
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$637"], "smtbool": false, "smtname": 0, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |aalu_pinmux#0| (|aalu_pinmux_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$637
+; yosys-smt2-register $auto$async2sync.cc:116:execute$637 1
+(define-fun |aalu_pinmux_n $auto$async2sync.cc:116:execute$637| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#0| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$643"], "smtbool": false, "smtname": 1, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |aalu_pinmux#1| (|aalu_pinmux_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$643
+; yosys-smt2-register $auto$async2sync.cc:116:execute$643 1
+(define-fun |aalu_pinmux_n $auto$async2sync.cc:116:execute$643| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#1| state)) #b1))
+(declare-fun |aalu_pinmux#2| (|aalu_pinmux_s|) Bool) ; \clk
 ; yosys-smt2-input clk 1
 ; yosys-smt2-wire clk 1
 ; yosys-smt2-clock clk posedge
 ; yosys-smt2-witness {"offset": 0, "path": ["\\clk"], "smtbool": false, "smtname": "clk", "smtoffset": 0, "type": "posedge", "width": 1}
 ; yosys-smt2-witness {"offset": 0, "path": ["\\clk"], "smtbool": false, "smtname": "clk", "smtoffset": 0, "type": "input", "width": 1}
-(define-fun |aalu_pinmux_n clk| ((state |aalu_pinmux_s|)) Bool (|aalu_pinmux#1| state))
-(declare-fun |aalu_pinmux#2| (|aalu_pinmux_s|) (_ BitVec 8)) ; \engine_oe [31:24]
-(declare-fun |aalu_pinmux#3| (|aalu_pinmux_s|) (_ BitVec 5)) ; \win_base [19:15]
-(define-fun |aalu_pinmux#4| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 (|aalu_pinmux#2| state)) (concat #b000000000000000000000000000 (|aalu_pinmux#3| state)))) ; $aalu_pinmux.v:28$shl$333_Y
-(define-fun |aalu_pinmux#5| ((state |aalu_pinmux_s|)) (_ BitVec 6) (bvsub #b100000 (concat #b0 (|aalu_pinmux#3| state)))) ; \windows[3].reverse
-(define-fun |aalu_pinmux#6| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 (|aalu_pinmux#2| state)) (concat #b00000000000000000000000000 (|aalu_pinmux#5| state)))) ; $aalu_pinmux.v:28$shr$334_Y
-(define-fun |aalu_pinmux#7| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#4| state) (|aalu_pinmux#6| state))) ; \mapped_oe[3]
-(declare-fun |aalu_pinmux#8| (|aalu_pinmux_s|) (_ BitVec 8)) ; \engine_oe [23:16]
-(declare-fun |aalu_pinmux#9| (|aalu_pinmux_s|) (_ BitVec 5)) ; \win_base [14:10]
-(define-fun |aalu_pinmux#10| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 (|aalu_pinmux#8| state)) (concat #b000000000000000000000000000 (|aalu_pinmux#9| state)))) ; $aalu_pinmux.v:28$shl$325_Y
-(define-fun |aalu_pinmux#11| ((state |aalu_pinmux_s|)) (_ BitVec 6) (bvsub #b100000 (concat #b0 (|aalu_pinmux#9| state)))) ; \windows[2].reverse
-(define-fun |aalu_pinmux#12| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 (|aalu_pinmux#8| state)) (concat #b00000000000000000000000000 (|aalu_pinmux#11| state)))) ; $aalu_pinmux.v:28$shr$326_Y
-(define-fun |aalu_pinmux#13| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#10| state) (|aalu_pinmux#12| state))) ; \mapped_oe[2]
-(define-fun |aalu_pinmux#14| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#7| state) (|aalu_pinmux#13| state))) ; $aalu_pinmux.v:35$and$16_Y
-(define-fun |aalu_pinmux#15| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#7| state) (|aalu_pinmux#13| state))) ; $aalu_pinmux.v:37$or$22_Y
-(declare-fun |aalu_pinmux#16| (|aalu_pinmux_s|) (_ BitVec 8)) ; \engine_oe [15:8]
-(declare-fun |aalu_pinmux#17| (|aalu_pinmux_s|) (_ BitVec 5)) ; \win_base [9:5]
-(define-fun |aalu_pinmux#18| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 (|aalu_pinmux#16| state)) (concat #b000000000000000000000000000 (|aalu_pinmux#17| state)))) ; $aalu_pinmux.v:28$shl$317_Y
-(define-fun |aalu_pinmux#19| ((state |aalu_pinmux_s|)) (_ BitVec 6) (bvsub #b100000 (concat #b0 (|aalu_pinmux#17| state)))) ; \windows[1].reverse
-(define-fun |aalu_pinmux#20| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 (|aalu_pinmux#16| state)) (concat #b00000000000000000000000000 (|aalu_pinmux#19| state)))) ; $aalu_pinmux.v:28$shr$318_Y
-(define-fun |aalu_pinmux#21| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#18| state) (|aalu_pinmux#20| state))) ; \mapped_oe[1]
-(define-fun |aalu_pinmux#22| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#15| state) (|aalu_pinmux#21| state))) ; $aalu_pinmux.v:35$and$23_Y
-(define-fun |aalu_pinmux#23| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#14| state) (|aalu_pinmux#22| state))) ; $aalu_pinmux.v:35$or$24_Y
-(define-fun |aalu_pinmux#24| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#15| state) (|aalu_pinmux#21| state))) ; $aalu_pinmux.v:37$or$29_Y
-(declare-fun |aalu_pinmux#25| (|aalu_pinmux_s|) (_ BitVec 8)) ; \engine_oe [7:0]
-(declare-fun |aalu_pinmux#26| (|aalu_pinmux_s|) (_ BitVec 5)) ; \win_base [4:0]
-(define-fun |aalu_pinmux#27| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 (|aalu_pinmux#25| state)) (concat #b000000000000000000000000000 (|aalu_pinmux#26| state)))) ; $aalu_pinmux.v:28$shl$309_Y
-(define-fun |aalu_pinmux#28| ((state |aalu_pinmux_s|)) (_ BitVec 6) (bvsub #b100000 (concat #b0 (|aalu_pinmux#26| state)))) ; \windows[0].reverse
-(define-fun |aalu_pinmux#29| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 (|aalu_pinmux#25| state)) (concat #b00000000000000000000000000 (|aalu_pinmux#28| state)))) ; $aalu_pinmux.v:28$shr$310_Y
-(define-fun |aalu_pinmux#30| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#27| state) (|aalu_pinmux#29| state))) ; \mapped_oe[0]
-(define-fun |aalu_pinmux#31| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#24| state) (|aalu_pinmux#30| state))) ; $aalu_pinmux.v:35$and$30_Y
-(define-fun |aalu_pinmux#32| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#23| state) (|aalu_pinmux#31| state))) ; $aalu_pinmux.v:35$or$31_Y
-(declare-fun |aalu_pinmux#33| (|aalu_pinmux_s|) (_ BitVec 1)) ; \rst
-(define-fun |aalu_pinmux#34| ((state |aalu_pinmux_s|)) (_ BitVec 32) (ite (= ((_ extract 0 0) (|aalu_pinmux#33| state)) #b1) #b00000000000000000000000000000000 (|aalu_pinmux#32| state))) ; \contention
+(define-fun |aalu_pinmux_n clk| ((state |aalu_pinmux_s|)) Bool (|aalu_pinmux#2| state))
+(declare-fun |aalu_pinmux#3| (|aalu_pinmux_s|) (_ BitVec 8)) ; \engine_oe [15:8]
+(declare-fun |aalu_pinmux#4| (|aalu_pinmux_s|) (_ BitVec 5)) ; \win_base [9:5]
+(define-fun |aalu_pinmux#5| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 (|aalu_pinmux#3| state)) (concat #b000000000000000000000000000 (|aalu_pinmux#4| state)))) ; $aalu_pinmux.v:28$shl$420_Y
+(define-fun |aalu_pinmux#6| ((state |aalu_pinmux_s|)) (_ BitVec 6) (bvsub #b100000 (concat #b0 (|aalu_pinmux#4| state)))) ; \windows[1].reverse
+(define-fun |aalu_pinmux#7| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 (|aalu_pinmux#3| state)) (concat #b00000000000000000000000000 (|aalu_pinmux#6| state)))) ; $aalu_pinmux.v:28$shr$421_Y
+(define-fun |aalu_pinmux#8| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#5| state) (|aalu_pinmux#7| state))) ; \mapped_oe[1]
+(declare-fun |aalu_pinmux#9| (|aalu_pinmux_s|) (_ BitVec 8)) ; \engine_oe [7:0]
+(declare-fun |aalu_pinmux#10| (|aalu_pinmux_s|) (_ BitVec 5)) ; \win_base [4:0]
+(define-fun |aalu_pinmux#11| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 (|aalu_pinmux#9| state)) (concat #b000000000000000000000000000 (|aalu_pinmux#10| state)))) ; $aalu_pinmux.v:28$shl$412_Y
+(define-fun |aalu_pinmux#12| ((state |aalu_pinmux_s|)) (_ BitVec 6) (bvsub #b100000 (concat #b0 (|aalu_pinmux#10| state)))) ; \windows[0].reverse
+(define-fun |aalu_pinmux#13| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 (|aalu_pinmux#9| state)) (concat #b00000000000000000000000000 (|aalu_pinmux#12| state)))) ; $aalu_pinmux.v:28$shr$413_Y
+(define-fun |aalu_pinmux#14| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#11| state) (|aalu_pinmux#13| state))) ; \mapped_oe[0]
+(define-fun |aalu_pinmux#15| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#8| state) (|aalu_pinmux#14| state))) ; $aalu_pinmux.v:35$and$227_Y
+(declare-fun |aalu_pinmux#16| (|aalu_pinmux_s|) (_ BitVec 1)) ; \rst
+(define-fun |aalu_pinmux#17| ((state |aalu_pinmux_s|)) (_ BitVec 32) (ite (= ((_ extract 0 0) (|aalu_pinmux#16| state)) #b1) #b00000000000000000000000000000000 (|aalu_pinmux#15| state))) ; \contention
 ; yosys-smt2-output contention 32
 ; yosys-smt2-wire contention 32
-(define-fun |aalu_pinmux_n contention| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#34| state))
-; yosys-smt2-anyinit aalu_pinmux#35 32 aalu_pinmux.v:12.5-15.8
-; yosys-smt2-witness {"offset": 0, "path": ["\\sync2"], "smtbool": false, "smtname": 35, "smtoffset": 0, "type": "init", "width": 32}
-(declare-fun |aalu_pinmux#35| (|aalu_pinmux_s|) (_ BitVec 32)) ; \sync2
-(define-fun |aalu_pinmux#36| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvlshr (|aalu_pinmux#35| state) (concat #b000000000000000000000000000 (|aalu_pinmux#26| state))))) ; $aalu_pinmux.v:25$shr$101_Y
-(define-fun |aalu_pinmux#37| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvshl (|aalu_pinmux#35| state) (concat #b00000000000000000000000000 (|aalu_pinmux#28| state))))) ; $aalu_pinmux.v:25$shl$102_Y
-(define-fun |aalu_pinmux#38| ((state |aalu_pinmux_s|)) (_ BitVec 8) (bvor (|aalu_pinmux#36| state) (|aalu_pinmux#37| state))) ; \windows[0].rotated_in
-(define-fun |aalu_pinmux#39| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvlshr (|aalu_pinmux#35| state) (concat #b000000000000000000000000000 (|aalu_pinmux#17| state))))) ; $aalu_pinmux.v:25$shr$105_Y
-(define-fun |aalu_pinmux#40| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvshl (|aalu_pinmux#35| state) (concat #b00000000000000000000000000 (|aalu_pinmux#19| state))))) ; $aalu_pinmux.v:25$shl$106_Y
-(define-fun |aalu_pinmux#41| ((state |aalu_pinmux_s|)) (_ BitVec 8) (bvor (|aalu_pinmux#39| state) (|aalu_pinmux#40| state))) ; \windows[1].rotated_in
-(define-fun |aalu_pinmux#42| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvlshr (|aalu_pinmux#35| state) (concat #b000000000000000000000000000 (|aalu_pinmux#9| state))))) ; $aalu_pinmux.v:25$shr$109_Y
-(define-fun |aalu_pinmux#43| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvshl (|aalu_pinmux#35| state) (concat #b00000000000000000000000000 (|aalu_pinmux#11| state))))) ; $aalu_pinmux.v:25$shl$110_Y
-(define-fun |aalu_pinmux#44| ((state |aalu_pinmux_s|)) (_ BitVec 8) (bvor (|aalu_pinmux#42| state) (|aalu_pinmux#43| state))) ; \windows[2].rotated_in
-(define-fun |aalu_pinmux#45| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvlshr (|aalu_pinmux#35| state) (concat #b000000000000000000000000000 (|aalu_pinmux#3| state))))) ; $aalu_pinmux.v:25$shr$113_Y
-(define-fun |aalu_pinmux#46| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvshl (|aalu_pinmux#35| state) (concat #b00000000000000000000000000 (|aalu_pinmux#5| state))))) ; $aalu_pinmux.v:25$shl$114_Y
-(define-fun |aalu_pinmux#47| ((state |aalu_pinmux_s|)) (_ BitVec 8) (bvor (|aalu_pinmux#45| state) (|aalu_pinmux#46| state))) ; \windows[3].rotated_in
-; yosys-smt2-output engine_in 32
-; yosys-smt2-wire engine_in 32
-(define-fun |aalu_pinmux_n engine_in| ((state |aalu_pinmux_s|)) (_ BitVec 32) (concat (|aalu_pinmux#47| state) (concat (|aalu_pinmux#44| state) (concat (|aalu_pinmux#41| state) (|aalu_pinmux#38| state)))))
-; yosys-smt2-input engine_oe 32
-; yosys-smt2-wire engine_oe 32
-; yosys-smt2-witness {"offset": 0, "path": ["\\engine_oe"], "smtbool": false, "smtname": "engine_oe", "smtoffset": 0, "type": "input", "width": 32}
-(define-fun |aalu_pinmux_n engine_oe| ((state |aalu_pinmux_s|)) (_ BitVec 32) (concat (|aalu_pinmux#2| state) (concat (|aalu_pinmux#8| state) (concat (|aalu_pinmux#16| state) (|aalu_pinmux#25| state)))))
-(declare-fun |aalu_pinmux#48| (|aalu_pinmux_s|) (_ BitVec 32)) ; \engine_out
-; yosys-smt2-input engine_out 32
-; yosys-smt2-wire engine_out 32
-; yosys-smt2-witness {"offset": 0, "path": ["\\engine_out"], "smtbool": false, "smtname": "engine_out", "smtoffset": 0, "type": "input", "width": 32}
-(define-fun |aalu_pinmux_n engine_out| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#48| state))
-; yosys-smt2-anyconst aalu_pinmux#49 5 aalu_pinmux.v:54.26-54.31 f_pin
-; yosys-smt2-witness {"offset": 0, "path": ["\\f_pin"], "smtbool": false, "smtname": 49, "smtoffset": 0, "type": "init", "width": 5}
-(declare-fun |aalu_pinmux#49| (|aalu_pinmux_s|) (_ BitVec 5)) ; \f_pin
-(define-fun |aalu_pinmux#50| ((state |aalu_pinmux_s|)) (_ BitVec 5) (bvsub (|aalu_pinmux#49| state) (|aalu_pinmux#26| state))) ; \f_engine[0].f_offset
-(define-fun |aalu_pinmux#51| ((state |aalu_pinmux_s|)) Bool (bvult (|aalu_pinmux#50| state) #b01000)) ; $aalu_pinmux.v:59$lt$117_Y
-(define-fun |aalu_pinmux#52| ((state |aalu_pinmux_s|)) (_ BitVec 1) ((_ extract 0 0) (ite (bvsge (concat #b00000000000000000000000000000 ((_ extract 2 0) (|aalu_pinmux#50| state))) #b00000000000000000000000000000000) (bvlshr (concat (|aalu_pinmux#2| state) (concat (|aalu_pinmux#8| state) (concat (|aalu_pinmux#16| state) (|aalu_pinmux#25| state)))) (concat #b00000000000000000000000000000 ((_ extract 2 0) (|aalu_pinmux#50| state)))) (bvshl (concat (|aalu_pinmux#2| state) (concat (|aalu_pinmux#8| state) (concat (|aalu_pinmux#16| state) (|aalu_pinmux#25| state)))) (bvneg (concat #b00000000000000000000000000000 ((_ extract 2 0) (|aalu_pinmux#50| state)))))))) ; $aalu_pinmux.v:59$shiftx$119_Y
-(define-fun |aalu_pinmux#53| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#51| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#52| state)) #b1) false))) ; \f_drive [0]
-(define-fun |aalu_pinmux#54| ((state |aalu_pinmux_s|)) (_ BitVec 5) (bvsub (|aalu_pinmux#49| state) (|aalu_pinmux#17| state))) ; \f_engine[1].f_offset
-(define-fun |aalu_pinmux#55| ((state |aalu_pinmux_s|)) Bool (bvult (|aalu_pinmux#54| state) #b01000)) ; $aalu_pinmux.v:59$lt$164_Y
-(define-fun |aalu_pinmux#56| ((state |aalu_pinmux_s|)) (_ BitVec 5) (bvadd #b01000 (concat #b00 ((_ extract 2 0) (|aalu_pinmux#54| state))))) ; $aalu_pinmux.v:59$add$165_Y
-(define-fun |aalu_pinmux#57| ((state |aalu_pinmux_s|)) (_ BitVec 1) ((_ extract 0 0) (ite (bvsge (concat #b000000000000000000000000000 (|aalu_pinmux#56| state)) #b00000000000000000000000000000000) (bvlshr (concat (|aalu_pinmux#2| state) (concat (|aalu_pinmux#8| state) (concat (|aalu_pinmux#16| state) (|aalu_pinmux#25| state)))) (concat #b000000000000000000000000000 (|aalu_pinmux#56| state))) (bvshl (concat (|aalu_pinmux#2| state) (concat (|aalu_pinmux#8| state) (concat (|aalu_pinmux#16| state) (|aalu_pinmux#25| state)))) (bvneg (concat #b000000000000000000000000000 (|aalu_pinmux#56| state))))))) ; $aalu_pinmux.v:59$shiftx$166_Y
-(define-fun |aalu_pinmux#58| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#55| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#57| state)) #b1) false))) ; \f_drive [1]
-(define-fun |aalu_pinmux#59| ((state |aalu_pinmux_s|)) (_ BitVec 5) (bvsub (|aalu_pinmux#49| state) (|aalu_pinmux#9| state))) ; \f_engine[2].f_offset
-(define-fun |aalu_pinmux#60| ((state |aalu_pinmux_s|)) Bool (bvult (|aalu_pinmux#59| state) #b01000)) ; $aalu_pinmux.v:59$lt$211_Y
-(define-fun |aalu_pinmux#61| ((state |aalu_pinmux_s|)) (_ BitVec 6) (bvadd #b010000 (concat #b000 ((_ extract 2 0) (|aalu_pinmux#59| state))))) ; $aalu_pinmux.v:59$add$212_Y
-(define-fun |aalu_pinmux#62| ((state |aalu_pinmux_s|)) (_ BitVec 1) ((_ extract 0 0) (ite (bvsge (concat #b00000000000000000000000000 (|aalu_pinmux#61| state)) #b00000000000000000000000000000000) (bvlshr (concat (|aalu_pinmux#2| state) (concat (|aalu_pinmux#8| state) (concat (|aalu_pinmux#16| state) (|aalu_pinmux#25| state)))) (concat #b00000000000000000000000000 (|aalu_pinmux#61| state))) (bvshl (concat (|aalu_pinmux#2| state) (concat (|aalu_pinmux#8| state) (concat (|aalu_pinmux#16| state) (|aalu_pinmux#25| state)))) (bvneg (concat #b00000000000000000000000000 (|aalu_pinmux#61| state))))))) ; $aalu_pinmux.v:59$shiftx$213_Y
-(define-fun |aalu_pinmux#63| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#60| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#62| state)) #b1) false))) ; \f_drive [2]
-(define-fun |aalu_pinmux#64| ((state |aalu_pinmux_s|)) (_ BitVec 5) (bvsub (|aalu_pinmux#49| state) (|aalu_pinmux#3| state))) ; \f_engine[3].f_offset
-(define-fun |aalu_pinmux#65| ((state |aalu_pinmux_s|)) Bool (bvult (|aalu_pinmux#64| state) #b01000)) ; $aalu_pinmux.v:59$lt$258_Y
-(define-fun |aalu_pinmux#66| ((state |aalu_pinmux_s|)) (_ BitVec 6) (bvadd #b011000 (concat #b000 ((_ extract 2 0) (|aalu_pinmux#64| state))))) ; $aalu_pinmux.v:59$add$259_Y
-(define-fun |aalu_pinmux#67| ((state |aalu_pinmux_s|)) (_ BitVec 1) ((_ extract 0 0) (ite (bvsge (concat #b00000000000000000000000000 (|aalu_pinmux#66| state)) #b00000000000000000000000000000000) (bvlshr (concat (|aalu_pinmux#2| state) (concat (|aalu_pinmux#8| state) (concat (|aalu_pinmux#16| state) (|aalu_pinmux#25| state)))) (concat #b00000000000000000000000000 (|aalu_pinmux#66| state))) (bvshl (concat (|aalu_pinmux#2| state) (concat (|aalu_pinmux#8| state) (concat (|aalu_pinmux#16| state) (|aalu_pinmux#25| state)))) (bvneg (concat #b00000000000000000000000000 (|aalu_pinmux#66| state))))))) ; $aalu_pinmux.v:59$shiftx$260_Y
-(define-fun |aalu_pinmux#68| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#65| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#67| state)) #b1) false))) ; \f_drive [3]
-; yosys-smt2-wire f_drive 4
-(define-fun |aalu_pinmux_n f_drive| ((state |aalu_pinmux_s|)) (_ BitVec 4) (concat (ite (|aalu_pinmux#68| state) #b1 #b0) (concat (ite (|aalu_pinmux#63| state) #b1 #b0) (concat (ite (|aalu_pinmux#58| state) #b1 #b0) (ite (|aalu_pinmux#53| state) #b1 #b0)))))
+(define-fun |aalu_pinmux_n contention| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#17| state))
+; yosys-smt2-anyinit aalu_pinmux#18 32 aalu_pinmux.v:12.5-15.8
+; yosys-smt2-witness {"offset": 0, "path": ["\\sync2"], "smtbool": false, "smtname": 18, "smtoffset": 0, "type": "init", "width": 32}
+(declare-fun |aalu_pinmux#18| (|aalu_pinmux_s|) (_ BitVec 32)) ; \sync2
+(define-fun |aalu_pinmux#19| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvlshr (|aalu_pinmux#18| state) (concat #b000000000000000000000000000 (|aalu_pinmux#10| state))))) ; $aalu_pinmux.v:25$shr$275_Y
+(define-fun |aalu_pinmux#20| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvshl (|aalu_pinmux#18| state) (concat #b00000000000000000000000000 (|aalu_pinmux#12| state))))) ; $aalu_pinmux.v:25$shl$276_Y
+(define-fun |aalu_pinmux#21| ((state |aalu_pinmux_s|)) (_ BitVec 8) (bvor (|aalu_pinmux#19| state) (|aalu_pinmux#20| state))) ; \windows[0].rotated_in
+(define-fun |aalu_pinmux#22| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvlshr (|aalu_pinmux#18| state) (concat #b000000000000000000000000000 (|aalu_pinmux#4| state))))) ; $aalu_pinmux.v:25$shr$279_Y
+(define-fun |aalu_pinmux#23| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (bvshl (|aalu_pinmux#18| state) (concat #b00000000000000000000000000 (|aalu_pinmux#6| state))))) ; $aalu_pinmux.v:25$shl$280_Y
+(define-fun |aalu_pinmux#24| ((state |aalu_pinmux_s|)) (_ BitVec 8) (bvor (|aalu_pinmux#22| state) (|aalu_pinmux#23| state))) ; \windows[1].rotated_in
+; yosys-smt2-output engine_in 16
+; yosys-smt2-wire engine_in 16
+(define-fun |aalu_pinmux_n engine_in| ((state |aalu_pinmux_s|)) (_ BitVec 16) (concat (|aalu_pinmux#24| state) (|aalu_pinmux#21| state)))
+; yosys-smt2-input engine_oe 16
+; yosys-smt2-wire engine_oe 16
+; yosys-smt2-witness {"offset": 0, "path": ["\\engine_oe"], "smtbool": false, "smtname": "engine_oe", "smtoffset": 0, "type": "input", "width": 16}
+(define-fun |aalu_pinmux_n engine_oe| ((state |aalu_pinmux_s|)) (_ BitVec 16) (concat (|aalu_pinmux#3| state) (|aalu_pinmux#9| state)))
+(declare-fun |aalu_pinmux#25| (|aalu_pinmux_s|) (_ BitVec 16)) ; \engine_out
+; yosys-smt2-input engine_out 16
+; yosys-smt2-wire engine_out 16
+; yosys-smt2-witness {"offset": 0, "path": ["\\engine_out"], "smtbool": false, "smtname": "engine_out", "smtoffset": 0, "type": "input", "width": 16}
+(define-fun |aalu_pinmux_n engine_out| ((state |aalu_pinmux_s|)) (_ BitVec 16) (|aalu_pinmux#25| state))
+; yosys-smt2-anyconst aalu_pinmux#26 5 aalu_pinmux.v:54.26-54.31 f_pin
+; yosys-smt2-witness {"offset": 0, "path": ["\\f_pin"], "smtbool": false, "smtname": 26, "smtoffset": 0, "type": "init", "width": 5}
+(declare-fun |aalu_pinmux#26| (|aalu_pinmux_s|) (_ BitVec 5)) ; \f_pin
+(define-fun |aalu_pinmux#27| ((state |aalu_pinmux_s|)) (_ BitVec 5) (bvsub (|aalu_pinmux#26| state) (|aalu_pinmux#10| state))) ; \f_engine[0].f_offset
+(define-fun |aalu_pinmux#28| ((state |aalu_pinmux_s|)) Bool (bvult (|aalu_pinmux#27| state) #b01000)) ; $aalu_pinmux.v:59$lt$283_Y
+(define-fun |aalu_pinmux#29| ((state |aalu_pinmux_s|)) (_ BitVec 1) ((_ extract 0 0) (ite (bvsge (concat #b00000000000000000000000000000 ((_ extract 2 0) (|aalu_pinmux#27| state))) #b00000000000000000000000000000000) (bvlshr (concat #b0000000000000000 (concat (|aalu_pinmux#3| state) (|aalu_pinmux#9| state))) (concat #b00000000000000000000000000000 ((_ extract 2 0) (|aalu_pinmux#27| state)))) (bvshl (concat #b0000000000000000 (concat (|aalu_pinmux#3| state) (|aalu_pinmux#9| state))) (bvneg (concat #b00000000000000000000000000000 ((_ extract 2 0) (|aalu_pinmux#27| state)))))))) ; $aalu_pinmux.v:59$shiftx$285_Y
+(define-fun |aalu_pinmux#30| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#28| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#29| state)) #b1) false))) ; \f_drive [0]
+(define-fun |aalu_pinmux#31| ((state |aalu_pinmux_s|)) (_ BitVec 5) (bvsub (|aalu_pinmux#26| state) (|aalu_pinmux#4| state))) ; \f_engine[1].f_offset
+(define-fun |aalu_pinmux#32| ((state |aalu_pinmux_s|)) Bool (bvult (|aalu_pinmux#31| state) #b01000)) ; $aalu_pinmux.v:59$lt$330_Y
+(define-fun |aalu_pinmux#33| ((state |aalu_pinmux_s|)) (_ BitVec 5) (bvadd #b01000 (concat #b00 ((_ extract 2 0) (|aalu_pinmux#31| state))))) ; $aalu_pinmux.v:59$add$331_Y
+(define-fun |aalu_pinmux#34| ((state |aalu_pinmux_s|)) (_ BitVec 1) ((_ extract 0 0) (ite (bvsge (concat #b000000000000000000000000000 (|aalu_pinmux#33| state)) #b00000000000000000000000000000000) (bvlshr (concat #b0000000000000000 (concat (|aalu_pinmux#3| state) (|aalu_pinmux#9| state))) (concat #b000000000000000000000000000 (|aalu_pinmux#33| state))) (bvshl (concat #b0000000000000000 (concat (|aalu_pinmux#3| state) (|aalu_pinmux#9| state))) (bvneg (concat #b000000000000000000000000000 (|aalu_pinmux#33| state))))))) ; $aalu_pinmux.v:59$shiftx$332_Y
+(define-fun |aalu_pinmux#35| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#32| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#34| state)) #b1) false))) ; \f_drive [1]
+; yosys-smt2-wire f_drive 2
+(define-fun |aalu_pinmux_n f_drive| ((state |aalu_pinmux_s|)) (_ BitVec 2) (concat (ite (|aalu_pinmux#35| state) #b1 #b0) (ite (|aalu_pinmux#30| state) #b1 #b0)))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$673"], "smtbool": false, "smtname": 36, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |aalu_pinmux#36| (|aalu_pinmux_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$673
+; yosys-smt2-register $auto$async2sync.cc:116:execute$673 1
+(define-fun |aalu_pinmux_n $auto$async2sync.cc:116:execute$673| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#36| state)) #b1))
 ; yosys-smt2-wire f_engine[0].f_offset 5
-(define-fun |aalu_pinmux_n f_engine[0].f_offset| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#50| state))
+(define-fun |aalu_pinmux_n f_engine[0].f_offset| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#27| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$667"], "smtbool": false, "smtname": 37, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |aalu_pinmux#37| (|aalu_pinmux_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$667
+; yosys-smt2-register $auto$async2sync.cc:116:execute$667 1
+(define-fun |aalu_pinmux_n $auto$async2sync.cc:116:execute$667| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#37| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:107:execute$669"], "smtbool": false, "smtname": 38, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |aalu_pinmux#38| (|aalu_pinmux_s|) (_ BitVec 1)) ; $auto$async2sync.cc:107:execute$669
+; yosys-smt2-register $auto$async2sync.cc:107:execute$669 1
+(define-fun |aalu_pinmux_n $auto$async2sync.cc:107:execute$669| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#38| state)) #b1))
 ; yosys-smt2-wire f_engine[1].f_offset 5
-(define-fun |aalu_pinmux_n f_engine[1].f_offset| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#54| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$726"], "smtbool": false, "smtname": 69, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |aalu_pinmux#69| (|aalu_pinmux_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$726
-; yosys-smt2-register $auto$async2sync.cc:116:execute$726 1
-(define-fun |aalu_pinmux_n $auto$async2sync.cc:116:execute$726| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#69| state)) #b1))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$738"], "smtbool": false, "smtname": 70, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |aalu_pinmux#70| (|aalu_pinmux_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$738
-; yosys-smt2-register $auto$async2sync.cc:116:execute$738 1
-(define-fun |aalu_pinmux_n $auto$async2sync.cc:116:execute$738| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#70| state)) #b1))
-; yosys-smt2-wire f_engine[2].f_offset 5
-(define-fun |aalu_pinmux_n f_engine[2].f_offset| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#59| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:107:execute$728"], "smtbool": false, "smtname": 71, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |aalu_pinmux#71| (|aalu_pinmux_s|) (_ BitVec 1)) ; $auto$async2sync.cc:107:execute$728
-; yosys-smt2-register $auto$async2sync.cc:107:execute$728 1
-(define-fun |aalu_pinmux_n $auto$async2sync.cc:107:execute$728| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#71| state)) #b1))
-; yosys-smt2-wire f_engine[3].f_offset 5
-(define-fun |aalu_pinmux_n f_engine[3].f_offset| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#64| state))
+(define-fun |aalu_pinmux_n f_engine[1].f_offset| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#31| state))
+; yosys-smt2-wire f_has_lower 2
+(define-fun |aalu_pinmux_n f_has_lower| ((state |aalu_pinmux_s|)) (_ BitVec 2) (concat (ite (|aalu_pinmux#30| state) #b1 #b0) #b0))
 ; yosys-smt2-wire f_pin 5
-(define-fun |aalu_pinmux_n f_pin| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#49| state))
-(declare-fun |aalu_pinmux#72| (|aalu_pinmux_s|) (_ BitVec 32)) ; \gpio_in
+(define-fun |aalu_pinmux_n f_pin| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#26| state))
+(declare-fun |aalu_pinmux#39| (|aalu_pinmux_s|) (_ BitVec 32)) ; \gpio_in
 ; yosys-smt2-input gpio_in 32
 ; yosys-smt2-wire gpio_in 32
 ; yosys-smt2-witness {"offset": 0, "path": ["\\gpio_in"], "smtbool": false, "smtname": "gpio_in", "smtoffset": 0, "type": "input", "width": 32}
-(define-fun |aalu_pinmux_n gpio_in| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#72| state))
-(define-fun |aalu_pinmux#73| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#24| state) (|aalu_pinmux#30| state))) ; $aalu_pinmux.v:37$or$36_Y
-(define-fun |aalu_pinmux#74| ((state |aalu_pinmux_s|)) (_ BitVec 32) (ite (= ((_ extract 0 0) (|aalu_pinmux#33| state)) #b1) #b00000000000000000000000000000000 (|aalu_pinmux#73| state))) ; \gpio_oe
+(define-fun |aalu_pinmux_n gpio_in| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#39| state))
+(define-fun |aalu_pinmux#40| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#8| state) (|aalu_pinmux#14| state))) ; $aalu_pinmux.v:37$or$233_Y
+(define-fun |aalu_pinmux#41| ((state |aalu_pinmux_s|)) (_ BitVec 32) (ite (= ((_ extract 0 0) (|aalu_pinmux#16| state)) #b1) #b00000000000000000000000000000000 (|aalu_pinmux#40| state))) ; \gpio_oe
 ; yosys-smt2-output gpio_oe 32
 ; yosys-smt2-wire gpio_oe 32
-(define-fun |aalu_pinmux_n gpio_oe| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#74| state))
-(define-fun |aalu_pinmux#75| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 ((_ extract 31 24) (|aalu_pinmux#48| state))) (concat #b000000000000000000000000000 (|aalu_pinmux#3| state)))) ; $aalu_pinmux.v:27$shl$329_Y
-(define-fun |aalu_pinmux#76| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 ((_ extract 31 24) (|aalu_pinmux#48| state))) (concat #b00000000000000000000000000 (|aalu_pinmux#5| state)))) ; $aalu_pinmux.v:27$shr$330_Y
-(define-fun |aalu_pinmux#77| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#75| state) (|aalu_pinmux#76| state))) ; \mapped_out[3]
-(define-fun |aalu_pinmux#78| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#77| state) (|aalu_pinmux#7| state))) ; $aalu_pinmux.v:36$and$13_Y
-(define-fun |aalu_pinmux#79| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvnot (|aalu_pinmux#13| state))) ; $aalu_pinmux.v:36$not$18_Y
-(define-fun |aalu_pinmux#80| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#78| state) (|aalu_pinmux#79| state))) ; $aalu_pinmux.v:36$and$19_Y
-(define-fun |aalu_pinmux#81| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 ((_ extract 23 16) (|aalu_pinmux#48| state))) (concat #b000000000000000000000000000 (|aalu_pinmux#9| state)))) ; $aalu_pinmux.v:27$shl$321_Y
-(define-fun |aalu_pinmux#82| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 ((_ extract 23 16) (|aalu_pinmux#48| state))) (concat #b00000000000000000000000000 (|aalu_pinmux#11| state)))) ; $aalu_pinmux.v:27$shr$322_Y
-(define-fun |aalu_pinmux#83| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#81| state) (|aalu_pinmux#82| state))) ; \mapped_out[2]
-(define-fun |aalu_pinmux#84| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#83| state) (|aalu_pinmux#13| state))) ; $aalu_pinmux.v:36$and$20_Y
-(define-fun |aalu_pinmux#85| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#80| state) (|aalu_pinmux#84| state))) ; $aalu_pinmux.v:36$or$21_Y
-(define-fun |aalu_pinmux#86| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvnot (|aalu_pinmux#21| state))) ; $aalu_pinmux.v:36$not$25_Y
-(define-fun |aalu_pinmux#87| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#85| state) (|aalu_pinmux#86| state))) ; $aalu_pinmux.v:36$and$26_Y
-(define-fun |aalu_pinmux#88| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 ((_ extract 15 8) (|aalu_pinmux#48| state))) (concat #b000000000000000000000000000 (|aalu_pinmux#17| state)))) ; $aalu_pinmux.v:27$shl$313_Y
-(define-fun |aalu_pinmux#89| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 ((_ extract 15 8) (|aalu_pinmux#48| state))) (concat #b00000000000000000000000000 (|aalu_pinmux#19| state)))) ; $aalu_pinmux.v:27$shr$314_Y
-(define-fun |aalu_pinmux#90| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#88| state) (|aalu_pinmux#89| state))) ; \mapped_out[1]
-(define-fun |aalu_pinmux#91| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#90| state) (|aalu_pinmux#21| state))) ; $aalu_pinmux.v:36$and$27_Y
-(define-fun |aalu_pinmux#92| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#87| state) (|aalu_pinmux#91| state))) ; $aalu_pinmux.v:36$or$28_Y
-(define-fun |aalu_pinmux#93| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvnot (|aalu_pinmux#30| state))) ; $aalu_pinmux.v:36$not$32_Y
-(define-fun |aalu_pinmux#94| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#92| state) (|aalu_pinmux#93| state))) ; $aalu_pinmux.v:36$and$33_Y
-(define-fun |aalu_pinmux#95| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 ((_ extract 7 0) (|aalu_pinmux#48| state))) (concat #b000000000000000000000000000 (|aalu_pinmux#26| state)))) ; $aalu_pinmux.v:27$shl$305_Y
-(define-fun |aalu_pinmux#96| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 ((_ extract 7 0) (|aalu_pinmux#48| state))) (concat #b00000000000000000000000000 (|aalu_pinmux#28| state)))) ; $aalu_pinmux.v:27$shr$306_Y
-(define-fun |aalu_pinmux#97| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#95| state) (|aalu_pinmux#96| state))) ; \mapped_out[0]
-(define-fun |aalu_pinmux#98| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#97| state) (|aalu_pinmux#30| state))) ; $aalu_pinmux.v:36$and$34_Y
-(define-fun |aalu_pinmux#99| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#94| state) (|aalu_pinmux#98| state))) ; $aalu_pinmux.v:36$or$35_Y
-(define-fun |aalu_pinmux#100| ((state |aalu_pinmux_s|)) (_ BitVec 32) (ite (= ((_ extract 0 0) (|aalu_pinmux#33| state)) #b1) #b00000000000000000000000000000000 (|aalu_pinmux#99| state))) ; \gpio_out
+(define-fun |aalu_pinmux_n gpio_oe| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#41| state))
+(define-fun |aalu_pinmux#42| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 ((_ extract 15 8) (|aalu_pinmux#25| state))) (concat #b000000000000000000000000000 (|aalu_pinmux#4| state)))) ; $aalu_pinmux.v:27$shl$416_Y
+(define-fun |aalu_pinmux#43| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 ((_ extract 15 8) (|aalu_pinmux#25| state))) (concat #b00000000000000000000000000 (|aalu_pinmux#6| state)))) ; $aalu_pinmux.v:27$shr$417_Y
+(define-fun |aalu_pinmux#44| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#42| state) (|aalu_pinmux#43| state))) ; \mapped_out[1]
+(define-fun |aalu_pinmux#45| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#44| state) (|aalu_pinmux#8| state))) ; $aalu_pinmux.v:36$and$224_Y
+(define-fun |aalu_pinmux#46| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvnot (|aalu_pinmux#14| state))) ; $aalu_pinmux.v:36$not$229_Y
+(define-fun |aalu_pinmux#47| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#45| state) (|aalu_pinmux#46| state))) ; $aalu_pinmux.v:36$and$230_Y
+(define-fun |aalu_pinmux#48| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvshl (concat #b000000000000000000000000 ((_ extract 7 0) (|aalu_pinmux#25| state))) (concat #b000000000000000000000000000 (|aalu_pinmux#10| state)))) ; $aalu_pinmux.v:27$shl$408_Y
+(define-fun |aalu_pinmux#49| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvlshr (concat #b000000000000000000000000 ((_ extract 7 0) (|aalu_pinmux#25| state))) (concat #b00000000000000000000000000 (|aalu_pinmux#12| state)))) ; $aalu_pinmux.v:27$shr$409_Y
+(define-fun |aalu_pinmux#50| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#48| state) (|aalu_pinmux#49| state))) ; \mapped_out[0]
+(define-fun |aalu_pinmux#51| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvand (|aalu_pinmux#50| state) (|aalu_pinmux#14| state))) ; $aalu_pinmux.v:36$and$231_Y
+(define-fun |aalu_pinmux#52| ((state |aalu_pinmux_s|)) (_ BitVec 32) (bvor (|aalu_pinmux#47| state) (|aalu_pinmux#51| state))) ; $aalu_pinmux.v:36$or$232_Y
+(define-fun |aalu_pinmux#53| ((state |aalu_pinmux_s|)) (_ BitVec 32) (ite (= ((_ extract 0 0) (|aalu_pinmux#16| state)) #b1) #b00000000000000000000000000000000 (|aalu_pinmux#52| state))) ; \gpio_out
 ; yosys-smt2-output gpio_out 32
 ; yosys-smt2-wire gpio_out 32
-(define-fun |aalu_pinmux_n gpio_out| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#100| state))
+(define-fun |aalu_pinmux_n gpio_out| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#53| state))
 ; yosys-smt2-output gpio_sync 32
 ; yosys-smt2-wire gpio_sync 32
-(define-fun |aalu_pinmux_n gpio_sync| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#35| state))
+(define-fun |aalu_pinmux_n gpio_sync| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#18| state))
 ; yosys-smt2-wire mapped_oe[0] 32
-(define-fun |aalu_pinmux_n mapped_oe[0]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#30| state))
+(define-fun |aalu_pinmux_n mapped_oe[0]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#14| state))
 ; yosys-smt2-wire mapped_oe[1] 32
-(define-fun |aalu_pinmux_n mapped_oe[1]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#21| state))
-; yosys-smt2-wire mapped_oe[2] 32
-(define-fun |aalu_pinmux_n mapped_oe[2]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#13| state))
-; yosys-smt2-wire mapped_oe[3] 32
-(define-fun |aalu_pinmux_n mapped_oe[3]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#7| state))
+(define-fun |aalu_pinmux_n mapped_oe[1]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#8| state))
 ; yosys-smt2-wire mapped_out[0] 32
-(define-fun |aalu_pinmux_n mapped_out[0]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#97| state))
+(define-fun |aalu_pinmux_n mapped_out[0]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#50| state))
 ; yosys-smt2-wire mapped_out[1] 32
-(define-fun |aalu_pinmux_n mapped_out[1]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#90| state))
-; yosys-smt2-wire mapped_out[2] 32
-(define-fun |aalu_pinmux_n mapped_out[2]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#83| state))
-; yosys-smt2-wire mapped_out[3] 32
-(define-fun |aalu_pinmux_n mapped_out[3]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#77| state))
+(define-fun |aalu_pinmux_n mapped_out[1]| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#44| state))
 ; yosys-smt2-input rst 1
 ; yosys-smt2-wire rst 1
 ; yosys-smt2-witness {"offset": 0, "path": ["\\rst"], "smtbool": false, "smtname": "rst", "smtoffset": 0, "type": "input", "width": 1}
-(define-fun |aalu_pinmux_n rst| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#33| state)) #b1))
-; yosys-smt2-anyinit aalu_pinmux#101 32 aalu_pinmux.v:12.5-15.8
-; yosys-smt2-witness {"offset": 0, "path": ["\\sync1"], "smtbool": false, "smtname": 101, "smtoffset": 0, "type": "init", "width": 32}
-(declare-fun |aalu_pinmux#101| (|aalu_pinmux_s|) (_ BitVec 32)) ; \sync1
+(define-fun |aalu_pinmux_n rst| ((state |aalu_pinmux_s|)) Bool (= ((_ extract 0 0) (|aalu_pinmux#16| state)) #b1))
+; yosys-smt2-anyinit aalu_pinmux#54 32 aalu_pinmux.v:12.5-15.8
+; yosys-smt2-witness {"offset": 0, "path": ["\\sync1"], "smtbool": false, "smtname": 54, "smtoffset": 0, "type": "init", "width": 32}
+(declare-fun |aalu_pinmux#54| (|aalu_pinmux_s|) (_ BitVec 32)) ; \sync1
 ; yosys-smt2-register sync1 32
 ; yosys-smt2-wire sync1 32
-(define-fun |aalu_pinmux_n sync1| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#101| state))
+(define-fun |aalu_pinmux_n sync1| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#54| state))
 ; yosys-smt2-register sync2 32
 ; yosys-smt2-wire sync2 32
-(define-fun |aalu_pinmux_n sync2| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#35| state))
-; yosys-smt2-input win_base 20
-; yosys-smt2-wire win_base 20
-; yosys-smt2-witness {"offset": 0, "path": ["\\win_base"], "smtbool": false, "smtname": "win_base", "smtoffset": 0, "type": "input", "width": 20}
-(define-fun |aalu_pinmux_n win_base| ((state |aalu_pinmux_s|)) (_ BitVec 20) (concat (|aalu_pinmux#3| state) (concat (|aalu_pinmux#9| state) (concat (|aalu_pinmux#17| state) (|aalu_pinmux#26| state)))))
+(define-fun |aalu_pinmux_n sync2| ((state |aalu_pinmux_s|)) (_ BitVec 32) (|aalu_pinmux#18| state))
+; yosys-smt2-input win_base 10
+; yosys-smt2-wire win_base 10
+; yosys-smt2-witness {"offset": 0, "path": ["\\win_base"], "smtbool": false, "smtname": "win_base", "smtoffset": 0, "type": "input", "width": 10}
+(define-fun |aalu_pinmux_n win_base| ((state |aalu_pinmux_s|)) (_ BitVec 10) (concat (|aalu_pinmux#4| state) (|aalu_pinmux#10| state)))
 ; yosys-smt2-wire windows[0].base 5
-(define-fun |aalu_pinmux_n windows[0].base| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#26| state))
+(define-fun |aalu_pinmux_n windows[0].base| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#10| state))
 ; yosys-smt2-wire windows[0].data 8
-(define-fun |aalu_pinmux_n windows[0].data| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (|aalu_pinmux#48| state)))
+(define-fun |aalu_pinmux_n windows[0].data| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 7 0) (|aalu_pinmux#25| state)))
 ; yosys-smt2-wire windows[0].oe 8
-(define-fun |aalu_pinmux_n windows[0].oe| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#25| state))
+(define-fun |aalu_pinmux_n windows[0].oe| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#9| state))
 ; yosys-smt2-wire windows[0].reverse 6
-(define-fun |aalu_pinmux_n windows[0].reverse| ((state |aalu_pinmux_s|)) (_ BitVec 6) (|aalu_pinmux#28| state))
+(define-fun |aalu_pinmux_n windows[0].reverse| ((state |aalu_pinmux_s|)) (_ BitVec 6) (|aalu_pinmux#12| state))
 ; yosys-smt2-wire windows[0].rotated_in 8
-(define-fun |aalu_pinmux_n windows[0].rotated_in| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#38| state))
+(define-fun |aalu_pinmux_n windows[0].rotated_in| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#21| state))
 ; yosys-smt2-wire windows[1].base 5
-(define-fun |aalu_pinmux_n windows[1].base| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#17| state))
+(define-fun |aalu_pinmux_n windows[1].base| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#4| state))
 ; yosys-smt2-wire windows[1].data 8
-(define-fun |aalu_pinmux_n windows[1].data| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 15 8) (|aalu_pinmux#48| state)))
+(define-fun |aalu_pinmux_n windows[1].data| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 15 8) (|aalu_pinmux#25| state)))
 ; yosys-smt2-wire windows[1].oe 8
-(define-fun |aalu_pinmux_n windows[1].oe| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#16| state))
+(define-fun |aalu_pinmux_n windows[1].oe| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#3| state))
 ; yosys-smt2-wire windows[1].reverse 6
-(define-fun |aalu_pinmux_n windows[1].reverse| ((state |aalu_pinmux_s|)) (_ BitVec 6) (|aalu_pinmux#19| state))
+(define-fun |aalu_pinmux_n windows[1].reverse| ((state |aalu_pinmux_s|)) (_ BitVec 6) (|aalu_pinmux#6| state))
 ; yosys-smt2-wire windows[1].rotated_in 8
-(define-fun |aalu_pinmux_n windows[1].rotated_in| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#41| state))
-; yosys-smt2-wire windows[2].base 5
-(define-fun |aalu_pinmux_n windows[2].base| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#9| state))
-; yosys-smt2-wire windows[2].data 8
-(define-fun |aalu_pinmux_n windows[2].data| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 23 16) (|aalu_pinmux#48| state)))
-; yosys-smt2-wire windows[2].oe 8
-(define-fun |aalu_pinmux_n windows[2].oe| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#8| state))
-; yosys-smt2-wire windows[2].reverse 6
-(define-fun |aalu_pinmux_n windows[2].reverse| ((state |aalu_pinmux_s|)) (_ BitVec 6) (|aalu_pinmux#11| state))
-; yosys-smt2-wire windows[2].rotated_in 8
-(define-fun |aalu_pinmux_n windows[2].rotated_in| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#44| state))
-; yosys-smt2-wire windows[3].base 5
-(define-fun |aalu_pinmux_n windows[3].base| ((state |aalu_pinmux_s|)) (_ BitVec 5) (|aalu_pinmux#3| state))
-; yosys-smt2-wire windows[3].data 8
-(define-fun |aalu_pinmux_n windows[3].data| ((state |aalu_pinmux_s|)) (_ BitVec 8) ((_ extract 31 24) (|aalu_pinmux#48| state)))
-; yosys-smt2-wire windows[3].oe 8
-(define-fun |aalu_pinmux_n windows[3].oe| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#2| state))
-; yosys-smt2-wire windows[3].reverse 6
-(define-fun |aalu_pinmux_n windows[3].reverse| ((state |aalu_pinmux_s|)) (_ BitVec 6) (|aalu_pinmux#5| state))
-; yosys-smt2-wire windows[3].rotated_in 8
-(define-fun |aalu_pinmux_n windows[3].rotated_in| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#47| state))
-(define-fun |aalu_pinmux#102| ((state |aalu_pinmux_s|)) (_ BitVec 1) (bvnot (ite (|aalu_pinmux#1| state) #b1 #b0))) ; $auto$rtlil.cc:3198:Not$967
-; yosys-smt2-assume 0 $auto$formalff.cc:987:execute$968
-(define-fun |aalu_pinmux_u 0| ((state |aalu_pinmux_s|)) Bool (or (= ((_ extract 0 0) (|aalu_pinmux#102| state)) #b1) (not true))) ; $auto$formalff.cc:987:execute$968
-; yosys-smt2-cover 0 _witness_.check_aalu_pinmux_v_75_cover_87 aalu_pinmux.v:75.5-75.51
-(define-fun |aalu_pinmux_c 0| ((state |aalu_pinmux_s|)) Bool (and (= ((_ extract 0 0) (|aalu_pinmux#69| state)) #b1) (= ((_ extract 0 0) (|aalu_pinmux#71| state)) #b1))) ; _witness_.check_aalu_pinmux_v_75_cover_87
-; yosys-smt2-cover 1 _witness_.check_aalu_pinmux_v_76_cover_91 aalu_pinmux.v:76.5-76.48
-(define-fun |aalu_pinmux_c 1| ((state |aalu_pinmux_s|)) Bool (and (= ((_ extract 0 0) (|aalu_pinmux#0| state)) #b1) (= ((_ extract 0 0) (|aalu_pinmux#71| state)) #b1))) ; _witness_.check_aalu_pinmux_v_76_cover_91
-; yosys-smt2-cover 2 _witness_.check_aalu_pinmux_v_77_cover_95 aalu_pinmux.v:77.5-77.59
-(define-fun |aalu_pinmux_c 2| ((state |aalu_pinmux_s|)) Bool (and (= ((_ extract 0 0) (|aalu_pinmux#70| state)) #b1) (= ((_ extract 0 0) (|aalu_pinmux#71| state)) #b1))) ; _witness_.check_aalu_pinmux_v_77_cover_95
-(define-fun |aalu_pinmux#103| ((state |aalu_pinmux_s|)) (_ BitVec 32) (ite (= ((_ extract 0 0) (|aalu_pinmux#33| state)) #b1) #b00000000000000000000000000000000 (|aalu_pinmux#72| state))) ; $0\sync1[31:0]
-(define-fun |aalu_pinmux#104| ((state |aalu_pinmux_s|)) (_ BitVec 1) (ite (= ((_ extract 0 0) (|aalu_pinmux#33| state)) #b1) #b0 #b1)) ; $aalu_pinmux.v:68$assert$65_EN
-(define-fun |aalu_pinmux#105| ((state |aalu_pinmux_s|)) Bool (= (|aalu_pinmux#26| state) #b11111)) ; $aalu_pinmux.v:77$eq$96_Y
-(define-fun |aalu_pinmux#106| ((state |aalu_pinmux_s|)) Bool (not (or  (= ((_ extract 0 0) (|aalu_pinmux#49| state)) #b1) (= ((_ extract 1 1) (|aalu_pinmux#49| state)) #b1) (= ((_ extract 2 2) (|aalu_pinmux#49| state)) #b1) (= ((_ extract 3 3) (|aalu_pinmux#49| state)) #b1) (= ((_ extract 4 4) (|aalu_pinmux#49| state)) #b1)))) ; $aalu_pinmux.v:77$eq$97_Y
-(define-fun |aalu_pinmux#107| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#105| state) false) (or  (|aalu_pinmux#106| state) false))) ; $aalu_pinmux.v:77$logic_and$98_Y
-(define-fun |aalu_pinmux#108| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#107| state) false) (or  (|aalu_pinmux#53| state) false))) ; $aalu_pinmux.v:77$logic_and$99_Y
-(define-fun |aalu_pinmux#109| ((state |aalu_pinmux_s|)) Bool (= (concat (ite (|aalu_pinmux#68| state) #b1 #b0) (concat (ite (|aalu_pinmux#63| state) #b1 #b0) (concat (ite (|aalu_pinmux#58| state) #b1 #b0) (ite (|aalu_pinmux#53| state) #b1 #b0)))) #b1111)) ; $aalu_pinmux.v:75$eq$88_Y
-(define-fun |aalu_pinmux#110| ((state |aalu_pinmux_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|aalu_pinmux#34| state) (concat #b000000000000000000000000000 (|aalu_pinmux#49| state))))) ; $aalu_pinmux.v:69$shiftx$70_Y
-(define-fun |aalu_pinmux#111| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#109| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#110| state)) #b1) false))) ; $aalu_pinmux.v:75$logic_and$90_Y
-(define-fun |aalu_pinmux#112| ((state |aalu_pinmux_s|)) (_ BitVec 32) (ite (= ((_ extract 0 0) (|aalu_pinmux#33| state)) #b1) #b00000000000000000000000000000000 (|aalu_pinmux#101| state))) ; $0\sync2[31:0]
-(define-fun |aalu_pinmux#113| ((state |aalu_pinmux_s|)) Bool (= (concat (ite (|aalu_pinmux#68| state) #b1 #b0) (concat (ite (|aalu_pinmux#63| state) #b1 #b0) (concat (ite (|aalu_pinmux#58| state) #b1 #b0) (ite (|aalu_pinmux#53| state) #b1 #b0)))) #b1000)) ; $aalu_pinmux.v:76$eq$92_Y
-(define-fun |aalu_pinmux#114| ((state |aalu_pinmux_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|aalu_pinmux#74| state) (concat #b000000000000000000000000000 (|aalu_pinmux#49| state))))) ; $aalu_pinmux.v:68$shiftx$66_Y
-(define-fun |aalu_pinmux#115| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#113| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#114| state)) #b1) false))) ; $aalu_pinmux.v:76$logic_and$94_Y
+(define-fun |aalu_pinmux_n windows[1].rotated_in| ((state |aalu_pinmux_s|)) (_ BitVec 8) (|aalu_pinmux#24| state))
+(define-fun |aalu_pinmux#55| ((state |aalu_pinmux_s|)) (_ BitVec 1) (bvnot (ite (|aalu_pinmux#2| state) #b1 #b0))) ; $auto$rtlil.cc:3198:Not$815
+; yosys-smt2-assume 0 $auto$formalff.cc:987:execute$816
+(define-fun |aalu_pinmux_u 0| ((state |aalu_pinmux_s|)) Bool (or (= ((_ extract 0 0) (|aalu_pinmux#55| state)) #b1) (not true))) ; $auto$formalff.cc:987:execute$816
+; yosys-smt2-cover 0 _witness_.check_aalu_pinmux_v_75_cover_383 aalu_pinmux.v:75.9-75.67
+(define-fun |aalu_pinmux_c 0| ((state |aalu_pinmux_s|)) Bool (and (= ((_ extract 0 0) (|aalu_pinmux#0| state)) #b1) (= ((_ extract 0 0) (|aalu_pinmux#38| state)) #b1))) ; _witness_.check_aalu_pinmux_v_75_cover_383
+; yosys-smt2-cover 1 _witness_.check_aalu_pinmux_v_75_cover_396 aalu_pinmux.v:75.9-75.67
+(define-fun |aalu_pinmux_c 1| ((state |aalu_pinmux_s|)) Bool (and (= ((_ extract 0 0) (|aalu_pinmux#1| state)) #b1) (= ((_ extract 0 0) (|aalu_pinmux#38| state)) #b1))) ; _witness_.check_aalu_pinmux_v_75_cover_396
+; yosys-smt2-cover 2 _witness_.check_aalu_pinmux_v_82_cover_269 aalu_pinmux.v:82.5-82.59
+(define-fun |aalu_pinmux_c 2| ((state |aalu_pinmux_s|)) Bool (and (= ((_ extract 0 0) (|aalu_pinmux#37| state)) #b1) (= ((_ extract 0 0) (|aalu_pinmux#38| state)) #b1))) ; _witness_.check_aalu_pinmux_v_82_cover_269
+; yosys-smt2-cover 3 _witness_.check_aalu_pinmux_v_86_cover_403 aalu_pinmux.v:86.9-86.47
+(define-fun |aalu_pinmux_c 3| ((state |aalu_pinmux_s|)) Bool (and (= ((_ extract 0 0) (|aalu_pinmux#36| state)) #b1) (= ((_ extract 0 0) (|aalu_pinmux#38| state)) #b1))) ; _witness_.check_aalu_pinmux_v_86_cover_403
+(define-fun |aalu_pinmux#56| ((state |aalu_pinmux_s|)) (_ BitVec 32) (ite (= ((_ extract 0 0) (|aalu_pinmux#16| state)) #b1) #b00000000000000000000000000000000 (|aalu_pinmux#39| state))) ; $0\sync1[31:0]
+(define-fun |aalu_pinmux#57| ((state |aalu_pinmux_s|)) (_ BitVec 1) (ite (= ((_ extract 0 0) (|aalu_pinmux#16| state)) #b1) #b0 #b1)) ; $aalu_pinmux.v:75$cover$383_EN
+(define-fun |aalu_pinmux#58| ((state |aalu_pinmux_s|)) Bool (= (|aalu_pinmux#10| state) #b11111)) ; $aalu_pinmux.v:82$eq$270_Y
+(define-fun |aalu_pinmux#59| ((state |aalu_pinmux_s|)) Bool (not (or  (= ((_ extract 0 0) (|aalu_pinmux#26| state)) #b1) (= ((_ extract 1 1) (|aalu_pinmux#26| state)) #b1) (= ((_ extract 2 2) (|aalu_pinmux#26| state)) #b1) (= ((_ extract 3 3) (|aalu_pinmux#26| state)) #b1) (= ((_ extract 4 4) (|aalu_pinmux#26| state)) #b1)))) ; $aalu_pinmux.v:82$eq$271_Y
+(define-fun |aalu_pinmux#60| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#58| state) false) (or  (|aalu_pinmux#59| state) false))) ; $aalu_pinmux.v:82$logic_and$272_Y
+(define-fun |aalu_pinmux#61| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#60| state) false) (or  (|aalu_pinmux#30| state) false))) ; $aalu_pinmux.v:82$logic_and$273_Y
+(define-fun |aalu_pinmux#62| ((state |aalu_pinmux_s|)) Bool (and  (|aalu_pinmux#30| state) (|aalu_pinmux#35| state))) ; $aalu_pinmux.v:86$reduce_and$404_Y
+(define-fun |aalu_pinmux#63| ((state |aalu_pinmux_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|aalu_pinmux#17| state) (concat #b000000000000000000000000000 (|aalu_pinmux#26| state))))) ; $aalu_pinmux.v:80$shiftx$260_Y
+(define-fun |aalu_pinmux#64| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#62| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#63| state)) #b1) false))) ; $aalu_pinmux.v:86$logic_and$406_Y
+(define-fun |aalu_pinmux#65| ((state |aalu_pinmux_s|)) (_ BitVec 32) (ite (= ((_ extract 0 0) (|aalu_pinmux#16| state)) #b1) #b00000000000000000000000000000000 (|aalu_pinmux#54| state))) ; $0\sync2[31:0]
+(define-fun |aalu_pinmux#66| ((state |aalu_pinmux_s|)) Bool (not (or  (|aalu_pinmux#30| state) false))) ; $aalu_pinmux.v:73$logic_not$391_Y
+(define-fun |aalu_pinmux#67| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#35| state) false) (or  (|aalu_pinmux#66| state) false))) ; $aalu_pinmux.v:73$logic_and$392_Y
+(define-fun |aalu_pinmux#68| ((state |aalu_pinmux_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|aalu_pinmux#41| state) (concat #b000000000000000000000000000 (|aalu_pinmux#26| state))))) ; $aalu_pinmux.v:75$shiftx$386_Y
+(define-fun |aalu_pinmux#69| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#67| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#68| state)) #b1) false))) ; $aalu_pinmux.v:75$logic_and$400_Y
+(define-fun |aalu_pinmux#70| ((state |aalu_pinmux_s|)) Bool (and (or  (|aalu_pinmux#30| state) false) (or  (= ((_ extract 0 0) (|aalu_pinmux#68| state)) #b1) false))) ; $aalu_pinmux.v:75$logic_and$387_Y
 (define-fun |aalu_pinmux_a| ((state |aalu_pinmux_s|)) Bool true)
 (define-fun |aalu_pinmux_u| ((state |aalu_pinmux_s|)) Bool 
   (|aalu_pinmux_u 0| state)
 )
 (define-fun |aalu_pinmux_i| ((state |aalu_pinmux_s|)) Bool (and
-  (= (= ((_ extract 0 0) (|aalu_pinmux#0| state)) #b1) true) ; $auto$async2sync.cc:116:execute$732
-  (= (= ((_ extract 0 0) (|aalu_pinmux#69| state)) #b1) true) ; $auto$async2sync.cc:116:execute$726
-  (= (= ((_ extract 0 0) (|aalu_pinmux#70| state)) #b1) true) ; $auto$async2sync.cc:116:execute$738
-  (= (= ((_ extract 0 0) (|aalu_pinmux#71| state)) #b1) false) ; $auto$async2sync.cc:107:execute$728
+  (= (= ((_ extract 0 0) (|aalu_pinmux#0| state)) #b1) true) ; $auto$async2sync.cc:116:execute$637
+  (= (= ((_ extract 0 0) (|aalu_pinmux#1| state)) #b1) true) ; $auto$async2sync.cc:116:execute$643
+  (= (= ((_ extract 0 0) (|aalu_pinmux#36| state)) #b1) true) ; $auto$async2sync.cc:116:execute$673
+  (= (= ((_ extract 0 0) (|aalu_pinmux#37| state)) #b1) true) ; $auto$async2sync.cc:116:execute$667
+  (= (= ((_ extract 0 0) (|aalu_pinmux#38| state)) #b1) false) ; $auto$async2sync.cc:107:execute$669
 ))
 (define-fun |aalu_pinmux_h| ((state |aalu_pinmux_s|)) Bool true)
 (define-fun |aalu_pinmux_t| ((state |aalu_pinmux_s|) (next_state |aalu_pinmux_s|)) Bool (and
-  (= (|aalu_pinmux#103| state) (|aalu_pinmux#101| next_state)) ; $procdff$438 \sync1
-  (= (|aalu_pinmux#104| state) (|aalu_pinmux#71| next_state)) ; $auto$async2sync.cc:110:execute$730 $auto$async2sync.cc:107:execute$728
-  (= (ite (|aalu_pinmux#108| state) #b1 #b0) (|aalu_pinmux#70| next_state)) ; $auto$async2sync.cc:118:execute$739 $auto$async2sync.cc:116:execute$738
-  (= (ite (|aalu_pinmux#111| state) #b1 #b0) (|aalu_pinmux#69| next_state)) ; $auto$async2sync.cc:118:execute$727 $auto$async2sync.cc:116:execute$726
-  (= (|aalu_pinmux#49| state) (|aalu_pinmux#49| next_state)) ; $anyconst$55 \f_pin
-  (= (|aalu_pinmux#112| state) (|aalu_pinmux#35| next_state)) ; $procdff$439 \sync2
-  (= (ite (|aalu_pinmux#115| state) #b1 #b0) (|aalu_pinmux#0| next_state)) ; $auto$async2sync.cc:118:execute$733 $auto$async2sync.cc:116:execute$732
+  (= (|aalu_pinmux#56| state) (|aalu_pinmux#54| next_state)) ; $procdff$487 \sync1
+  (= (|aalu_pinmux#57| state) (|aalu_pinmux#38| next_state)) ; $auto$async2sync.cc:110:execute$671 $auto$async2sync.cc:107:execute$669
+  (= (ite (|aalu_pinmux#61| state) #b1 #b0) (|aalu_pinmux#37| next_state)) ; $auto$async2sync.cc:118:execute$668 $auto$async2sync.cc:116:execute$667
+  (= (ite (|aalu_pinmux#64| state) #b1 #b0) (|aalu_pinmux#36| next_state)) ; $auto$async2sync.cc:118:execute$674 $auto$async2sync.cc:116:execute$673
+  (= (|aalu_pinmux#26| state) (|aalu_pinmux#26| next_state)) ; $anyconst$252 \f_pin
+  (= (|aalu_pinmux#65| state) (|aalu_pinmux#18| next_state)) ; $procdff$488 \sync2
+  (= (ite (|aalu_pinmux#69| state) #b1 #b0) (|aalu_pinmux#1| next_state)) ; $auto$async2sync.cc:118:execute$644 $auto$async2sync.cc:116:execute$643
+  (= (ite (|aalu_pinmux#70| state) #b1 #b0) (|aalu_pinmux#0| next_state)) ; $auto$async2sync.cc:118:execute$638 $auto$async2sync.cc:116:execute$637
 )) ; end of module aalu_pinmux
 ; yosys-smt2-topmod aalu_pinmux
 ; end of yosys output

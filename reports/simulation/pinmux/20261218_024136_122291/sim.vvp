@@ -1,0 +1,171 @@
+#! 
+:ivl_version "14.0 (devel)" "(s20260301-1548-gda458dc92-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\OSS-CA~1\lib\ivl\system.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\va_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2009.vpi";
+S_0000029b97d1e130 .scope package, "$unit" "$unit" 2 1;
+ .timescale -9 -12;
+S_0000029b97d63f30 .scope module, "aalu_pinmux" "aalu_pinmux" 3 2;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /INPUT 1 "rst";
+    .port_info 2 /INPUT 5 "win_base";
+    .port_info 3 /INPUT 8 "engine_out";
+    .port_info 4 /INPUT 8 "engine_oe";
+    .port_info 5 /INPUT 32 "gpio_in";
+    .port_info 6 /OUTPUT 32 "gpio_sync";
+    .port_info 7 /OUTPUT 8 "engine_in";
+    .port_info 8 /OUTPUT 32 "gpio_out";
+    .port_info 9 /OUTPUT 32 "gpio_oe";
+    .port_info 10 /OUTPUT 32 "contention";
+P_0000029b97d61da0 .param/l "NUM_ENGINES" 0 3 2, +C4<00000000000000000000000000000001>;
+L_0000029b97e691a0 .functor BUFZ 32, v0000029b97dc8170_0, C4<00000000000000000000000000000000>, C4<00000000000000000000000000000000>, C4<00000000000000000000000000000000>;
+o0000029b97d772b8 .functor BUFZ 1, c4<z>; HiZ drive
+v0000029b97dc6460_0 .net "clk", o0000029b97d772b8;  0 drivers
+v0000029b97dc63b0_0 .var "contention", 31 0;
+v0000029b97dc69e0_0 .net "engine_in", 7 0, L_0000029b97d62ed0;  1 drivers
+o0000029b97d77348 .functor BUFZ 8, c4<zzzzzzzz>; HiZ drive
+v0000029b97dc6720_0 .net "engine_oe", 7 0, o0000029b97d77348;  0 drivers
+o0000029b97d77378 .functor BUFZ 8, c4<zzzzzzzz>; HiZ drive
+v0000029b97dc67d0_0 .net "engine_out", 7 0, o0000029b97d77378;  0 drivers
+o0000029b97d773a8 .functor BUFZ 32, c4<zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz>; HiZ drive
+v0000029b97dc6880_0 .net "gpio_in", 31 0, o0000029b97d773a8;  0 drivers
+v0000029b97dc6a90_0 .var "gpio_oe", 31 0;
+v0000029b97dc6eb0_0 .var "gpio_out", 31 0;
+v0000029b97dc6b40_0 .net "gpio_sync", 31 0, L_0000029b97e691a0;  1 drivers
+v0000029b97dc6930_0 .var/i "i", 31 0;
+v0000029b97dc6040 .array "mapped_oe", 0 0;
+v0000029b97dc6040_0 .net v0000029b97dc6040 0, 31 0, L_0000029b97e69120; 1 drivers
+v0000029b97dc6bf0 .array "mapped_out", 0 0;
+v0000029b97dc6bf0_0 .net v0000029b97dc6bf0 0, 31 0, L_0000029b97e690a0; 1 drivers
+o0000029b97d774f8 .functor BUFZ 1, c4<z>; HiZ drive
+v0000029b97dc89b0_0 .net "rst", o0000029b97d774f8;  0 drivers
+v0000029b97dc7510_0 .var "sync1", 31 0;
+v0000029b97dc8170_0 .var "sync2", 31 0;
+o0000029b97d77588 .functor BUFZ 5, c4<zzzzz>; HiZ drive
+v0000029b97dc8e80_0 .net "win_base", 4 0, o0000029b97d77588;  0 drivers
+E_0000029b97d62320/0 .event anyedge, v0000029b97dc89b0_0, v0000029b97dc63b0_0, v0000029b97dc6a90_0, v0000029b97dc6040_0;
+E_0000029b97d62320/1 .event anyedge, v0000029b97dc6eb0_0, v0000029b97dc6bf0_0;
+E_0000029b97d62320 .event/or E_0000029b97d62320/0, E_0000029b97d62320/1;
+E_0000029b97d623a0 .event posedge, v0000029b97dc6460_0;
+S_0000029b97d649a0 .scope generate, "windows[0]" "windows[0]" 3 20, 3 20 0, S_0000029b97d63f30;
+ .timescale -9 -12;
+P_0000029b97d62520 .param/l "e" 1 3 20, +C4<00>;
+L_0000029b97d1e680 .functor BUFZ 5, o0000029b97d77588, C4<00000>, C4<00000>, C4<00000>;
+L_0000029b97d1e910 .functor OR 32, L_0000029b97d62e30, L_0000029b97d631f0, C4<00000000000000000000000000000000>, C4<00000000000000000000000000000000>;
+L_0000029b97e690a0 .functor OR 32, L_0000029b97d63330, L_0000029b97d633d0, C4<00000000000000000000000000000000>, C4<00000000000000000000000000000000>;
+L_0000029b97e69120 .functor OR 32, L_0000029b97d63010, L_0000029b97d630b0, C4<00000000000000000000000000000000>, C4<00000000000000000000000000000000>;
+L_0000029b97e20118 .functor BUFT 1, C4<000000000000000000000000>, C4<0>, C4<0>, C4<0>;
+v0000029b97d64c00_0 .net/2u *"_ivl_10", 23 0, L_0000029b97e20118;  1 drivers
+L_0000029b97e20160 .functor BUFT 1, C4<000000000000000000000000>, C4<0>, C4<0>, C4<0>;
+v0000029b97dc5c80_0 .net/2u *"_ivl_14", 23 0, L_0000029b97e20160;  1 drivers
+v0000029b97dc5d30_0 .net *"_ivl_18", 31 0, L_0000029b97d62e30;  1 drivers
+L_0000029b97e20088 .functor BUFT 1, C4<100000>, C4<0>, C4<0>, C4<0>;
+v0000029b97dc5de0_0 .net/2u *"_ivl_2", 5 0, L_0000029b97e20088;  1 drivers
+v0000029b97dc5e90_0 .net *"_ivl_20", 31 0, L_0000029b97d631f0;  1 drivers
+v0000029b97dc5f40_0 .net *"_ivl_27", 31 0, L_0000029b97d63330;  1 drivers
+v0000029b97dc6510_0 .net *"_ivl_29", 31 0, L_0000029b97d633d0;  1 drivers
+v0000029b97dc65c0_0 .net *"_ivl_34", 31 0, L_0000029b97d63010;  1 drivers
+v0000029b97dc60f0_0 .net *"_ivl_36", 31 0, L_0000029b97d630b0;  1 drivers
+L_0000029b97e200d0 .functor BUFT 1, C4<0>, C4<0>, C4<0>, C4<0>;
+v0000029b97dc61a0_0 .net/2u *"_ivl_4", 0 0, L_0000029b97e200d0;  1 drivers
+v0000029b97dc6d50_0 .net *"_ivl_6", 5 0, L_0000029b97d62f70;  1 drivers
+v0000029b97dc6300_0 .net "base", 4 0, L_0000029b97d1e680;  1 drivers
+v0000029b97dc6ca0_0 .net "data", 31 0, L_0000029b97d63470;  1 drivers
+v0000029b97dc6250_0 .net "oe", 31 0, L_0000029b97d63510;  1 drivers
+v0000029b97dc6e00_0 .net "reverse", 5 0, L_0000029b97d63150;  1 drivers
+v0000029b97dc6670_0 .net "rotated_in", 31 0, L_0000029b97d1e910;  1 drivers
+L_0000029b97d62f70 .concat [ 5 1 0 0], L_0000029b97d1e680, L_0000029b97e200d0;
+L_0000029b97d63150 .arith/sub 6, L_0000029b97e20088, L_0000029b97d62f70;
+L_0000029b97d63470 .concat [ 8 24 0 0], o0000029b97d77378, L_0000029b97e20118;
+L_0000029b97d63510 .concat [ 8 24 0 0], o0000029b97d77348, L_0000029b97e20160;
+L_0000029b97d62e30 .shift/r 32, v0000029b97dc8170_0, L_0000029b97d1e680;
+L_0000029b97d631f0 .shift/l 32, v0000029b97dc8170_0, L_0000029b97d63150;
+L_0000029b97d62ed0 .part L_0000029b97d1e910, 0, 8;
+L_0000029b97d63330 .shift/l 32, L_0000029b97d63470, L_0000029b97d1e680;
+L_0000029b97d633d0 .shift/r 32, L_0000029b97d63470, L_0000029b97d63150;
+L_0000029b97d63010 .shift/l 32, L_0000029b97d63510, L_0000029b97d1e680;
+L_0000029b97d630b0 .shift/r 32, L_0000029b97d63510, L_0000029b97d63150;
+    .scope S_0000029b97d63f30;
+T_0 ;
+    %wait E_0000029b97d623a0;
+    %load/vec4 v0000029b97dc89b0_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %pushi/vec4 0, 0, 32;
+    %assign/vec4 v0000029b97dc7510_0, 0;
+    %pushi/vec4 0, 0, 32;
+    %assign/vec4 v0000029b97dc8170_0, 0;
+    %jmp T_0.1;
+T_0.0 ;
+    %load/vec4 v0000029b97dc6880_0;
+    %assign/vec4 v0000029b97dc7510_0, 0;
+    %load/vec4 v0000029b97dc7510_0;
+    %assign/vec4 v0000029b97dc8170_0, 0;
+T_0.1 ;
+    %jmp T_0;
+    .thread T_0;
+    .scope S_0000029b97d63f30;
+T_1 ;
+    %wait E_0000029b97d62320;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0000029b97dc6eb0_0, 0, 32;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0000029b97dc6a90_0, 0, 32;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0000029b97dc63b0_0, 0, 32;
+    %load/vec4 v0000029b97dc89b0_0;
+    %nor/r;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_1.0, 8;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0000029b97dc6930_0, 0, 32;
+T_1.2 ; Top of for-loop
+    %load/vec4 v0000029b97dc6930_0;
+    %cmpi/s 0, 0, 32;
+    %flag_inv 5; GE is !LT
+	  %jmp/0xz T_1.3, 5;
+    %load/vec4 v0000029b97dc63b0_0;
+    %load/vec4 v0000029b97dc6a90_0;
+    %ix/getv/s 4, v0000029b97dc6930_0;
+    %load/vec4a v0000029b97dc6040, 4;
+    %and;
+    %or;
+    %store/vec4 v0000029b97dc63b0_0, 0, 32;
+    %load/vec4 v0000029b97dc6eb0_0;
+    %ix/getv/s 4, v0000029b97dc6930_0;
+    %load/vec4a v0000029b97dc6040, 4;
+    %inv;
+    %and;
+    %ix/getv/s 4, v0000029b97dc6930_0;
+    %load/vec4a v0000029b97dc6bf0, 4;
+    %ix/getv/s 4, v0000029b97dc6930_0;
+    %load/vec4a v0000029b97dc6040, 4;
+    %and;
+    %or;
+    %store/vec4 v0000029b97dc6eb0_0, 0, 32;
+    %load/vec4 v0000029b97dc6a90_0;
+    %ix/getv/s 4, v0000029b97dc6930_0;
+    %load/vec4a v0000029b97dc6040, 4;
+    %or;
+    %store/vec4 v0000029b97dc6a90_0, 0, 32;
+T_1.4 ; for-loop step statement
+    %load/vec4 v0000029b97dc6930_0;
+    %subi 1, 0, 32;
+    %store/vec4 v0000029b97dc6930_0, 0, 32;
+    %jmp T_1.2;
+T_1.3 ; for-loop exit label
+T_1.0 ;
+    %jmp T_1;
+    .thread T_1, $push;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    "C:\Users\mayan\Desktop\Aalu-ASIC\src\aalu_pinmux.v";

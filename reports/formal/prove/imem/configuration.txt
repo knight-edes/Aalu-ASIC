@@ -1,4 +1,5 @@
 Mode: prove
+NUM_ENGINES: 2
 Module: imem
 Backend: pdr
 Engine: abc pdr

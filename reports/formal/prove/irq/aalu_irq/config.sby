@@ -7,6 +7,7 @@ abc pdr
 
 [script]
 read_verilog -formal -sv aalu_irq.v
+chparam -set NUM_ENGINES 2 aalu_irq
 prep -top aalu_irq
 setundef -anyseq
 

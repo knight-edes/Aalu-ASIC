@@ -20,6 +20,7 @@ def reference(bases, data, enables, sample, reset):
 
 @cocotb.test()
 async def pinmux(d):
+    engines=len(d.win_base)//5
     rng=random.Random(42)
     s1=s2=0
     d.clk.value=0
@@ -45,15 +46,15 @@ async def pinmux(d):
         check()
         d.clk.value=0
         await Timer(1,unit='ns')
-    await case([0]*4,[255]*4,[255]*4,0,True)
-    for e in range(4):
+    await case([0]*engines,[255]*engines,[255]*engines,0,True)
+    for e in range(engines):
         for b in range(32):
             for j in range(8):
-                bases=[b]*4; data=[0]*4; enables=[0]*4
+                bases=[b]*engines; data=[0]*engines; enables=[0]*engines
                 data[e]=enables[e]=1<<j
                 await case(bases,data,enables,1<<((b+j)%32))
     for b in range(32):
-        for mask in range(16):
-            await case([b]*4,[0x55,0xaa,0x33,0xcc],[255 if mask>>e&1 else 0 for e in range(4)],rng.getrandbits(32))
+        for mask in range(1<<engines):
+            await case([b]*engines,[0x55,0xaa,0x33,0xcc][:engines],[255 if mask>>e&1 else 0 for e in range(engines)],rng.getrandbits(32))
     for n in range(5000):
-        await case([rng.randrange(32) for _ in range(4)], [rng.randrange(256) for _ in range(4)], [rng.randrange(256) for _ in range(4)],rng.getrandbits(32),n%127==0)
+        await case([rng.randrange(32) for _ in range(engines)], [rng.randrange(256) for _ in range(engines)], [rng.randrange(256) for _ in range(engines)],rng.getrandbits(32),n%127==0)

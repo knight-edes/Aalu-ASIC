@@ -23,15 +23,15 @@ Found 0 SCCs.
 
 6. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \aalu_pinmux..
-Removed 135 unused cells and 135 unused wires.
-<suppressed ~136 debug messages>
+Removed 83 unused cells and 83 unused wires.
+<suppressed ~84 debug messages>
 
 7. Executing FORMALFF pass.
 
 8. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \aalu_pinmux..
-Removed 15 unused cells and 15 unused wires.
-<suppressed ~16 debug messages>
+Removed 17 unused cells and 17 unused wires.
+<suppressed ~18 debug messages>
 
 9. Executing CHECK pass (checking for obvious problems).
 Checking module aalu_pinmux...
@@ -43,23 +43,23 @@ Found and reported 0 problems.
 
 11.1. Executing OPT_EXPR pass (perform const folding).
 Optimizing module aalu_pinmux.
-<suppressed ~5 debug messages>
+<suppressed ~3 debug messages>
 
 11.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\aalu_pinmux'.
-Computing hashes of 375 cells of `\aalu_pinmux'.
+Computing hashes of 209 cells of `\aalu_pinmux'.
 Finding duplicate cells in `\aalu_pinmux'.
-Computing hashes of 342 cells of `\aalu_pinmux'.
+Computing hashes of 192 cells of `\aalu_pinmux'.
 Finding duplicate cells in `\aalu_pinmux'.
-<suppressed ~99 debug messages>
-Removed a total of 33 cells.
+<suppressed ~51 debug messages>
+Removed a total of 17 cells.
 
 11.3. Executing OPT_DFF pass (perform DFF optimizations).
 
 11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \aalu_pinmux..
-Removed 0 unused cells and 34 unused wires.
-<suppressed ~6 debug messages>
+Removed 0 unused cells and 18 unused wires.
+<suppressed ~4 debug messages>
 
 11.5. Finished fast OPT passes.
 
@@ -71,6 +71,6 @@ Removed 0 unused cells and 6 unused wires.
 13. Executing RTLIL backend.
 Output filename: ../model/design_prep.il
 
-End of script. Logfile hash: c633dd3997
+End of script. Logfile hash: 1e641f4df2
 Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
 Time spent: 5% 4x opt_clean (0 sec), 5% 3x chformal (0 sec), ...

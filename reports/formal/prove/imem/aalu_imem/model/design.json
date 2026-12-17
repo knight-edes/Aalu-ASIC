@@ -14,32 +14,32 @@
                 {
                   "name": "RD_ADDR",
                   "direction": "io",
-                  "range": [30, 0]
+                  "range": [18, 0]
                 },
                 {
                   "name": "RD_ARST",
                   "direction": "io",
-                  "range": [5, 0]
+                  "range": [3, 0]
                 },
                 {
                   "name": "RD_CLK",
                   "direction": "io",
-                  "range": [5, 0]
+                  "range": [3, 0]
                 },
                 {
                   "name": "RD_DATA",
                   "direction": "",
-                  "range": [80, 0]
+                  "range": [48, 0]
                 },
                 {
                   "name": "RD_EN",
                   "direction": "io",
-                  "range": [5, 0]
+                  "range": [3, 0]
                 },
                 {
                   "name": "RD_SRST",
                   "direction": "io",
-                  "range": [5, 0]
+                  "range": [3, 0]
                 },
                 {
                   "name": "WR_ADDR",
@@ -73,16 +73,16 @@
                     "INIT": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
                     "MEMID": "\\mem",
                     "OFFSET": "00000000000000000000000000000000",
-                    "RD_ARST_VALUE": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-                    "RD_CE_OVER_SRST": "00000",
-                    "RD_CLK_ENABLE": "00000",
-                    "RD_CLK_POLARITY": "00000",
-                    "RD_COLLISION_X_MASK": "00000",
-                    "RD_INIT_VALUE": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-                    "RD_PORTS": "00000000000000000000000000000101",
-                    "RD_SRST_VALUE": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-                    "RD_TRANSPARENCY_MASK": "00000",
-                    "RD_WIDE_CONTINUATION": "00000",
+                    "RD_ARST_VALUE": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "RD_CE_OVER_SRST": "000",
+                    "RD_CLK_ENABLE": "000",
+                    "RD_CLK_POLARITY": "000",
+                    "RD_COLLISION_X_MASK": "000",
+                    "RD_INIT_VALUE": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "RD_PORTS": "00000000000000000000000000000011",
+                    "RD_SRST_VALUE": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "RD_TRANSPARENCY_MASK": "000",
+                    "RD_WIDE_CONTINUATION": "000",
                     "SIZE": "00000000000000000000000001000000",
                     "WIDTH": "00000000000000000000000000010000",
                     "WR_CLK_ENABLE": "1",
@@ -120,7 +120,7 @@
             ],
             "cells": [
                 {
-                  "name": "$procmux$102",
+                  "name": "$procmux$115",
                   "attributes": {
                     "src": "aalu_imem.v:46.17-46.65|aalu_imem.v:46.13-47.78"
                   },
@@ -129,25 +129,7 @@
                   }
                 },
                 {
-                  "name": "$procmux$104",
-                  "attributes": {
-                    "src": "aalu_imem.v:46.17-46.65|aalu_imem.v:46.13-47.78"
-                  },
-                  "parameters": {
-                    "WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$procmux$106",
-                  "attributes": {
-                    "src": "aalu_imem.v:46.17-46.65|aalu_imem.v:46.13-47.78"
-                  },
-                  "parameters": {
-                    "WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$procmux$108",
+                  "name": "$procmux$117",
                   "attributes": {
                     "src": "aalu_imem.v:40.13-40.58|aalu_imem.v:40.9-41.56"
                   },
@@ -156,25 +138,7 @@
                   }
                 },
                 {
-                  "name": "$procmux$110",
-                  "attributes": {
-                    "src": "aalu_imem.v:46.17-46.65|aalu_imem.v:46.13-47.78"
-                  },
-                  "parameters": {
-                    "WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$procmux$112",
-                  "attributes": {
-                    "src": "aalu_imem.v:46.17-46.65|aalu_imem.v:46.13-47.78"
-                  },
-                  "parameters": {
-                    "WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$procmux$114",
+                  "name": "$procmux$119",
                   "attributes": {
                     "src": "aalu_imem.v:40.13-40.58|aalu_imem.v:40.9-41.56"
                   },
@@ -183,34 +147,7 @@
                   }
                 },
                 {
-                  "name": "$procmux$116",
-                  "attributes": {
-                    "src": "aalu_imem.v:46.17-46.65|aalu_imem.v:46.13-47.78"
-                  },
-                  "parameters": {
-                    "WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$procmux$118",
-                  "attributes": {
-                    "src": "aalu_imem.v:40.13-40.58|aalu_imem.v:40.9-41.56"
-                  },
-                  "parameters": {
-                    "WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$procmux$120",
-                  "attributes": {
-                    "src": "aalu_imem.v:40.13-40.58|aalu_imem.v:40.9-41.56"
-                  },
-                  "parameters": {
-                    "WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$procmux$122",
+                  "name": "$procmux$121",
                   "attributes": {
                     "src": "aalu_imem.v:30.9-30.18|aalu_imem.v:30.5-30.50"
                   },
@@ -219,7 +156,7 @@
                   }
                 },
                 {
-                  "name": "$procmux$124",
+                  "name": "$procmux$123",
                   "attributes": {
                     "src": "aalu_imem.v:26.9-26.35|aalu_imem.v:26.5-29.8"
                   },
@@ -228,7 +165,7 @@
                   }
                 },
                 {
-                  "name": "$procmux$126",
+                  "name": "$procmux$125",
                   "attributes": {
                     "src": "aalu_imem.v:26.9-26.35|aalu_imem.v:26.5-29.8"
                   },
@@ -237,7 +174,7 @@
                   }
                 },
                 {
-                  "name": "$procmux$129",
+                  "name": "$procmux$128",
                   "attributes": {
                     "full_case": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:14.13-14.18|aalu_imem.v:14.9-14.44"
@@ -247,7 +184,7 @@
                   }
                 },
                 {
-                  "name": "$procmux$132",
+                  "name": "$procmux$131",
                   "attributes": {
                     "full_case": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:14.13-14.18|aalu_imem.v:14.9-14.44"
@@ -257,7 +194,7 @@
                   }
                 },
                 {
-                  "name": "$procmux$135",
+                  "name": "$procmux$134",
                   "attributes": {
                     "full_case": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:14.13-14.18|aalu_imem.v:14.9-14.44"
@@ -289,7 +226,7 @@
             ],
             "cells": [
                 {
-                  "name": "$procdff$137",
+                  "name": "$procdff$136",
                   "attributes": {
                     "src": "aalu_imem.v:25.1-35.4"
                   },
@@ -299,7 +236,7 @@
                   }
                 },
                 {
-                  "name": "$procdff$138",
+                  "name": "$procdff$137",
                   "attributes": {
                     "src": "aalu_imem.v:25.1-35.4"
                   },
@@ -321,7 +258,7 @@
             ],
             "cells": [
                 {
-                  "name": "$anyconst$9",
+                  "name": "$anyconst$66",
                   "attributes": {
                     "reg": "f_addr",
                     "src": "aalu_imem.v:22.26-22.32"
@@ -348,7 +285,7 @@
             ],
             "cells": [
                 {
-                  "name": "$aalu_imem.v:32$eq$21",
+                  "name": "$aalu_imem.v:32$eq$78",
                   "attributes": {
                     "src": "aalu_imem.v:32.24-32.35"
                   },
@@ -381,7 +318,7 @@
             ],
             "cells": [
                 {
-                  "name": "$aalu_imem.v:31$ne$18",
+                  "name": "$aalu_imem.v:31$ne$75",
                   "attributes": {
                     "src": "aalu_imem.v:31.33-31.50"
                   },
@@ -421,9 +358,9 @@
             ],
             "cells": [
                 {
-                  "name": "_witness_.check_aalu_imem_v_30_assert_13",
+                  "name": "_witness_.check_aalu_imem_v_30_assert_70",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_30_assert_13",
+                    "hdlname": "_witness_ check_aalu_imem_v_30_assert_70",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:30.20-30.49"
                   },
@@ -438,9 +375,9 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_31_cover_16",
+                  "name": "_witness_.check_aalu_imem_v_31_cover_73",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_31_cover_16",
+                    "hdlname": "_witness_ check_aalu_imem_v_31_cover_73",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:31.5-31.51"
                   },
@@ -455,9 +392,9 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_32_cover_20",
+                  "name": "_witness_.check_aalu_imem_v_32_cover_77",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_32_cover_20",
+                    "hdlname": "_witness_ check_aalu_imem_v_32_cover_77",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:32.5-32.36"
                   },
@@ -472,9 +409,9 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_33_cover_23",
+                  "name": "_witness_.check_aalu_imem_v_33_cover_80",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_33_cover_23",
+                    "hdlname": "_witness_ check_aalu_imem_v_33_cover_80",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:33.5-33.37"
                   },
@@ -489,11 +426,11 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_34_cover_26",
+                  "name": "_witness_.check_aalu_imem_v_34_cover_83",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_34_cover_26",
+                    "hdlname": "_witness_ check_aalu_imem_v_34_cover_83",
                     "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:34.5-34.50"
+                    "src": "aalu_imem.v:34.5-34.60"
                   },
                   "parameters": {
                     "ARGS_WIDTH": "00000000000000000000000000000000",
@@ -506,9 +443,9 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_39_assert_34",
+                  "name": "_witness_.check_aalu_imem_v_39_assert_100",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_39_assert_34",
+                    "hdlname": "_witness_ check_aalu_imem_v_39_assert_100",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:39.9-39.72"
                   },
@@ -523,9 +460,9 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_39_assert_45",
+                  "name": "_witness_.check_aalu_imem_v_39_assert_89",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_39_assert_45",
+                    "hdlname": "_witness_ check_aalu_imem_v_39_assert_89",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:39.9-39.72"
                   },
@@ -540,43 +477,9 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_39_assert_60",
+                  "name": "_witness_.check_aalu_imem_v_41_assert_105",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_39_assert_60",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:39.9-39.72"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "assert",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111111",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_39_assert_79",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_39_assert_79",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:39.9-39.72"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "assert",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111111",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_41_assert_39",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_41_assert_39",
+                    "hdlname": "_witness_ check_aalu_imem_v_41_assert_105",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:41.13-41.55"
                   },
@@ -591,9 +494,9 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_41_assert_50",
+                  "name": "_witness_.check_aalu_imem_v_41_assert_94",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_41_assert_50",
+                    "hdlname": "_witness_ check_aalu_imem_v_41_assert_94",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:41.13-41.55"
                   },
@@ -608,43 +511,9 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_41_assert_65",
+                  "name": "_witness_.check_aalu_imem_v_42_cover_107",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_41_assert_65",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:41.13-41.55"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "assert",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111110",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_41_assert_84",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_41_assert_84",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:41.13-41.55"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "assert",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111110",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_42_cover_41",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_42_cover_41",
+                    "hdlname": "_witness_ check_aalu_imem_v_42_cover_107",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:42.9-42.61"
                   },
@@ -659,9 +528,9 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_42_cover_52",
+                  "name": "_witness_.check_aalu_imem_v_42_cover_96",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_42_cover_52",
+                    "hdlname": "_witness_ check_aalu_imem_v_42_cover_96",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:42.9-42.61"
                   },
@@ -676,128 +545,9 @@
                   }
                 },
                 {
-                  "name": "_witness_.check_aalu_imem_v_42_cover_67",
+                  "name": "_witness_.check_aalu_imem_v_47_assert_112",
                   "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_42_cover_67",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:42.9-42.61"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "cover",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111101",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_42_cover_86",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_42_cover_86",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:42.9-42.61"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "cover",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111101",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_47_assert_57",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_47_assert_57",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:47.17-47.77"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "assert",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111111",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_47_assert_72",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_47_assert_72",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:47.17-47.77"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "assert",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111111",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_47_assert_76",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_47_assert_76",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:47.17-47.77"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "assert",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111111",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_47_assert_91",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_47_assert_91",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:47.17-47.77"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "assert",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111111",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_47_assert_95",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_47_assert_95",
-                    "keep": "00000000000000000000000000000001",
-                    "src": "aalu_imem.v:47.17-47.77"
-                  },
-                  "parameters": {
-                    "ARGS_WIDTH": "00000000000000000000000000000000",
-                    "FLAVOR": "assert",
-                    "FORMAT": true,
-                    "PRIORITY": "11111111111111111111111111111111",
-                    "TRG_ENABLE": "00000000000000000000000000000001",
-                    "TRG_POLARITY": "1",
-                    "TRG_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "_witness_.check_aalu_imem_v_47_assert_99",
-                  "attributes": {
-                    "hdlname": "_witness_ check_aalu_imem_v_47_assert_99",
+                    "hdlname": "_witness_ check_aalu_imem_v_47_assert_112",
                     "keep": "00000000000000000000000000000001",
                     "src": "aalu_imem.v:47.17-47.77"
                   },
@@ -834,7 +584,7 @@
             ],
             "cells": [
                 {
-                  "name": "$aalu_imem.v:26$logic_and$12",
+                  "name": "$aalu_imem.v:26$logic_and$69",
                   "attributes": {
                     "src": "aalu_imem.v:26.9-26.35"
                   },
@@ -847,7 +597,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:31$logic_and$17",
+                  "name": "$aalu_imem.v:31$logic_and$74",
                   "attributes": {
                     "src": "aalu_imem.v:31.11-31.29"
                   },
@@ -860,7 +610,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:31$logic_and$19",
+                  "name": "$aalu_imem.v:31$logic_and$76",
                   "attributes": {
                     "src": "aalu_imem.v:31.11-31.50"
                   },
@@ -873,7 +623,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:32$logic_and$22",
+                  "name": "$aalu_imem.v:32$logic_and$79",
                   "attributes": {
                     "src": "aalu_imem.v:32.11-32.35"
                   },
@@ -886,7 +636,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:33$logic_and$25",
+                  "name": "$aalu_imem.v:33$logic_and$82",
                   "attributes": {
                     "src": "aalu_imem.v:33.11-33.36"
                   },
@@ -899,9 +649,9 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:34$logic_and$28",
+                  "name": "$aalu_imem.v:34$logic_and$85",
                   "attributes": {
-                    "src": "aalu_imem.v:34.11-34.49"
+                    "src": "aalu_imem.v:34.11-34.59"
                   },
                   "parameters": {
                     "A_SIGNED": "00000000000000000000000000000000",
@@ -912,20 +662,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:42$logic_and$43",
-                  "attributes": {
-                    "src": "aalu_imem.v:42.15-42.60"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000000001",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000000001",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:42$logic_and$54",
+                  "name": "$aalu_imem.v:42$logic_and$109",
                   "attributes": {
                     "src": "aalu_imem.v:42.15-42.60"
                   },
@@ -938,20 +675,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:42$logic_and$69",
-                  "attributes": {
-                    "src": "aalu_imem.v:42.15-42.60"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000000001",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000000001",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:42$logic_and$88",
+                  "name": "$aalu_imem.v:42$logic_and$98",
                   "attributes": {
                     "src": "aalu_imem.v:42.15-42.60"
                   },
@@ -976,7 +700,7 @@
             ],
             "cells": [
                 {
-                  "name": "$auto$setundef.cc:84:formal_driver$143",
+                  "name": "$auto$setundef.cc:84:formal_driver$142",
                   "attributes": {
 
                   },
@@ -985,7 +709,7 @@
                   }
                 },
                 {
-                  "name": "$auto$setundef.cc:84:formal_driver$145",
+                  "name": "$auto$setundef.cc:84:formal_driver$144",
                   "attributes": {
 
                   },
@@ -1016,7 +740,7 @@
             ],
             "cells": [
                 {
-                  "name": "$aalu_imem.v:26$eq$11",
+                  "name": "$aalu_imem.v:26$eq$68",
                   "attributes": {
                     "src": "aalu_imem.v:26.18-26.35"
                   },
@@ -1029,7 +753,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:30$eq$15",
+                  "name": "$aalu_imem.v:30$eq$72",
                   "attributes": {
                     "src": "aalu_imem.v:30.27-30.48"
                   },
@@ -1042,7 +766,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:33$eq$24",
+                  "name": "$aalu_imem.v:33$eq$81",
                   "attributes": {
                     "src": "aalu_imem.v:33.24-33.36"
                   },
@@ -1055,33 +779,20 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:34$eq$27",
+                  "name": "$aalu_imem.v:34$eq$84",
                   "attributes": {
-                    "src": "aalu_imem.v:34.24-34.49"
+                    "src": "aalu_imem.v:34.24-34.59"
                   },
                   "parameters": {
                     "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000011000",
+                    "A_WIDTH": "00000000000000000000000000001100",
                     "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000011000",
+                    "B_WIDTH": "00000000000000000000000000001100",
                     "Y_WIDTH": "00000000000000000000000000000001"
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:41$eq$40",
-                  "attributes": {
-                    "src": "aalu_imem.v:41.20-41.54"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000010000",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000010000",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:41$eq$51",
+                  "name": "$aalu_imem.v:41$eq$106",
                   "attributes": {
                     "src": "aalu_imem.v:41.20-41.54"
                   },
@@ -1094,7 +805,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:41$eq$66",
+                  "name": "$aalu_imem.v:41$eq$95",
                   "attributes": {
                     "src": "aalu_imem.v:41.20-41.54"
                   },
@@ -1107,20 +818,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:41$eq$85",
-                  "attributes": {
-                    "src": "aalu_imem.v:41.20-41.54"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000010000",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000010000",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:42$eq$42",
+                  "name": "$aalu_imem.v:42$eq$108",
                   "attributes": {
                     "src": "aalu_imem.v:42.28-42.60"
                   },
@@ -1133,7 +831,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:42$eq$53",
+                  "name": "$aalu_imem.v:42$eq$97",
                   "attributes": {
                     "src": "aalu_imem.v:42.28-42.60"
                   },
@@ -1146,33 +844,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:42$eq$68",
-                  "attributes": {
-                    "src": "aalu_imem.v:42.28-42.60"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000000110",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000000110",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:42$eq$87",
-                  "attributes": {
-                    "src": "aalu_imem.v:42.28-42.60"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000000110",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000000110",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:46$eq$56",
+                  "name": "$aalu_imem.v:46$eq$111",
                   "attributes": {
                     "src": "aalu_imem.v:46.17-46.65"
                   },
@@ -1185,137 +857,7 @@
                   }
                 },
                 {
-                  "name": "$aalu_imem.v:46$eq$71",
-                  "attributes": {
-                    "src": "aalu_imem.v:46.17-46.65"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000000110",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000000110",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:46$eq$75",
-                  "attributes": {
-                    "src": "aalu_imem.v:46.17-46.65"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000000110",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000000110",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:46$eq$90",
-                  "attributes": {
-                    "src": "aalu_imem.v:46.17-46.65"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000000110",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000000110",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:46$eq$94",
-                  "attributes": {
-                    "src": "aalu_imem.v:46.17-46.65"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000000110",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000000110",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:46$eq$98",
-                  "attributes": {
-                    "src": "aalu_imem.v:46.17-46.65"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000000110",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000000110",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:47$eq$100",
-                  "attributes": {
-                    "src": "aalu_imem.v:47.24-47.76"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000010000",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000010000",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:47$eq$58",
-                  "attributes": {
-                    "src": "aalu_imem.v:47.24-47.76"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000010000",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000010000",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:47$eq$73",
-                  "attributes": {
-                    "src": "aalu_imem.v:47.24-47.76"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000010000",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000010000",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:47$eq$77",
-                  "attributes": {
-                    "src": "aalu_imem.v:47.24-47.76"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000010000",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000010000",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:47$eq$92",
-                  "attributes": {
-                    "src": "aalu_imem.v:47.24-47.76"
-                  },
-                  "parameters": {
-                    "A_SIGNED": "00000000000000000000000000000000",
-                    "A_WIDTH": "00000000000000000000000000010000",
-                    "B_SIGNED": "00000000000000000000000000000000",
-                    "B_WIDTH": "00000000000000000000000000010000",
-                    "Y_WIDTH": "00000000000000000000000000000001"
-                  }
-                },
-                {
-                  "name": "$aalu_imem.v:47$eq$96",
+                  "name": "$aalu_imem.v:47$eq$113",
                   "attributes": {
                     "src": "aalu_imem.v:47.24-47.76"
                   },
@@ -1332,6 +874,8 @@
         ],
         "attributes": {
             "keep": "00000000000000000000000000000001",
+            "hdlname": "aalu_imem",
+            "dynports": "32sd 1",
             "top": "00000000000000000000000000000001",
             "src": "aalu_imem.v:4.1-52.10"
         }

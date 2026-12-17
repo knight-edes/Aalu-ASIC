@@ -27,30 +27,30 @@ Removed 144 unused cells and 144 unused wires.
 <suppressed ~145 debug messages>
 
 7. Executing FORMALFF pass.
-Setting unused undefined initial value of aalu_irq.$procdff$722 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$723 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$724 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$729 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$730 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$731 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$736 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$737 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$738 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$743 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$744 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$745 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$750 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$751 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$752 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$757 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$758 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$759 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$764 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$765 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$766 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$771 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$772 ($dff) from 1'x to 1'0
-Setting unused undefined initial value of aalu_irq.$procdff$773 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1043 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1044 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1045 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1050 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1051 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1052 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1057 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1058 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1059 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1064 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1065 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1066 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1071 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1072 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1073 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1078 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1079 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1080 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1085 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1086 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1087 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1092 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1093 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_irq.$procdff$1094 ($dff) from 1'x to 1'0
 
 8. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \aalu_irq..
@@ -70,9 +70,9 @@ Optimizing module aalu_irq.
 
 11.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\aalu_irq'.
-Computing hashes of 264 cells of `\aalu_irq'.
+Computing hashes of 228 cells of `\aalu_irq'.
 Finding duplicate cells in `\aalu_irq'.
-Computing hashes of 241 cells of `\aalu_irq'.
+Computing hashes of 205 cells of `\aalu_irq'.
 Finding duplicate cells in `\aalu_irq'.
 <suppressed ~69 debug messages>
 Removed a total of 23 cells.
@@ -94,6 +94,6 @@ Removed 0 unused cells and 24 unused wires.
 13. Executing RTLIL backend.
 Output filename: ../model/design_prep.il
 
-End of script. Logfile hash: 21ce14bd63
+End of script. Logfile hash: 4f948a2cb5
 Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
 Time spent: 5% 4x opt_clean (0 sec), 5% 3x chformal (0 sec), ...

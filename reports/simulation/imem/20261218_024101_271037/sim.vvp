@@ -1,0 +1,82 @@
+#! 
+:ivl_version "14.0 (devel)" "(s20260301-1548-gda458dc92-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\OSS-CA~1\lib\ivl\system.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\va_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2009.vpi";
+S_000001f3b3b0e020 .scope package, "$unit" "$unit" 2 1;
+ .timescale -9 -12;
+S_000001f3b3b0e280 .scope module, "aalu_imem" "aalu_imem" 3 4;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /INPUT 1 "wr_en";
+    .port_info 2 /INPUT 6 "wr_addr";
+    .port_info 3 /INPUT 16 "wr_data";
+    .port_info 4 /INPUT 12 "fetch_addr";
+    .port_info 5 /OUTPUT 32 "fetch_data";
+P_000001f3b3b4a2d0 .param/l "NUM_ENGINES" 0 3 4, +C4<00000000000000000000000000000010>;
+o000001f3b3b5d188 .functor BUFZ 1, c4<z>; HiZ drive
+v000001f3b3ba40e0_0 .net "clk", o000001f3b3b5d188;  0 drivers
+o000001f3b3b5d1b8 .functor BUFZ 12, c4<zzzzzzzzzzzz>; HiZ drive
+v000001f3b3ba4190_0 .net "fetch_addr", 11 0, o000001f3b3b5d1b8;  0 drivers
+v000001f3b3ba4240_0 .net8 "fetch_data", 31 0, L_000001f3b3bed5a0;  1 drivers, strength-aware
+v000001f3b3ba42f0 .array/4u "mem", 63 0, 15 0;
+o000001f3b3b5d218 .functor BUFZ 6, c4<zzzzzz>; HiZ drive
+v000001f3b3ba4e40_0 .net "wr_addr", 5 0, o000001f3b3b5d218;  0 drivers
+o000001f3b3b5d248 .functor BUFZ 16, c4<zzzzzzzzzzzzzzzz>; HiZ drive
+v000001f3b3ba48c0_0 .net "wr_data", 15 0, o000001f3b3b5d248;  0 drivers
+o000001f3b3b5d278 .functor BUFZ 1, c4<z>; HiZ drive
+v000001f3b3ba4ef0_0 .net "wr_en", o000001f3b3b5d278;  0 drivers
+E_000001f3b3b4a1d0 .event posedge, v000001f3b3ba40e0_0;
+L_000001f3b3ba5450 .part o000001f3b3b5d1b8, 0, 6;
+L_000001f3b3bed5a0 .concat8 [ 16 16 0 0], L_000001f3b3b0e680, L_000001f3b3b0e910;
+L_000001f3b3bed6e0 .part o000001f3b3b5d1b8, 6, 6;
+S_000001f3b3b4bd70 .scope generate, "ports[0]" "ports[0]" 3 16, 3 16 0, S_000001f3b3b0e280;
+ .timescale -9 -12;
+P_000001f3b3b49990 .param/l "i" 1 3 16, +C4<00>;
+L_000001f3b3b0e680 .functor BUFZ 16, L_000001f3b3ba53b0, C4<0000000000000000>, C4<0000000000000000>, C4<0000000000000000>;
+v000001f3b3b4bfd0_0 .net *"_ivl_0", 15 0, L_000001f3b3ba53b0;  1 drivers
+v000001f3b3b58d40_0 .net *"_ivl_2", 5 0, L_000001f3b3ba5450;  1 drivers
+v000001f3b3b58df0_0 .net *"_ivl_3", 7 0, L_000001f3b3ba54f0;  1 drivers
+L_000001f3b3ba5598 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v000001f3b3b58ea0_0 .net *"_ivl_6", 1 0, L_000001f3b3ba5598;  1 drivers
+v000001f3b3b58f50_0 .net *"_ivl_8", 15 0, L_000001f3b3b0e680;  1 drivers
+L_000001f3b3ba53b0 .array/port v000001f3b3ba42f0, L_000001f3b3ba54f0;
+L_000001f3b3ba54f0 .concat [ 6 2 0 0], L_000001f3b3ba5450, L_000001f3b3ba5598;
+S_000001f3b3b59000 .scope generate, "ports[1]" "ports[1]" 3 16, 3 16 0, S_000001f3b3b0e280;
+ .timescale -9 -12;
+P_000001f3b3b49c90 .param/l "i" 1 3 16, +C4<01>;
+L_000001f3b3b0e910 .functor BUFZ 16, L_000001f3b3bed640, C4<0000000000000000>, C4<0000000000000000>, C4<0000000000000000>;
+v000001f3b3b59260_0 .net *"_ivl_0", 15 0, L_000001f3b3bed640;  1 drivers
+v000001f3b3b59310_0 .net *"_ivl_2", 5 0, L_000001f3b3bed6e0;  1 drivers
+v000001f3b3b593c0_0 .net *"_ivl_3", 7 0, L_000001f3b3bed780;  1 drivers
+L_000001f3b3ba55e0 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v000001f3b3b59470_0 .net *"_ivl_6", 1 0, L_000001f3b3ba55e0;  1 drivers
+v000001f3b3ba4030_0 .net *"_ivl_8", 15 0, L_000001f3b3b0e910;  1 drivers
+L_000001f3b3bed640 .array/port v000001f3b3ba42f0, L_000001f3b3bed780;
+L_000001f3b3bed780 .concat [ 6 2 0 0], L_000001f3b3bed6e0, L_000001f3b3ba55e0;
+    .scope S_000001f3b3b0e280;
+T_0 ;
+    %wait E_000001f3b3b4a1d0;
+    %load/vec4 v000001f3b3ba4ef0_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %load/vec4 v000001f3b3ba48c0_0;
+    %load/vec4 v000001f3b3ba4e40_0;
+    %pad/u 8;
+    %ix/vec4 3;
+    %ix/load 4, 0, 0; Constant delay
+    %assign/vec4/a/d v000001f3b3ba42f0, 0, 4;
+T_0.0 ;
+    %jmp T_0;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    "C:\Users\mayan\Desktop\Aalu-ASIC\src\aalu_imem.v";

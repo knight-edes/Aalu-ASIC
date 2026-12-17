@@ -3,108 +3,108 @@ Cannot open file "abc.rc".
 Cannot open file "..\abc.rc".
 Cannot open file "..\..\abc.rc".
 Warning: The last output is interpreted as a constraint.
-VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 399. MonoCNF = no. SkipGen = no. SolveAll = no.
+VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 219. MonoCNF = no. SkipGen = no. SolveAll = no.
 Proved output 1 in frame 0 (trivial).
 Proved output 2 in frame 0 (trivial).
-Proved output 3 in frame 0 (trivial).
-Proved output 4 in frame 0 (trivial).
 Frame Clauses                                                     Max Queue Flops Time
-1 : 0 11                                                                1    17      0.11 sec  T/O =  0  PRV =  4
-Proved output 9 in frame 1.
-Proved output 10 in frame 1.
-Proved output 11 in frame 1.
-Proved output 12 in frame 1.
-Proved output 13 in frame 1.
-Proved output 14 in frame 1.
-2 : 0 28 17 ~6                                                           7    58      0.40 sec  T/O =  0  PRV = 10
-2 : 0 51 32 ~6                                                           7    58      0.42 sec  T/O =  0  PRV = 10
-2 : 0 52 79 ~6                                                           7   101      0.46 sec  T/O =  0  PRV = 10
-2 : 0 55 106 ~6                                                          3   112      0.49 sec  T/O =  0  PRV = 10
-Timing out on output  0 in frame 2 (retrying in next anytime pass).
-2 : 0 55 155 ~6                                                          2   135      0.52 sec  T/O =  1  PRV = 10
-2 : 0 55 205 ~6                                                          2   161      0.56 sec  T/O =  1  PRV = 10
-2 : 0 55 255 ~6                                                          2   187      0.60 sec  T/O =  1  PRV = 10
-2 : 0 55 305 ~6                                                          2   212      0.64 sec  T/O =  1  PRV = 10
-2 : 0 55 355 ~6                                                          2   239      0.68 sec  T/O =  1  PRV = 10
-2 : 0 55 368 ~6                                                          2   243      0.69 sec  T/O =  1  PRV = 10
-Timing out on output  5 in frame 2 (retrying in next anytime pass).
-2 : 0 55 417 ~6                                                          2   264      0.73 sec  T/O =  2  PRV = 10
-2 : 0 55 467 ~6                                                          2   290      0.77 sec  T/O =  2  PRV = 10
-2 : 0 55 517 ~6                                                          2   314      0.81 sec  T/O =  2  PRV = 10
-2 : 0 55 567 ~6                                                          2   337      0.84 sec  T/O =  2  PRV = 10
-2 : 0 55 617 ~6                                                          2   365      0.88 sec  T/O =  2  PRV = 10
-2 : 0 55 631 ~6                                                          2   367      0.89 sec  T/O =  2  PRV = 10
-Timing out on output  6 in frame 2 (retrying in next anytime pass).
-2 : 0 55 680 ~6                                                          2   396      0.94 sec  T/O =  3  PRV = 10
-2 : 0 55 730 ~6                                                          2   418      0.99 sec  T/O =  3  PRV = 10
-2 : 0 55 780 ~6                                                          2   447      1.03 sec  T/O =  3  PRV = 10
-2 : 0 55 830 ~6                                                          2   469      1.08 sec  T/O =  3  PRV = 10
-2 : 0 55 842 ~6                                                          2   476      1.09 sec  T/O =  3  PRV = 10
-Timing out on output  7 in frame 2 (retrying in next anytime pass).
-2 : 0 55 891 ~6                                                          2   498      1.13 sec  T/O =  4  PRV = 10
-2 : 0 55 941 ~6                                                          2   522      1.19 sec  T/O =  4  PRV = 10
-2 : 0 55 991 ~6                                                          2   549      1.25 sec  T/O =  4  PRV = 10
-2 : 0 55 1041 ~6                                                         2   569      1.29 sec  T/O =  4  PRV = 10
-2 : 0 55 1043 ~6                                                         2   571      1.30 sec  T/O =  4  PRV = 10
-Timing out on output  8 in frame 2 (retrying in next anytime pass).
-2 : 0 55 1043 ~6                                                         0   571      1.30 sec  T/O =  5  PRV = 10
-3 : 0 5 0 50 ~1049                                                       0   571      1.32 sec  T/O =  5  PRV = 10
+1 : 0 4                                                                 1     5      0.03 sec  T/O =  0  PRV =  2
+Proved output 5 in frame 1.
+2 : 0 5 46 ~1                                                            3    55      0.15 sec  T/O =  0  PRV =  3
+2 : 0 12 86 ~1                                                           3    77      0.18 sec  T/O =  0  PRV =  3
+2 : 0 21 122 ~1                                                          3    93      0.22 sec  T/O =  0  PRV =  3
+2 : 0 23 169 ~1                                                          3   115      0.26 sec  T/O =  0  PRV =  3
+2 : 0 24 173 ~1                                                          3   119      0.27 sec  T/O =  0  PRV =  3
+Timing out on output 0 in frame 2 (retrying in next anytime pass).
+2 : 0 24 222 ~1                                                          2   141      0.30 sec  T/O =  1  PRV =  3
+2 : 0 24 272 ~1                                                          2   169      0.35 sec  T/O =  1  PRV =  3
+2 : 0 24 322 ~1                                                          2   200      0.38 sec  T/O =  1  PRV =  3
+2 : 0 24 372 ~1                                                          2   221      0.41 sec  T/O =  1  PRV =  3
+2 : 0 24 422 ~1                                                          2   250      0.45 sec  T/O =  1  PRV =  3
+2 : 0 24 449 ~1                                                          2   268      0.47 sec  T/O =  1  PRV =  3
+Timing out on output 3 in frame 2 (retrying in next anytime pass).
+2 : 0 24 498 ~1                                                          2   292      0.51 sec  T/O =  2  PRV =  3
+2 : 0 24 548 ~1                                                          2   317      0.55 sec  T/O =  2  PRV =  3
+2 : 0 24 598 ~1                                                          2   342      0.59 sec  T/O =  2  PRV =  3
+2 : 0 24 648 ~1                                                          2   365      0.66 sec  T/O =  2  PRV =  3
+2 : 0 24 658 ~1                                                          2   365      0.68 sec  T/O =  2  PRV =  3
+Timing out on output 4 in frame 2 (retrying in next anytime pass).
+2 : 0 24 658 ~1                                                          0   365      0.68 sec  T/O =  3  PRV =  3
+3 : 0 3 0 21 ~659                                                        0   365      0.70 sec  T/O =  3  PRV =  3
 All outputs solved or timed out in frame 3.
 Starting new anytime pass, reusing clauses.
 Frame Clauses                                                     Max Queue Flops Time
-1 : 0 5 ~1099                                                            0     0      0.02 sec  T/O =  0  PRV = 10
-2 : 0 9 43 ~1099                                                         4    49      0.06 sec  T/O =  0  PRV = 10
-2 : 0 15 84 ~1099                                                        3    73      0.12 sec  T/O =  0  PRV = 10
-2 : 0 29 114 ~1099                                                       3    87      0.16 sec  T/O =  0  PRV = 10
-2 : 0 35 151 ~1099                                                       4   105      0.22 sec  T/O =  0  PRV = 10
-Timing out on output  0 in frame 2 (retrying in next anytime pass).
-2 : 0 35 200 ~1099                                                       2   134      0.26 sec  T/O =  1  PRV = 10
-2 : 0 35 250 ~1099                                                       2   153      0.31 sec  T/O =  1  PRV = 10
-2 : 0 35 300 ~1099                                                       2   186      0.36 sec  T/O =  1  PRV = 10
-2 : 0 35 350 ~1099                                                       2   216      0.41 sec  T/O =  1  PRV = 10
-2 : 0 35 366 ~1099                                                       2   221      0.42 sec  T/O =  1  PRV = 10
-Timing out on output  5 in frame 2 (retrying in next anytime pass).
-2 : 0 35 415 ~1099                                                       2   248      0.47 sec  T/O =  2  PRV = 10
-2 : 0 35 465 ~1099                                                       2   271      0.52 sec  T/O =  2  PRV = 10
-2 : 0 35 515 ~1099                                                       2   296      0.56 sec  T/O =  2  PRV = 10
-2 : 0 35 565 ~1099                                                       2   325      0.62 sec  T/O =  2  PRV = 10
-2 : 0 35 571 ~1099                                                       2   328      0.62 sec  T/O =  2  PRV = 10
-Timing out on output  6 in frame 2 (retrying in next anytime pass).
-2 : 0 35 620 ~1099                                                       2   349      0.67 sec  T/O =  3  PRV = 10
-2 : 0 35 670 ~1099                                                       2   376      0.72 sec  T/O =  3  PRV = 10
-2 : 0 35 720 ~1099                                                       2   403      0.78 sec  T/O =  3  PRV = 10
-2 : 0 35 770 ~1099                                                       2   424      0.82 sec  T/O =  3  PRV = 10
-2 : 0 35 770 ~1099                                                       0   424      0.83 sec  T/O =  3  PRV = 10
-Timing out on output  7 in frame 2 (retrying in next anytime pass).
-2 : 0 35 819 ~1099                                                       2   442      0.88 sec  T/O =  4  PRV = 10
-2 : 0 35 869 ~1099                                                       2   473      0.94 sec  T/O =  4  PRV = 10
-2 : 0 35 919 ~1099                                                       2   494      1.00 sec  T/O =  4  PRV = 10
-2 : 0 35 956 ~1099                                                       2   515      1.03 sec  T/O =  4  PRV = 10
-Timing out on output  8 in frame 2 (retrying in next anytime pass).
-2 : 0 35 956 ~1099                                                       0   515      1.03 sec  T/O =  5  PRV = 10
-3 : 0 5 0 30 ~2030                                                       0   515      1.08 sec  T/O =  5  PRV = 10
+1 : 0 3 ~680                                                             0     0      0.02 sec  T/O =  0  PRV =  3
+2 : 0 5 46 ~680                                                          3    51      0.17 sec  T/O =  0  PRV =  3
+2 : 0 9 63 ~680                                                          3    55      0.23 sec  T/O =  0  PRV =  3
+Timing out on output 0 in frame 2 (retrying in next anytime pass).
+2 : 0 9 112 ~680                                                         2    86      0.33 sec  T/O =  1  PRV =  3
+2 : 0 9 153 ~680                                                         2   108      0.43 sec  T/O =  1  PRV =  3
+Timing out on output 3 in frame 2 (retrying in next anytime pass).
+2 : 0 9 202 ~680                                                         2   131      0.55 sec  T/O =  2  PRV =  3
+2 : 0 9 246 ~680                                                         2   155      0.63 sec  T/O =  2  PRV =  3
+Timing out on output 4 in frame 2 (retrying in next anytime pass).
+2 : 0 9 246 ~680                                                         0   155      0.63 sec  T/O =  3  PRV =  3
+3 : 0 3 0 6 ~926                                                         0   155      0.65 sec  T/O =  3  PRV =  3
 All outputs solved or timed out in frame 3.
 Starting new anytime pass, reusing clauses.
 Frame Clauses                                                     Max Queue Flops Time
-1 : 0 5 ~2060                                                            0     0      0.04 sec  T/O =  0  PRV = 10
-2 : 0 11 40 ~2060                                                        3    51      0.13 sec  T/O =  0  PRV = 10
-2 : 0 12 55 ~2060                                                        3    63      0.22 sec  T/O =  0  PRV = 10
+1 : 0 3 ~932                                                             0     0      0.03 sec  T/O =  0  PRV =  3
+2 : 0 4 48 ~932                                                          3    52      0.14 sec  T/O =  0  PRV =  3
+2 : 0 15 82 ~932                                                         3    69      0.27 sec  T/O =  0  PRV =  3
+2 : 0 23 119 ~932                                                        3    87      0.37 sec  T/O =  0  PRV =  3
+2 : 0 27 142 ~932                                                        3    96      0.43 sec  T/O =  0  PRV =  3
+Timing out on output 0 in frame 2 (retrying in next anytime pass).
+2 : 0 27 191 ~932                                                        2   119      0.52 sec  T/O =  1  PRV =  3
+2 : 0 27 241 ~932                                                        2   151      0.61 sec  T/O =  1  PRV =  3
+2 : 0 27 291 ~932                                                        2   184      0.69 sec  T/O =  1  PRV =  3
+2 : 0 27 341 ~932                                                        2   203      0.77 sec  T/O =  1  PRV =  3
+2 : 0 27 380 ~932                                                        2   225      0.84 sec  T/O =  1  PRV =  3
+Timing out on output 3 in frame 2 (retrying in next anytime pass).
+2 : 0 27 429 ~932                                                        2   248      0.94 sec  T/O =  2  PRV =  3
+2 : 0 27 479 ~932                                                        2   274      1.04 sec  T/O =  2  PRV =  3
+2 : 0 27 529 ~932                                                        2   296      1.16 sec  T/O =  2  PRV =  3
+2 : 0 27 570 ~932                                                        2   319      1.24 sec  T/O =  2  PRV =  3
+Timing out on output 4 in frame 2 (retrying in next anytime pass).
+2 : 0 27 570 ~932                                                        0   319      1.24 sec  T/O =  3  PRV =  3
+3 : 0 3 0 24 ~1502                                                       0   319      1.31 sec  T/O =  3  PRV =  3
+All outputs solved or timed out in frame 3.
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 3 ~1526                                                            0     0      0.05 sec  T/O =  0  PRV =  3
+2 : 0 6 45 ~1526                                                         3    50      0.21 sec  T/O =  0  PRV =  3
+2 : 0 13 84 ~1526                                                        3    75      0.36 sec  T/O =  0  PRV =  3
+2 : 0 17 128 ~1526                                                       3    92      0.53 sec  T/O =  0  PRV =  3
+2 : 0 22 171 ~1526                                                       3   125      0.68 sec  T/O =  0  PRV =  3
+2 : 0 30 209 ~1526                                                       3   146      0.81 sec  T/O =  0  PRV =  3
+2 : 0 32 219 ~1526                                                       3   153      0.85 sec  T/O =  0  PRV =  3
+Timing out on output 0 in frame 2 (retrying in next anytime pass).
+2 : 0 32 268 ~1526                                                       2   172      0.96 sec  T/O =  1  PRV =  3
+2 : 0 32 318 ~1526                                                       2   202      1.01 sec  T/O =  1  PRV =  3
+2 : 0 32 368 ~1526                                                       2   223      1.07 sec  T/O =  1  PRV =  3
+2 : 0 32 418 ~1526                                                       2   251      1.12 sec  T/O =  1  PRV =  3
+2 : 0 32 468 ~1526                                                       2   278      1.19 sec  T/O =  1  PRV =  3
+2 : 0 32 518 ~1526                                                       2   303      1.24 sec  T/O =  1  PRV =  3
+2 : 0 32 568 ~1526                                                       2   327      1.29 sec  T/O =  1  PRV =  3
+2 : 0 32 577 ~1526                                                       2   332      1.33 sec  T/O =  1  PRV =  3
+Proved output 3 in frame 2.
+Proved output 4 in frame 2.
+3 : 0 3 0 29 ~2103                                                       0   332      1.41 sec  T/O =  1  PRV =  5
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 3 ~2132                                                            0     0      0.04 sec  T/O =  0  PRV =  5
+2 : 0 3 1 ~2132                                                          1     2      0.06 sec  T/O =  0  PRV =  5
 Proved output 0 in frame 2.
-Proved output 5 in frame 2.
-Proved output 6 in frame 2.
-Proved output 7 in frame 2.
-Proved output 8 in frame 2.
-3 : 0 5 0 7 ~2113                                                        0    63      0.35 sec  T/O =  0  PRV = 15
-Block =   26  Oblig =  4399  Clause =  2152  Call = 26089 (sat=83.0%)  Cex =   0  Start =  82
-SAT solving =     0.90 sec ( 32.53 %)
-unsat     =     0.21 sec (  7.51 %)
-sat       =     0.69 sec ( 25.02 %)
-Generalize  =     1.75 sec ( 63.07 %)
-Push clause =     0.03 sec (  1.01 %)
-Ternary sim =     0.86 sec ( 30.97 %)
-Containment =     0.03 sec (  1.23 %)
-CNF compute =     0.05 sec (  1.84 %)
+3 : 0 3 0 0 ~2133                                                        0     2      0.11 sec  T/O =  0  PRV =  6
+Block =   17  Oblig =  4373  Clause =  2136  Call = 25830 (sat=83.0%)  Cex =   0  Start =  82
+SAT solving =     1.25 sec ( 29.77 %)
+unsat     =     0.15 sec (  3.57 %)
+sat       =     1.10 sec ( 26.20 %)
+Generalize  =     2.96 sec ( 70.54 %)
+Push clause =     0.04 sec (  1.05 %)
+Ternary sim =     1.73 sec ( 41.18 %)
+Containment =     0.03 sec (  0.79 %)
+CNF compute =     0.06 sec (  1.31 %)
 Refinement  =     0.00 sec (  0.00 %)
-TOTAL       =     2.77 sec (100.00 %)
-Property proved.  Time =     2.79 sec
+TOTAL       =     4.20 sec (100.00 %)
+Property proved.  Time =     4.20 sec
 Counter-example is not available.

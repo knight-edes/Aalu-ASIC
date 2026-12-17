@@ -1,0 +1,103 @@
+#! 
+:ivl_version "14.0 (devel)" "(s20260301-1548-gda458dc92-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\OSS-CA~1\lib\ivl\system.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\va_math.vpi";
+:vpi_module "C:\OSS-CA~1\lib\ivl\v2009.vpi";
+S_000001dc8fa06dc0 .scope package, "$unit" "$unit" 2 1;
+ .timescale -9 -12;
+S_000001dc8fa2a500 .scope module, "aalu_irq" "aalu_irq" 3 2;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /INPUT 1 "rst";
+    .port_info 2 /INPUT 8 "engine_set";
+    .port_info 3 /INPUT 8 "engine_clr";
+    .port_info 4 /INPUT 8 "host_set";
+    .port_info 5 /INPUT 8 "host_clr";
+    .port_info 6 /OUTPUT 8 "flags";
+P_000001dc8f9ea5e0 .param/l "NUM_ENGINES" 0 3 2, +C4<00000000000000000000000000000001>;
+v000001dc8fa07110_0 .var "c", 7 0;
+o000001dc8fa3cfc8 .functor BUFZ 1, c4<z>; HiZ drive
+v000001dc8fa38430_0 .net "clk", o000001dc8fa3cfc8;  0 drivers
+o000001dc8fa3cff8 .functor BUFZ 8, c4<zzzzzzzz>; HiZ drive
+v000001dc8fa384e0_0 .net "engine_clr", 7 0, o000001dc8fa3cff8;  0 drivers
+o000001dc8fa3d028 .functor BUFZ 8, c4<zzzzzzzz>; HiZ drive
+v000001dc8fa38590_0 .net "engine_set", 7 0, o000001dc8fa3d028;  0 drivers
+v000001dc8fa38640_0 .var "flags", 7 0;
+o000001dc8fa3d088 .functor BUFZ 8, c4<zzzzzzzz>; HiZ drive
+v000001dc8fa386f0_0 .net "host_clr", 7 0, o000001dc8fa3d088;  0 drivers
+o000001dc8fa3d0b8 .functor BUFZ 8, c4<zzzzzzzz>; HiZ drive
+v000001dc8fa387a0_0 .net "host_set", 7 0, o000001dc8fa3d0b8;  0 drivers
+v000001dc8fa38850_0 .var/i "i", 31 0;
+o000001dc8fa3d118 .functor BUFZ 1, c4<z>; HiZ drive
+v000001dc8fa38900_0 .net "rst", o000001dc8fa3d118;  0 drivers
+v000001dc8fa389b0_0 .var "s", 7 0;
+E_000001dc8f9ea960 .event posedge, v000001dc8fa38430_0;
+E_000001dc8f9eaae0/0 .event anyedge, v000001dc8fa387a0_0, v000001dc8fa386f0_0, v000001dc8fa389b0_0, v000001dc8fa38590_0;
+E_000001dc8f9eaae0/1 .event anyedge, v000001dc8fa07110_0, v000001dc8fa384e0_0;
+E_000001dc8f9eaae0 .event/or E_000001dc8f9eaae0/0, E_000001dc8f9eaae0/1;
+    .scope S_000001dc8fa2a500;
+T_0 ;
+    %wait E_000001dc8f9eaae0;
+    %load/vec4 v000001dc8fa387a0_0;
+    %store/vec4 v000001dc8fa389b0_0, 0, 8;
+    %load/vec4 v000001dc8fa386f0_0;
+    %store/vec4 v000001dc8fa07110_0, 0, 8;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v000001dc8fa38850_0, 0, 32;
+T_0.0 ; Top of for-loop
+    %load/vec4 v000001dc8fa38850_0;
+    %cmpi/s 1, 0, 32;
+	  %jmp/0xz T_0.1, 5;
+    %load/vec4 v000001dc8fa389b0_0;
+    %load/vec4 v000001dc8fa38590_0;
+    %load/vec4 v000001dc8fa38850_0;
+    %muli 8, 0, 32;
+    %part/s 8;
+    %or;
+    %store/vec4 v000001dc8fa389b0_0, 0, 8;
+    %load/vec4 v000001dc8fa07110_0;
+    %load/vec4 v000001dc8fa384e0_0;
+    %load/vec4 v000001dc8fa38850_0;
+    %muli 8, 0, 32;
+    %part/s 8;
+    %or;
+    %store/vec4 v000001dc8fa07110_0, 0, 8;
+T_0.2 ; for-loop step statement
+    %load/vec4 v000001dc8fa38850_0;
+    %addi 1, 0, 32;
+    %store/vec4 v000001dc8fa38850_0, 0, 32;
+    %jmp T_0.0;
+T_0.1 ; for-loop exit label
+    %jmp T_0;
+    .thread T_0, $push;
+    .scope S_000001dc8fa2a500;
+T_1 ;
+    %wait E_000001dc8f9ea960;
+    %load/vec4 v000001dc8fa38900_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_1.0, 8;
+    %pushi/vec4 0, 0, 8;
+    %assign/vec4 v000001dc8fa38640_0, 0;
+    %jmp T_1.1;
+T_1.0 ;
+    %load/vec4 v000001dc8fa38640_0;
+    %load/vec4 v000001dc8fa07110_0;
+    %inv;
+    %and;
+    %load/vec4 v000001dc8fa389b0_0;
+    %or;
+    %assign/vec4 v000001dc8fa38640_0, 0;
+T_1.1 ;
+    %jmp T_1;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    "C:\Users\mayan\Desktop\Aalu-ASIC\src\aalu_irq.v";

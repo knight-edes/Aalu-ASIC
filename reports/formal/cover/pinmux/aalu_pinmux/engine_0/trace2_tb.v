@@ -8,19 +8,19 @@ module testbench(input clock, output reg genclock);
 `endif
   reg genclock = 1;
   reg [31:0] cycle = 0;
-  reg [31:0] PI_engine_out;
-  reg [31:0] PI_engine_oe;
   reg [31:0] PI_gpio_in;
-  reg [19:0] PI_win_base;
   wire [0:0] PI_clk = clock;
+  reg [15:0] PI_engine_out;
+  reg [15:0] PI_engine_oe;
   reg [0:0] PI_rst;
+  reg [9:0] PI_win_base;
   aalu_pinmux UUT (
+    .gpio_in(PI_gpio_in),
+    .clk(PI_clk),
     .engine_out(PI_engine_out),
     .engine_oe(PI_engine_oe),
-    .gpio_in(PI_gpio_in),
-    .win_base(PI_win_base),
-    .clk(PI_clk),
-    .rst(PI_rst)
+    .rst(PI_rst),
+    .win_base(PI_win_base)
   );
 `ifndef VERILATOR
   initial begin
@@ -39,29 +39,30 @@ module testbench(input clock, output reg genclock);
 `ifndef VERILATOR
     #1;
 `endif
-    // UUT.$auto$async2sync.\cc:107:execute$728  = 1'b0;
-    // UUT.$auto$async2sync.\cc:116:execute$726  = 1'b1;
-    // UUT.$auto$async2sync.\cc:116:execute$732  = 1'b1;
-    // UUT.$auto$async2sync.\cc:116:execute$738  = 1'b1;
+    // UUT.$auto$async2sync.\cc:107:execute$669  = 1'b0;
+    // UUT.$auto$async2sync.\cc:116:execute$637  = 1'b1;
+    // UUT.$auto$async2sync.\cc:116:execute$643  = 1'b1;
+    // UUT.$auto$async2sync.\cc:116:execute$667  = 1'b1;
+    // UUT.$auto$async2sync.\cc:116:execute$673  = 1'b1;
     UUT.sync1 = 32'b00000000000000000000000000000000;
     UUT.sync2 = 32'b00000000000000000000000000000000;
-    UUT.f_pin = 5'b10101;
+    UUT.f_pin = 5'b00000;
 
     // state 0
-    PI_engine_out = 32'b00000000000000000000000000000000;
-    PI_engine_oe = 32'b11000011111111111111111100001000;
     PI_gpio_in = 32'b00000000000000000000000000000000;
-    PI_win_base = 20'b10101100110111110010;
+    PI_engine_out = 16'b0000000000000000;
+    PI_engine_oe = 16'b1111111001011110;
     PI_rst = 1'b0;
+    PI_win_base = 10'b0000011111;
   end
   always @(posedge clock) begin
     // state 1
     if (cycle == 0) begin
-      PI_engine_out <= 32'b00000000000000000000000000000000;
-      PI_engine_oe <= 32'b00000000000000000000000000000000;
       PI_gpio_in <= 32'b00000000000000000000000000000000;
-      PI_win_base <= 20'b00000000000000000000;
+      PI_engine_out <= 16'b0000000000000000;
+      PI_engine_oe <= 16'b0000000000000000;
       PI_rst <= 1'b0;
+      PI_win_base <= 10'b0000000000;
     end
 
     genclock <= cycle < 1;

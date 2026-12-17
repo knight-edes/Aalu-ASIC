@@ -1,0 +1,2792 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Running command `
+            read_verilog src/aalu_imem.v;
+            chparam -set NUM_ENGINES 1 aalu_imem;
+            hierarchy -check -top aalu_imem;
+            synth -top aalu_imem;
+            check;
+            stat;
+        ' --
+
+1. Executing Verilog-2005 frontend: src/aalu_imem.v
+Parsing Verilog input from `src/aalu_imem.v' to AST representation.
+Generating RTLIL representation for module `\aalu_imem'.
+Successfully finished Verilog frontend.
+Parameter \NUM_ENGINES = 1
+
+2. Executing AST frontend in derive mode using pre-parsed AST for module `\aalu_imem'.
+Parameter \NUM_ENGINES = 1
+Generating RTLIL representation for module `$paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000001'.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \aalu_imem
+
+3.2. Analyzing design hierarchy..
+Top module:  \aalu_imem
+Removed 0 unused modules.
+
+4. Executing SYNTH pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \aalu_imem
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \aalu_imem
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $src/aalu_imem.v:13$proc$12 in module aalu_imem.
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 3 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~1 debug messages>
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\aalu_imem.$src/aalu_imem.v:13$proc$12'.
+     1/3: $1$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$18
+     2/3: $1$memwr$\mem$src/aalu_imem.v:14$11_DATA[15:0]$17
+     3/3: $1$memwr$\mem$src/aalu_imem.v:14$11_ADDR[5:0]$16
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\aalu_imem.$memwr$\mem$src/aalu_imem.v:14$11_ADDR' using process `\aalu_imem.$src/aalu_imem.v:13$proc$12'.
+  created $dff cell `$procdff$29' with positive edge clock.
+Creating register for signal `\aalu_imem.$memwr$\mem$src/aalu_imem.v:14$11_DATA' using process `\aalu_imem.$src/aalu_imem.v:13$proc$12'.
+  created $dff cell `$procdff$30' with positive edge clock.
+Creating register for signal `\aalu_imem.$memwr$\mem$src/aalu_imem.v:14$11_EN' using process `\aalu_imem.$src/aalu_imem.v:13$proc$12'.
+  created $dff cell `$procdff$31' with positive edge clock.
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\aalu_imem.$src/aalu_imem.v:13$proc$12'.
+Removing empty process `aalu_imem.$src/aalu_imem.v:13$proc$12'.
+Cleaned up 1 empty switch.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.4. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_imem...
+Found and reported 0 problems.
+
+4.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 3 unused cells and 13 unused wires.
+<suppressed ~4 debug messages>
+
+4.6. Executing OPT pass (performing simple optimizations).
+
+4.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 5 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+    Consolidated identical input bits for $mux cell $procmux$21:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15
+      New ports: A=1'0, B=1'1, Y=$0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0]
+      New connections: $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [15:1] = { $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] $0$memwr$\mem$src/aalu_imem.v:14$11_EN[15:0]$15 [0] }
+  Optimizing cells in module \aalu_imem.
+Performed a total of 1 changes.
+
+4.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 5 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+Performed a total of 0 changes.
+
+4.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 5 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.6.16. Finished fast OPT passes. (There is nothing left to do.)
+
+4.7. Executing FSM pass (extract and optimize FSM).
+
+4.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+4.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+4.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+4.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+4.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 5 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 5 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+
+4.10. Executing PEEPOPT pass (run peephole optimizers).
+
+4.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module aalu_imem:
+  created 0 $alu and 0 $macc cells.
+
+4.13. Executing SHARE pass (SAT-based resource sharing).
+
+4.14. Executing OPT pass (performing simple optimizations).
+
+4.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 5 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+Performed a total of 0 changes.
+
+4.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 5 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.14.9. Finished fast OPT passes. (There is nothing left to do.)
+
+4.15. Executing MEMORY pass.
+
+4.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+4.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+4.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing aalu_imem.mem write port 0.
+
+4.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+4.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\mem'[0] in module `\aalu_imem':
+    no output FF found.
+Checking read port address `\mem'[0] in module `\aalu_imem':
+    no address FF found.
+
+4.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+4.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+4.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.17. Executing OPT pass (performing simple optimizations).
+
+4.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+<suppressed ~3 debug messages>
+
+4.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 1 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+4.17.5. Finished fast OPT passes.
+
+4.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \mem in module \aalu_imem:
+  created 64 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 63 $mux cells.
+  write interface: 64 write mux blocks.
+
+4.19. Executing OPT pass (performing simple optimizations).
+
+4.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+<suppressed ~12 debug messages>
+
+4.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 349 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~192 debug messages>
+
+4.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+Performed a total of 0 changes.
+
+4.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 349 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.19.6. Executing OPT_SHARE pass.
+
+4.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 0 unused cells and 134 unused wires.
+<suppressed ~1 debug messages>
+
+4.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.19.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.19.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~192 debug messages>
+
+4.19.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+Performed a total of 0 changes.
+
+4.19.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 349 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.19.14. Executing OPT_SHARE pass.
+
+4.19.15. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $memory\mem[0]$35 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[0]).
+Adding EN signal on $memory\mem[1]$37 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[1]).
+Adding EN signal on $memory\mem[2]$39 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[2]).
+Adding EN signal on $memory\mem[3]$41 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[3]).
+Adding EN signal on $memory\mem[4]$43 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[4]).
+Adding EN signal on $memory\mem[5]$45 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[5]).
+Adding EN signal on $memory\mem[6]$47 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[6]).
+Adding EN signal on $memory\mem[7]$49 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[7]).
+Adding EN signal on $memory\mem[8]$51 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[8]).
+Adding EN signal on $memory\mem[9]$53 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[9]).
+Adding EN signal on $memory\mem[10]$55 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[10]).
+Adding EN signal on $memory\mem[11]$57 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[11]).
+Adding EN signal on $memory\mem[12]$59 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[12]).
+Adding EN signal on $memory\mem[13]$61 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[13]).
+Adding EN signal on $memory\mem[14]$63 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[14]).
+Adding EN signal on $memory\mem[15]$65 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[15]).
+Adding EN signal on $memory\mem[16]$67 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[16]).
+Adding EN signal on $memory\mem[17]$69 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[17]).
+Adding EN signal on $memory\mem[18]$71 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[18]).
+Adding EN signal on $memory\mem[19]$73 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[19]).
+Adding EN signal on $memory\mem[20]$75 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[20]).
+Adding EN signal on $memory\mem[21]$77 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[21]).
+Adding EN signal on $memory\mem[22]$79 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[22]).
+Adding EN signal on $memory\mem[23]$81 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[23]).
+Adding EN signal on $memory\mem[24]$83 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[24]).
+Adding EN signal on $memory\mem[25]$85 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[25]).
+Adding EN signal on $memory\mem[26]$87 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[26]).
+Adding EN signal on $memory\mem[27]$89 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[27]).
+Adding EN signal on $memory\mem[28]$91 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[28]).
+Adding EN signal on $memory\mem[29]$93 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[29]).
+Adding EN signal on $memory\mem[30]$95 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[30]).
+Adding EN signal on $memory\mem[31]$97 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[31]).
+Adding EN signal on $memory\mem[32]$99 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[32]).
+Adding EN signal on $memory\mem[33]$101 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[33]).
+Adding EN signal on $memory\mem[34]$103 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[34]).
+Adding EN signal on $memory\mem[35]$105 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[35]).
+Adding EN signal on $memory\mem[36]$107 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[36]).
+Adding EN signal on $memory\mem[37]$109 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[37]).
+Adding EN signal on $memory\mem[38]$111 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[38]).
+Adding EN signal on $memory\mem[39]$113 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[39]).
+Adding EN signal on $memory\mem[40]$115 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[40]).
+Adding EN signal on $memory\mem[41]$117 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[41]).
+Adding EN signal on $memory\mem[42]$119 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[42]).
+Adding EN signal on $memory\mem[43]$121 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[43]).
+Adding EN signal on $memory\mem[44]$123 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[44]).
+Adding EN signal on $memory\mem[45]$125 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[45]).
+Adding EN signal on $memory\mem[46]$127 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[46]).
+Adding EN signal on $memory\mem[47]$129 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[47]).
+Adding EN signal on $memory\mem[48]$131 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[48]).
+Adding EN signal on $memory\mem[49]$133 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[49]).
+Adding EN signal on $memory\mem[50]$135 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[50]).
+Adding EN signal on $memory\mem[51]$137 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[51]).
+Adding EN signal on $memory\mem[52]$139 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[52]).
+Adding EN signal on $memory\mem[53]$141 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[53]).
+Adding EN signal on $memory\mem[54]$143 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[54]).
+Adding EN signal on $memory\mem[55]$145 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[55]).
+Adding EN signal on $memory\mem[56]$147 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[56]).
+Adding EN signal on $memory\mem[57]$149 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[57]).
+Adding EN signal on $memory\mem[58]$151 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[58]).
+Adding EN signal on $memory\mem[59]$153 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[59]).
+Adding EN signal on $memory\mem[60]$155 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[60]).
+Adding EN signal on $memory\mem[61]$157 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[61]).
+Adding EN signal on $memory\mem[62]$159 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[62]).
+Adding EN signal on $memory\mem[63]$161 ($dff) from module aalu_imem (D = \wr_data, Q = \mem[63]).
+
+4.19.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 64 unused cells and 64 unused wires.
+<suppressed ~65 debug messages>
+
+4.19.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.19.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.19.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_imem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~64 debug messages>
+
+4.19.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_imem.
+Performed a total of 0 changes.
+
+4.19.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 285 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.19.22. Executing OPT_SHARE pass.
+
+4.19.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.19.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.19.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.19.26. Finished fast OPT passes. (There is nothing left to do.)
+
+4.20. Executing TECHMAP pass (map to technology primitives).
+
+4.20.1. Executing Verilog-2005 frontend: C:\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+4.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $dffe.
+No more expansions possible.
+<suppressed ~362 debug messages>
+
+4.21. Executing OPT pass (performing simple optimizations).
+
+4.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 2190 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Removed a total of 0 cells.
+
+4.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+
+4.21.5. Finished fast OPT passes.
+
+4.22. Executing ABC pass (technology mapping using ABC).
+
+4.22.1. Summary of detected clock domains:
+  36 cells in clk=\clk, en=$memory\mem$wren[0][0][0]$y$375, arst={ }, srst={ }
+  22 cells in clk=\clk, en=$memory\mem$wren[1][0][0]$y$385, arst={ }, srst={ }
+  67 cells in clk=\clk, en=$memory\mem$wren[2][0][0]$y$397, arst={ }, srst={ }
+  20 cells in clk=\clk, en=$memory\mem$wren[3][0][0]$y$405, arst={ }, srst={ }
+  35 cells in clk=\clk, en=$memory\mem$wren[4][0][0]$y$417, arst={ }, srst={ }
+  20 cells in clk=\clk, en=$memory\mem$wren[5][0][0]$y$425, arst={ }, srst={ }
+  52 cells in clk=\clk, en=$memory\mem$wren[6][0][0]$y$435, arst={ }, srst={ }
+  20 cells in clk=\clk, en=$memory\mem$wren[7][0][0]$y$443, arst={ }, srst={ }
+  38 cells in clk=\clk, en=$memory\mem$wren[8][0][0]$y$453, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[9][0][0]$y$459, arst={ }, srst={ }
+  98 cells in clk=\clk, en=$memory\mem$wren[10][0][0]$y$465, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[11][0][0]$y$471, arst={ }, srst={ }
+  34 cells in clk=\clk, en=$memory\mem$wren[12][0][0]$y$477, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[13][0][0]$y$483, arst={ }, srst={ }
+  50 cells in clk=\clk, en=$memory\mem$wren[14][0][0]$y$489, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[15][0][0]$y$495, arst={ }, srst={ }
+  35 cells in clk=\clk, en=$memory\mem$wren[16][0][0]$y$507, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[17][0][0]$y$513, arst={ }, srst={ }
+  66 cells in clk=\clk, en=$memory\mem$wren[18][0][0]$y$519, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[19][0][0]$y$525, arst={ }, srst={ }
+  34 cells in clk=\clk, en=$memory\mem$wren[20][0][0]$y$531, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[21][0][0]$y$537, arst={ }, srst={ }
+  50 cells in clk=\clk, en=$memory\mem$wren[22][0][0]$y$543, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[23][0][0]$y$549, arst={ }, srst={ }
+  36 cells in clk=\clk, en=$memory\mem$wren[24][0][0]$y$557, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[25][0][0]$y$563, arst={ }, srst={ }
+  82 cells in clk=\clk, en=$memory\mem$wren[26][0][0]$y$569, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[27][0][0]$y$575, arst={ }, srst={ }
+  34 cells in clk=\clk, en=$memory\mem$wren[28][0][0]$y$581, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[29][0][0]$y$587, arst={ }, srst={ }
+  50 cells in clk=\clk, en=$memory\mem$wren[30][0][0]$y$593, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[31][0][0]$y$599, arst={ }, srst={ }
+  35 cells in clk=\clk, en=$memory\mem$wren[32][0][0]$y$611, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[33][0][0]$y$617, arst={ }, srst={ }
+  66 cells in clk=\clk, en=$memory\mem$wren[34][0][0]$y$623, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[35][0][0]$y$629, arst={ }, srst={ }
+  34 cells in clk=\clk, en=$memory\mem$wren[36][0][0]$y$635, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[37][0][0]$y$641, arst={ }, srst={ }
+  50 cells in clk=\clk, en=$memory\mem$wren[38][0][0]$y$647, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[39][0][0]$y$653, arst={ }, srst={ }
+  36 cells in clk=\clk, en=$memory\mem$wren[40][0][0]$y$661, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[41][0][0]$y$667, arst={ }, srst={ }
+  114 cells in clk=\clk, en=$memory\mem$wren[42][0][0]$y$673, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[43][0][0]$y$679, arst={ }, srst={ }
+  34 cells in clk=\clk, en=$memory\mem$wren[44][0][0]$y$685, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[45][0][0]$y$691, arst={ }, srst={ }
+  50 cells in clk=\clk, en=$memory\mem$wren[46][0][0]$y$697, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[47][0][0]$y$703, arst={ }, srst={ }
+  36 cells in clk=\clk, en=$memory\mem$wren[48][0][0]$y$713, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[49][0][0]$y$719, arst={ }, srst={ }
+  66 cells in clk=\clk, en=$memory\mem$wren[50][0][0]$y$725, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[51][0][0]$y$731, arst={ }, srst={ }
+  34 cells in clk=\clk, en=$memory\mem$wren[52][0][0]$y$737, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[53][0][0]$y$743, arst={ }, srst={ }
+  50 cells in clk=\clk, en=$memory\mem$wren[54][0][0]$y$749, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[55][0][0]$y$755, arst={ }, srst={ }
+  36 cells in clk=\clk, en=$memory\mem$wren[56][0][0]$y$763, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[57][0][0]$y$769, arst={ }, srst={ }
+  82 cells in clk=\clk, en=$memory\mem$wren[58][0][0]$y$775, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[59][0][0]$y$781, arst={ }, srst={ }
+  34 cells in clk=\clk, en=$memory\mem$wren[60][0][0]$y$787, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[61][0][0]$y$793, arst={ }, srst={ }
+  50 cells in clk=\clk, en=$memory\mem$wren[62][0][0]$y$799, arst={ }, srst={ }
+  18 cells in clk=\clk, en=$memory\mem$wren[63][0][0]$y$805, arst={ }, srst={ }
+
+4.22.2. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[0][0][0]$y$375
+
+4.22.3. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[1][0][0]$y$385
+
+4.22.4. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[2][0][0]$y$397
+
+4.22.5. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[3][0][0]$y$405
+
+4.22.6. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[4][0][0]$y$417
+
+4.22.7. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[5][0][0]$y$425
+
+4.22.8. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[6][0][0]$y$435
+
+4.22.9. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[7][0][0]$y$443
+
+4.22.10. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[8][0][0]$y$453
+
+4.22.11. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[9][0][0]$y$459
+
+4.22.12. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[10][0][0]$y$465
+
+4.22.13. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[11][0][0]$y$471
+
+4.22.14. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[12][0][0]$y$477
+
+4.22.15. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[13][0][0]$y$483
+
+4.22.16. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[14][0][0]$y$489
+
+4.22.17. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[15][0][0]$y$495
+
+4.22.18. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[16][0][0]$y$507
+
+4.22.19. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[17][0][0]$y$513
+
+4.22.20. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[18][0][0]$y$519
+
+4.22.21. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[19][0][0]$y$525
+
+4.22.22. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[20][0][0]$y$531
+
+4.22.23. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[21][0][0]$y$537
+
+4.22.24. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[22][0][0]$y$543
+
+4.22.25. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[23][0][0]$y$549
+
+4.22.26. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[24][0][0]$y$557
+
+4.22.27. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[25][0][0]$y$563
+
+4.22.28. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[26][0][0]$y$569
+
+4.22.29. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[27][0][0]$y$575
+
+4.22.30. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[28][0][0]$y$581
+
+4.22.31. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[29][0][0]$y$587
+
+4.22.32. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[30][0][0]$y$593
+
+4.22.33. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[31][0][0]$y$599
+
+4.22.34. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[32][0][0]$y$611
+
+4.22.35. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[33][0][0]$y$617
+
+4.22.36. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[34][0][0]$y$623
+
+4.22.37. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[35][0][0]$y$629
+
+4.22.37.1. Executed ABC.
+Extracted 20 gates and 58 wires to a netlist network with 38 inputs and 19 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.37.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        4
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       38
+ABC RESULTS:          output signals:       19
+Removing temp directory.
+
+4.22.37.1. Executed ABC.
+Extracted 6 gates and 11 wires to a netlist network with 5 inputs and 5 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.37.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        3
+ABC RESULTS:               NOR cells:        1
+ABC RESULTS:               NOT cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        5
+ABC RESULTS:          output signals:        5
+Removing temp directory.
+
+4.22.38. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[36][0][0]$y$635
+
+4.22.38.1. Executed ABC.
+Extracted 51 gates and 122 wires to a netlist network with 71 inputs and 18 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       19
+ABC RESULTS:            ANDNOT cells:       16
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:              NAND cells:       32
+ABC RESULTS:               NOR cells:       16
+ABC RESULTS:             ORNOT cells:       16
+ABC RESULTS:        internal signals:       33
+ABC RESULTS:           input signals:       71
+ABC RESULTS:          output signals:       18
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 4 gates and 9 wires to a netlist network with 5 inputs and 3 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        4
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        5
+ABC RESULTS:          output signals:        3
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 19 gates and 56 wires to a netlist network with 37 inputs and 18 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        3
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       37
+ABC RESULTS:          output signals:       18
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 4 gates and 9 wires to a netlist network with 5 inputs and 3 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        4
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        5
+ABC RESULTS:          output signals:        3
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 36 gates and 90 wires to a netlist network with 54 inputs and 19 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:            ANDNOT cells:        1
+ABC RESULTS:               MUX cells:       32
+ABC RESULTS:               NOT cells:        1
+ABC RESULTS:        internal signals:       17
+ABC RESULTS:           input signals:       54
+ABC RESULTS:          output signals:       19
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 4 gates and 9 wires to a netlist network with 5 inputs and 3 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        4
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        5
+ABC RESULTS:          output signals:        3
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 22 gates and 60 wires to a netlist network with 38 inputs and 21 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        3
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:               NOR cells:        1
+ABC RESULTS:               NOT cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       38
+ABC RESULTS:          output signals:       21
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 82 gates and 186 wires to a netlist network with 104 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       34
+ABC RESULTS:            ANDNOT cells:       32
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:              NAND cells:       64
+ABC RESULTS:               NOR cells:       32
+ABC RESULTS:             ORNOT cells:       32
+ABC RESULTS:        internal signals:       65
+ABC RESULTS:           input signals:      104
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 18 gates and 54 wires to a netlist network with 36 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       36
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 34 gates and 87 wires to a netlist network with 53 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       32
+ABC RESULTS:        internal signals:       17
+ABC RESULTS:           input signals:       53
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.38.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.38.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[37][0][0]$y$641
+
+4.22.39.1. Executed ABC.
+Extracted 19 gates and 56 wires to a netlist network with 37 inputs and 18 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        3
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       37
+ABC RESULTS:          output signals:       18
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 50 gates and 120 wires to a netlist network with 70 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       18
+ABC RESULTS:            ANDNOT cells:       16
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:              NAND cells:       32
+ABC RESULTS:               NOR cells:       16
+ABC RESULTS:             ORNOT cells:       16
+ABC RESULTS:        internal signals:       33
+ABC RESULTS:           input signals:       70
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 18 gates and 54 wires to a netlist network with 36 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       36
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 34 gates and 87 wires to a netlist network with 53 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       32
+ABC RESULTS:        internal signals:       17
+ABC RESULTS:           input signals:       53
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 20 gates and 58 wires to a netlist network with 38 inputs and 19 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        4
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       38
+ABC RESULTS:          output signals:       19
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 66 gates and 153 wires to a netlist network with 87 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       34
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:              NAND cells:       48
+ABC RESULTS:               NOR cells:       32
+ABC RESULTS:                OR cells:       16
+ABC RESULTS:             ORNOT cells:       16
+ABC RESULTS:        internal signals:       49
+ABC RESULTS:           input signals:       87
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 18 gates and 54 wires to a netlist network with 36 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       36
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 34 gates and 87 wires to a netlist network with 53 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       32
+ABC RESULTS:        internal signals:       17
+ABC RESULTS:           input signals:       53
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 19 gates and 56 wires to a netlist network with 37 inputs and 18 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        3
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       37
+ABC RESULTS:          output signals:       18
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 50 gates and 120 wires to a netlist network with 70 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       18
+ABC RESULTS:            ANDNOT cells:       16
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:              NAND cells:       32
+ABC RESULTS:               NOR cells:       16
+ABC RESULTS:             ORNOT cells:       16
+ABC RESULTS:        internal signals:       33
+ABC RESULTS:           input signals:       70
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.39.1. Executed ABC.
+Extracted 18 gates and 54 wires to a netlist network with 36 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.39.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       36
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.40. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[38][0][0]$y$647
+
+4.22.40.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.40.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.41. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[39][0][0]$y$653
+
+4.22.42. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[40][0][0]$y$661
+
+4.22.43. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[41][0][0]$y$667
+
+4.22.44. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[42][0][0]$y$673
+
+4.22.45. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[43][0][0]$y$679
+
+4.22.46. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[44][0][0]$y$685
+
+4.22.47. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[45][0][0]$y$691
+
+4.22.48. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[46][0][0]$y$697
+
+4.22.49. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[47][0][0]$y$703
+
+4.22.50. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[48][0][0]$y$713
+
+4.22.51. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[49][0][0]$y$719
+
+4.22.52. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[50][0][0]$y$725
+
+4.22.53. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[51][0][0]$y$731
+
+4.22.54. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[52][0][0]$y$737
+
+4.22.55. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[53][0][0]$y$743
+
+4.22.56. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[54][0][0]$y$749
+
+4.22.57. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[55][0][0]$y$755
+
+4.22.58. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[56][0][0]$y$763
+
+4.22.59. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[57][0][0]$y$769
+
+4.22.60. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[58][0][0]$y$775
+
+4.22.61. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[59][0][0]$y$781
+
+4.22.62. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[60][0][0]$y$787
+
+4.22.63. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[61][0][0]$y$793
+
+4.22.64. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[62][0][0]$y$799
+
+4.22.65. Extracting gate netlist of module `\aalu_imem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $memory\mem$wren[63][0][0]$y$805
+
+4.22.65.1. Executed ABC.
+Extracted 34 gates and 87 wires to a netlist network with 53 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       32
+ABC RESULTS:        internal signals:       17
+ABC RESULTS:           input signals:       53
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 20 gates and 58 wires to a netlist network with 38 inputs and 19 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        4
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       38
+ABC RESULTS:          output signals:       19
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 98 gates and 219 wires to a netlist network with 121 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       50
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:              NAND cells:       96
+ABC RESULTS:               NOR cells:       64
+ABC RESULTS:                OR cells:       16
+ABC RESULTS:             ORNOT cells:       16
+ABC RESULTS:        internal signals:       81
+ABC RESULTS:           input signals:      121
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 18 gates and 54 wires to a netlist network with 36 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       36
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 34 gates and 87 wires to a netlist network with 53 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       32
+ABC RESULTS:        internal signals:       17
+ABC RESULTS:           input signals:       53
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 20 gates and 57 wires to a netlist network with 37 inputs and 19 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:            ANDNOT cells:        1
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:               NOT cells:        1
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       37
+ABC RESULTS:          output signals:       19
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 50 gates and 120 wires to a netlist network with 70 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       18
+ABC RESULTS:            ANDNOT cells:       16
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:              NAND cells:       32
+ABC RESULTS:               NOR cells:       16
+ABC RESULTS:             ORNOT cells:       16
+ABC RESULTS:        internal signals:       33
+ABC RESULTS:           input signals:       70
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 18 gates and 54 wires to a netlist network with 36 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       36
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 34 gates and 87 wires to a netlist network with 53 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       32
+ABC RESULTS:        internal signals:       17
+ABC RESULTS:           input signals:       53
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 20 gates and 58 wires to a netlist network with 38 inputs and 19 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        4
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       38
+ABC RESULTS:          output signals:       19
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 66 gates and 153 wires to a netlist network with 87 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       34
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:              NAND cells:       48
+ABC RESULTS:               NOR cells:       32
+ABC RESULTS:                OR cells:       16
+ABC RESULTS:             ORNOT cells:       16
+ABC RESULTS:        internal signals:       49
+ABC RESULTS:           input signals:       87
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 18 gates and 54 wires to a netlist network with 36 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       16
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       36
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 34 gates and 87 wires to a netlist network with 53 inputs and 17 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:               MUX cells:       32
+ABC RESULTS:        internal signals:       17
+ABC RESULTS:           input signals:       53
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.22.65.1. Executed ABC.
+Extracted 2 gates and 5 wires to a netlist network with 3 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.22.65.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+Removing global temp directory.
+
+4.23. Executing OPT pass (performing simple optimizations).
+
+4.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_imem.
+
+4.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_imem'.
+Computing hashes of 2926 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+Computing hashes of 2871 cells of `\aalu_imem'.
+Finding duplicate cells in `\aalu_imem'.
+<suppressed ~165 debug messages>
+Removed a total of 55 cells.
+
+4.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_imem..
+Removed 0 unused cells and 2090 unused wires.
+<suppressed ~1 debug messages>
+
+4.23.5. Finished fast OPT passes.
+
+4.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_imem'. Setting top module to aalu_imem.
+
+4.24.1. Analyzing design hierarchy..
+Top module:  \aalu_imem
+
+4.24.2. Analyzing design hierarchy..
+Top module:  \aalu_imem
+Removed 0 unused modules.
+
+4.25. Printing statistics.
+
+=== aalu_imem ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1901 wires
+     2901 wire bits
+       70 public wires
+     1070 public wire bits
+        6 ports
+       46 port bits
+     2871 cells
+       98   $_ANDNOT_
+      301   $_AND_
+     1024   $_DFFE_PP_
+      640   $_MUX_
+      384   $_NAND_
+      226   $_NOR_
+        6   $_NOT_
+      144   $_ORNOT_
+       48   $_OR_
+
+4.26. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_imem...
+Found and reported 0 problems.
+
+5. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_imem...
+Found and reported 0 problems.
+
+6. Printing statistics.
+
+=== aalu_imem ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1901 wires
+     2901 wire bits
+       70 public wires
+     1070 public wire bits
+        6 ports
+       46 port bits
+     2871 cells
+       98   $_ANDNOT_
+      301   $_AND_
+     1024   $_DFFE_PP_
+      640   $_MUX_
+      384   $_NAND_
+      226   $_NOR_
+        6   $_NOT_
+      144   $_ORNOT_
+       48   $_OR_
+
+End of script. Logfile hash: 66b2624075
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 2% 16x opt_expr (0 sec), 2% 16x opt_clean (0 sec), ...
