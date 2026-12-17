@@ -1,0 +1,1533 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_aiger.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_core'. Setting top module to aalu_core.
+
+2.1. Analyzing design hierarchy..
+Top module:  \aalu_core
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'00
+Used module:         \aalu_clkdiv
+Used module:         $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:         $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+Used module:         $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'01
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'10
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'11
+Used module:     $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000100
+Used module:     $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000100
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000100
+Used module:     $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000100
+
+2.2. Analyzing design hierarchy..
+Top module:  \aalu_core
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'00
+Used module:         \aalu_clkdiv
+Used module:         $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:         $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+Used module:         $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'01
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'10
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'11
+Used module:     $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000100
+Used module:     $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000100
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000100
+Used module:     $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000100
+Removed 0 unused modules.
+Module aalu_core directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Deleting now unused module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Deleting now unused module $paramod\aalu_engine\ENGINE_ID=2'00.
+Deleting now unused module $paramod\aalu_engine\ENGINE_ID=2'01.
+Deleting now unused module $paramod\aalu_engine\ENGINE_ID=2'10.
+Deleting now unused module $paramod\aalu_engine\ENGINE_ID=2'11.
+Deleting now unused module $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000100.
+Deleting now unused module $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000100.
+Deleting now unused module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000100.
+Deleting now unused module $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000100.
+Deleting now unused module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Deleting now unused module aalu_clkdiv.
+<suppressed ~28 debug messages>
+
+5. Executing SETUNDEF pass (replace undef values with defined constants).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_core.
+<suppressed ~303 debug messages>
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_core'.
+Computing hashes of 7047 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 6973 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 6971 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 6969 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+<suppressed ~234 debug messages>
+Removed a total of 78 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~140407 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_core.
+    Consolidated identical input bits for $mux cell $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0]
+      New connections: $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [15:1] = { $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] $flatten\engines[0].u_engine.$aalu_engine.v:452$ternary$5955_Y [0] }
+    Consolidated identical input bits for $mux cell $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0]
+      New connections: $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [15:1] = { $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] $flatten\engines[1].u_engine.$aalu_engine.v:452$ternary$4869_Y [0] }
+    Consolidated identical input bits for $mux cell $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0]
+      New connections: $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [15:1] = { $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] $flatten\engines[2].u_engine.$aalu_engine.v:452$ternary$3783_Y [0] }
+    Consolidated identical input bits for $mux cell $flatten\engines[2].u_engine.$aalu_engine.v:240$ternary$3217:
+      Old ports: A=\engines[2].u_engine.ir [1:0], B=$flatten\engines[2].u_engine.$aalu_engine.v:240$add$3216_Y, Y=\engines[2].u_engine.irq_idx [1:0]
+      New ports: A=\engines[2].u_engine.ir [1], B=$flatten\engines[2].u_engine.$aalu_engine.v:240$add$3216_Y [1], Y=\engines[2].u_engine.irq_idx [1]
+      New connections: \engines[2].u_engine.irq_idx [0] = \engines[2].u_engine.ir [0]
+    Consolidated identical input bits for $mux cell $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697:
+      Old ports: A=16'0000000000000000, B=16'1111111111111111, Y=$flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0]
+      New connections: $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [15:1] = { $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] $flatten\engines[3].u_engine.$aalu_engine.v:452$ternary$2697_Y [0] }
+    Consolidated identical input bits for $mux cell $flatten\u_regfile.$procmux$47675:
+      Old ports: A=16'0000000000000000, B=16'1010101000010000, Y=$flatten\u_regfile.$4\host_rdata[15:0]
+      New ports: A=1'0, B=1'1, Y=$flatten\u_regfile.$4\host_rdata[15:0] [4]
+      New connections: { $flatten\u_regfile.$4\host_rdata[15:0] [15:5] $flatten\u_regfile.$4\host_rdata[15:0] [3:0] } = { $flatten\u_regfile.$4\host_rdata[15:0] [4] 1'0 $flatten\u_regfile.$4\host_rdata[15:0] [4] 1'0 $flatten\u_regfile.$4\host_rdata[15:0] [4] 1'0 $flatten\u_regfile.$4\host_rdata[15:0] [4] 8'00000000 }
+    Consolidated identical input bits for $mux cell $flatten\u_regfile.$procmux$47646:
+      Old ports: A=9'000000000, B=9'100000000, Y=$flatten\u_regfile.$5\host_rdata[15:0]
+      New ports: A=1'0, B=1'1, Y=$flatten\u_regfile.$5\host_rdata[15:0] [8]
+      New connections: $flatten\u_regfile.$5\host_rdata[15:0] [7:0] = 8'00000000
+    Consolidated identical input bits for $mux cell $flatten\u_regfile.$procmux$47618:
+      Old ports: A=14'00000000000000, B=14'10101100100100, Y=$flatten\u_regfile.$6\host_rdata[15:0]
+      New ports: A=1'0, B=1'1, Y=$flatten\u_regfile.$6\host_rdata[15:0] [2]
+      New connections: { $flatten\u_regfile.$6\host_rdata[15:0] [13:3] $flatten\u_regfile.$6\host_rdata[15:0] [1:0] } = { $flatten\u_regfile.$6\host_rdata[15:0] [2] 1'0 $flatten\u_regfile.$6\host_rdata[15:0] [2] 1'0 $flatten\u_regfile.$6\host_rdata[15:0] [2] $flatten\u_regfile.$6\host_rdata[15:0] [2] 2'00 $flatten\u_regfile.$6\host_rdata[15:0] [2] 4'0000 }
+    New ctrl vector for $pmux cell $flatten\u_regfile.$procmux$45501: { $flatten\u_regfile.$aalu_regfile.v:226$eq$6569_Y $flatten\u_regfile.$procmux$33217_CMP $flatten\u_regfile.$procmux$33226_CMP $flatten\u_regfile.$procmux$33314_CMP $flatten\u_regfile.$procmux$33328_CMP $flatten\u_regfile.$procmux$33607_CMP $flatten\u_regfile.$procmux$33740_CMP $flatten\u_regfile.$procmux$33835_CMP }
+    New ctrl vector for $pmux cell $flatten\u_regfile.$procmux$45457: { $flatten\u_regfile.$procmux$36032_CMP $flatten\u_regfile.$procmux$36115_CMP $flatten\u_regfile.$aalu_regfile.v:226$eq$6569_Y $flatten\u_regfile.$procmux$33217_CMP $flatten\u_regfile.$procmux$33226_CMP $flatten\u_regfile.$procmux$33314_CMP $flatten\u_regfile.$procmux$33328_CMP $flatten\u_regfile.$procmux$33446_CMP $flatten\u_regfile.$procmux$33607_CMP $flatten\u_regfile.$procmux$33740_CMP $flatten\u_regfile.$procmux$33810_CMP $flatten\u_regfile.$procmux$33835_CMP }
+    New ctrl vector for $pmux cell $flatten\u_regfile.$procmux$44880: { $flatten\u_regfile.$procmux$36115_CMP $flatten\u_regfile.$aalu_regfile.v:226$eq$6569_Y $flatten\u_regfile.$procmux$33217_CMP $flatten\u_regfile.$procmux$33226_CMP $flatten\u_regfile.$procmux$33314_CMP $flatten\u_regfile.$procmux$33328_CMP $flatten\u_regfile.$procmux$33607_CMP $flatten\u_regfile.$procmux$33740_CMP $flatten\u_regfile.$procmux$33835_CMP }
+    New ctrl vector for $pmux cell $flatten\u_regfile.$procmux$44831: { $flatten\u_regfile.$procmux$36032_CMP $flatten\u_regfile.$procmux$36115_CMP $flatten\u_regfile.$aalu_regfile.v:226$eq$6569_Y $flatten\u_regfile.$procmux$33217_CMP $flatten\u_regfile.$procmux$33226_CMP $flatten\u_regfile.$procmux$33236_CMP $flatten\u_regfile.$procmux$33314_CMP $flatten\u_regfile.$procmux$33328_CMP $flatten\u_regfile.$procmux$33391_CMP $flatten\u_regfile.$procmux$33409_CMP $flatten\u_regfile.$procmux$33446_CMP $flatten\u_regfile.$procmux$33523_CMP $flatten\u_regfile.$procmux$33564_CMP $flatten\u_regfile.$procmux$33607_CMP $flatten\u_regfile.$procmux$33740_CMP $flatten\u_regfile.$procmux$33810_CMP $flatten\u_regfile.$procmux$33835_CMP }
+    New ctrl vector for $pmux cell $flatten\u_regfile.$procmux$44786: { $flatten\u_regfile.$procmux$36032_CMP $flatten\u_regfile.$procmux$36115_CMP $flatten\u_regfile.$aalu_regfile.v:226$eq$6569_Y $flatten\u_regfile.$procmux$33217_CMP $flatten\u_regfile.$procmux$33226_CMP $flatten\u_regfile.$procmux$33314_CMP $flatten\u_regfile.$procmux$33328_CMP $flatten\u_regfile.$procmux$33446_CMP $flatten\u_regfile.$procmux$33564_CMP $flatten\u_regfile.$procmux$33607_CMP $flatten\u_regfile.$procmux$33740_CMP $flatten\u_regfile.$procmux$33810_CMP $flatten\u_regfile.$procmux$33835_CMP }
+    New ctrl vector for $pmux cell $flatten\u_regfile.$procmux$44566: { $flatten\u_regfile.$aalu_regfile.v:226$eq$6569_Y $flatten\u_regfile.$procmux$33217_CMP $flatten\u_regfile.$procmux$33226_CMP $flatten\u_regfile.$procmux$33314_CMP $flatten\u_regfile.$procmux$33328_CMP $flatten\u_regfile.$procmux$33740_CMP $flatten\u_regfile.$procmux$33835_CMP }
+    New ctrl vector for $pmux cell $flatten\u_regfile.$procmux$44527: { $flatten\u_regfile.$aalu_regfile.v:226$eq$6569_Y $flatten\u_regfile.$procmux$33217_CMP $flatten\u_regfile.$procmux$33226_CMP $flatten\u_regfile.$procmux$33314_CMP $flatten\u_regfile.$procmux$33328_CMP $flatten\u_regfile.$procmux$33835_CMP }
+  Optimizing cells in module \aalu_core.
+Performed a total of 15 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_core'.
+Computing hashes of 6969 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 6967 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+6.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[0].u_engine.\tx_fifo.$procmux$33195 in front of them:
+        $flatten\engines[0].u_engine.\tx_fifo.$aalu_fifo.v:27$sub$6648
+        $flatten\engines[0].u_engine.\tx_fifo.$aalu_fifo.v:26$add$6647
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[0].u_engine.\rx_fifo.$procmux$33195 in front of them:
+        $flatten\engines[0].u_engine.\rx_fifo.$aalu_fifo.v:27$sub$6648
+        $flatten\engines[0].u_engine.\rx_fifo.$aalu_fifo.v:26$add$6647
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[1].u_engine.$procmux$13956 in front of them:
+        $flatten\engines[1].u_engine.$aalu_engine.v:312$ne$4534
+        $flatten\engines[1].u_engine.$aalu_engine.v:307$ne$4520
+        $flatten\engines[1].u_engine.$aalu_engine.v:306$ne$4518
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[1].u_engine.\tx_fifo.$procmux$33195 in front of them:
+        $flatten\engines[1].u_engine.\tx_fifo.$aalu_fifo.v:27$sub$6648
+        $flatten\engines[1].u_engine.\tx_fifo.$aalu_fifo.v:26$add$6647
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[1].u_engine.\rx_fifo.$procmux$33195 in front of them:
+        $flatten\engines[1].u_engine.\rx_fifo.$aalu_fifo.v:27$sub$6648
+        $flatten\engines[1].u_engine.\rx_fifo.$aalu_fifo.v:26$add$6647
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[2].u_engine.$procmux$22743 in front of them:
+        $flatten\engines[2].u_engine.$aalu_engine.v:312$ne$3448
+        $flatten\engines[2].u_engine.$aalu_engine.v:307$ne$3434
+        $flatten\engines[2].u_engine.$aalu_engine.v:306$ne$3432
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[2].u_engine.\tx_fifo.$procmux$33195 in front of them:
+        $flatten\engines[2].u_engine.\tx_fifo.$aalu_fifo.v:27$sub$6648
+        $flatten\engines[2].u_engine.\tx_fifo.$aalu_fifo.v:26$add$6647
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[2].u_engine.\rx_fifo.$procmux$33195 in front of them:
+        $flatten\engines[2].u_engine.\rx_fifo.$aalu_fifo.v:27$sub$6648
+        $flatten\engines[2].u_engine.\rx_fifo.$aalu_fifo.v:26$add$6647
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[3].u_engine.$procmux$31530 in front of them:
+        $flatten\engines[3].u_engine.$aalu_engine.v:312$ne$2362
+        $flatten\engines[3].u_engine.$aalu_engine.v:307$ne$2348
+        $flatten\engines[3].u_engine.$aalu_engine.v:306$ne$2346
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[3].u_engine.\tx_fifo.$procmux$33195 in front of them:
+        $flatten\engines[3].u_engine.\tx_fifo.$aalu_fifo.v:27$sub$6648
+        $flatten\engines[3].u_engine.\tx_fifo.$aalu_fifo.v:26$add$6647
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[3].u_engine.\rx_fifo.$procmux$33195 in front of them:
+        $flatten\engines[3].u_engine.\rx_fifo.$aalu_fifo.v:27$sub$6648
+        $flatten\engines[3].u_engine.\rx_fifo.$aalu_fifo.v:26$add$6647
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\u_regfile.$procmux$45457 in front of them:
+        $flatten\u_regfile.$procmux$47152
+        $flatten\u_regfile.$procmux$44608
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\u_regfile.$procmux$45270 in front of them:
+        $flatten\u_regfile.$procmux$45059
+        $flatten\u_regfile.$procmux$45379
+        $flatten\u_regfile.$procmux$46485
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\u_regfile.$procmux$45000 in front of them:
+        $flatten\u_regfile.$procmux$45683
+        $flatten\u_regfile.$procmux$45775
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\u_regfile.$procmux$44786 in front of them:
+        $flatten\u_regfile.$procmux$46068
+        $flatten\u_regfile.$procmux$44644
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\engines[0].u_engine.$procmux$55064 in front of them:
+        $flatten\engines[0].u_engine.$aalu_engine.v:312$ne$5620
+        $flatten\engines[0].u_engine.$aalu_engine.v:307$ne$5606
+        $flatten\engines[0].u_engine.$aalu_engine.v:306$ne$5604
+
+6.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_core..
+Removed 0 unused cells and 219 unused wires.
+<suppressed ~1 debug messages>
+
+6.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_core.
+<suppressed ~32 debug messages>
+
+6.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~140597 debug messages>
+
+6.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_core.
+    New ctrl vector for $pmux cell $flatten\engines[0].u_engine.\tx_fifo.$procmux$33195: $auto$opt_reduce.cc:137:opt_pmux$60994
+    New ctrl vector for $pmux cell $flatten\engines[0].u_engine.\rx_fifo.$procmux$33195: $auto$opt_reduce.cc:137:opt_pmux$60996
+    New ctrl vector for $pmux cell $flatten\engines[1].u_engine.$procmux$13956: { $auto$opt_reduce.cc:137:opt_pmux$60998 $flatten\engines[1].u_engine.$procmux$13927_CMP }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:247:merge_operators$60937:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:3336:Pmux$60938
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3336:Pmux$60938 [1]
+      New connections: { $auto$rtlil.cc:3336:Pmux$60938 [2] $auto$rtlil.cc:3336:Pmux$60938 [0] } = { $auto$rtlil.cc:3336:Pmux$60938 [1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:247:merge_operators$60932:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:3336:Pmux$60933
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3336:Pmux$60933 [1]
+      New connections: { $auto$rtlil.cc:3336:Pmux$60933 [2] $auto$rtlil.cc:3336:Pmux$60933 [0] } = { $auto$rtlil.cc:3336:Pmux$60933 [1] 1'1 }
+    New ctrl vector for $pmux cell $flatten\engines[1].u_engine.\tx_fifo.$procmux$33195: $auto$opt_reduce.cc:137:opt_pmux$61000
+    New ctrl vector for $pmux cell $flatten\engines[1].u_engine.\rx_fifo.$procmux$33195: $auto$opt_reduce.cc:137:opt_pmux$61002
+    New ctrl vector for $pmux cell $flatten\engines[2].u_engine.$procmux$22743: { $auto$opt_reduce.cc:137:opt_pmux$61004 $flatten\engines[2].u_engine.$procmux$22714_CMP }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:247:merge_operators$60950:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:3336:Pmux$60951
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3336:Pmux$60951 [1]
+      New connections: { $auto$rtlil.cc:3336:Pmux$60951 [2] $auto$rtlil.cc:3336:Pmux$60951 [0] } = { $auto$rtlil.cc:3336:Pmux$60951 [1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:247:merge_operators$60945:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:3336:Pmux$60946
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3336:Pmux$60946 [1]
+      New connections: { $auto$rtlil.cc:3336:Pmux$60946 [2] $auto$rtlil.cc:3336:Pmux$60946 [0] } = { $auto$rtlil.cc:3336:Pmux$60946 [1] 1'1 }
+    New ctrl vector for $pmux cell $flatten\engines[2].u_engine.\tx_fifo.$procmux$33195: $auto$opt_reduce.cc:137:opt_pmux$61006
+    New ctrl vector for $pmux cell $flatten\engines[2].u_engine.\rx_fifo.$procmux$33195: $auto$opt_reduce.cc:137:opt_pmux$61008
+    New ctrl vector for $pmux cell $flatten\engines[3].u_engine.$procmux$31530: { $auto$opt_reduce.cc:137:opt_pmux$61010 $flatten\engines[3].u_engine.$procmux$31501_CMP }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:247:merge_operators$60963:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:3336:Pmux$60964
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3336:Pmux$60964 [1]
+      New connections: { $auto$rtlil.cc:3336:Pmux$60964 [2] $auto$rtlil.cc:3336:Pmux$60964 [0] } = { $auto$rtlil.cc:3336:Pmux$60964 [1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:247:merge_operators$60958:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:3336:Pmux$60959
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3336:Pmux$60959 [1]
+      New connections: { $auto$rtlil.cc:3336:Pmux$60959 [2] $auto$rtlil.cc:3336:Pmux$60959 [0] } = { $auto$rtlil.cc:3336:Pmux$60959 [1] 1'1 }
+    New ctrl vector for $pmux cell $flatten\engines[3].u_engine.\tx_fifo.$procmux$33195: $auto$opt_reduce.cc:137:opt_pmux$61012
+    New ctrl vector for $pmux cell $flatten\engines[3].u_engine.\rx_fifo.$procmux$33195: $auto$opt_reduce.cc:137:opt_pmux$61014
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:247:merge_operators$60971:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:3336:Pmux$60972
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3336:Pmux$60972 [1]
+      New connections: { $auto$rtlil.cc:3336:Pmux$60972 [2] $auto$rtlil.cc:3336:Pmux$60972 [0] } = { $auto$rtlil.cc:3336:Pmux$60972 [1] 1'1 }
+    New ctrl vector for $pmux cell $flatten\u_regfile.$procmux$45457: { $flatten\u_regfile.$procmux$33835_CMP $flatten\u_regfile.$procmux$33810_CMP $flatten\u_regfile.$procmux$33740_CMP $flatten\u_regfile.$procmux$33607_CMP $auto$opt_reduce.cc:137:opt_pmux$61016 $flatten\u_regfile.$procmux$33328_CMP $flatten\u_regfile.$procmux$33314_CMP $flatten\u_regfile.$procmux$33226_CMP $flatten\u_regfile.$procmux$33217_CMP $flatten\u_regfile.$aalu_regfile.v:226$eq$6569_Y $flatten\u_regfile.$procmux$36032_CMP }
+    New ctrl vector for $pmux cell $flatten\u_regfile.$procmux$45000: { $flatten\u_regfile.$procmux$36032_CMP $flatten\u_regfile.$procmux$36115_CMP $flatten\u_regfile.$procmux$36033_CMP $flatten\u_regfile.$aalu_regfile.v:226$eq$6569_Y $flatten\u_regfile.$procmux$33217_CMP $flatten\u_regfile.$procmux$33226_CMP $flatten\u_regfile.$procmux$33236_CMP $auto$opt_reduce.cc:137:opt_pmux$61018 $flatten\u_regfile.$procmux$33314_CMP $flatten\u_regfile.$procmux$33328_CMP $flatten\u_regfile.$procmux$33374_CMP $flatten\u_regfile.$procmux$33391_CMP $flatten\u_regfile.$procmux$33409_CMP $flatten\u_regfile.$procmux$33446_CMP $flatten\u_regfile.$procmux$33523_CMP $flatten\u_regfile.$procmux$33564_CMP $flatten\u_regfile.$procmux$33607_CMP $flatten\u_regfile.$procmux$33740_CMP $flatten\u_regfile.$procmux$33810_CMP $flatten\u_regfile.$procmux$33835_CMP }
+    New ctrl vector for $pmux cell $flatten\u_regfile.$procmux$44786: { $flatten\u_regfile.$procmux$33835_CMP $flatten\u_regfile.$procmux$33810_CMP $flatten\u_regfile.$procmux$33740_CMP $flatten\u_regfile.$procmux$33607_CMP $flatten\u_regfile.$procmux$33564_CMP $auto$opt_reduce.cc:137:opt_pmux$61020 $flatten\u_regfile.$procmux$33328_CMP $flatten\u_regfile.$procmux$33314_CMP $flatten\u_regfile.$procmux$33226_CMP $flatten\u_regfile.$procmux$33217_CMP $flatten\u_regfile.$aalu_regfile.v:226$eq$6569_Y $flatten\u_regfile.$procmux$36032_CMP }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:247:merge_operators$60976:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:3336:Pmux$60977
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3336:Pmux$60977 [1]
+      New connections: { $auto$rtlil.cc:3336:Pmux$60977 [2] $auto$rtlil.cc:3336:Pmux$60977 [0] } = { $auto$rtlil.cc:3336:Pmux$60977 [1] 1'1 }
+    New ctrl vector for $pmux cell $flatten\engines[0].u_engine.$procmux$55064: { $auto$opt_reduce.cc:137:opt_pmux$61022 $flatten\engines[0].u_engine.$procmux$55035_CMP }
+  Optimizing cells in module \aalu_core.
+Performed a total of 23 changes.
+
+6.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_core'.
+Computing hashes of 6969 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 6962 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+<suppressed ~21 debug messages>
+Removed a total of 7 cells.
+
+6.14. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $pmux $auto$opt_share.cc:247:merge_operators$60966 in front of them:
+        $flatten\engines[3].u_engine.$aalu_engine.v:312$shiftx$2361
+        $flatten\engines[3].u_engine.$aalu_engine.v:307$shiftx$2347
+
+    Found cells that share an operand and can be merged by moving the $pmux $auto$opt_share.cc:247:merge_operators$60991 in front of them:
+        $flatten\engines[0].u_engine.$aalu_engine.v:312$shiftx$5619
+        $flatten\engines[0].u_engine.$aalu_engine.v:307$shiftx$5605
+
+    Found cells that share an operand and can be merged by moving the $pmux $auto$opt_share.cc:247:merge_operators$60953 in front of them:
+        $flatten\engines[2].u_engine.$aalu_engine.v:312$shiftx$3447
+        $flatten\engines[2].u_engine.$aalu_engine.v:307$shiftx$3433
+
+    Found cells that share an operand and can be merged by moving the $pmux $auto$opt_share.cc:247:merge_operators$60940 in front of them:
+        $flatten\engines[1].u_engine.$aalu_engine.v:312$shiftx$4533
+        $flatten\engines[1].u_engine.$aalu_engine.v:307$shiftx$4519
+
+6.15. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 1-bit at position 0 on $auto$async2sync.cc:118:execute$59907 ($ff) from module aalu_core.
+
+6.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_core..
+Removed 0 unused cells and 32 unused wires.
+<suppressed ~1 debug messages>
+
+6.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_core.
+<suppressed ~12 debug messages>
+
+6.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~140700 debug messages>
+
+6.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_core.
+    New ctrl vector for $pmux cell $auto$opt_share.cc:247:merge_operators$60966: $auto$opt_reduce.cc:137:opt_pmux$61037
+    New ctrl vector for $pmux cell $auto$opt_share.cc:247:merge_operators$60991: $auto$opt_reduce.cc:137:opt_pmux$61039
+    New ctrl vector for $pmux cell $auto$opt_share.cc:247:merge_operators$60953: $auto$opt_reduce.cc:137:opt_pmux$61041
+    New ctrl vector for $pmux cell $auto$opt_share.cc:247:merge_operators$60940: $auto$opt_reduce.cc:137:opt_pmux$61043
+  Optimizing cells in module \aalu_core.
+Performed a total of 4 changes.
+
+6.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_core'.
+Computing hashes of 6965 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Removed a total of 0 cells.
+
+6.22. Executing OPT_SHARE pass.
+
+6.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_core..
+
+6.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_core.
+
+6.26. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.27. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~140700 debug messages>
+
+6.28. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_core.
+Performed a total of 0 changes.
+
+6.29. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_core'.
+Computing hashes of 6965 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Removed a total of 0 cells.
+
+6.30. Executing OPT_SHARE pass.
+
+6.31. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.32. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_core..
+
+6.33. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_core.
+
+6.34. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing TECHMAP pass (map to technology primitives).
+
+7.1. Executing Verilog-2005 frontend: C:\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+7.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $and.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $ff.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $pmux.
+Using template $paramod$constmap:4d0f7ebb66e5677c7b0e5d310fc5d2e47758c098$paramod$63279fb94d339e54d432af848aacba1975c636e2\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:b0bbfe36625768ef87409af5765eb6db4928c85f$paramod$b4500b8e1d38591fb70e5df51e2ea025768e2ea5\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$constmap:1ff4f507e5b071feb21c7bfb387556f61898bc66$paramod$1e183f40592f784597ca01082787fdab10a410bd\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:42e9fabe7272326afff28229feaec6724b99bad9$paramod$ad850b2a2cea01477bb13d4ec27786d24f3c967f\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=17:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=17:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=17:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=17:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=17:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=17:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=17:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=17:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=17:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=17:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=17:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=17:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $xor.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $ne.
+Using template $paramod$constmap:446553370afc6c2aa6cc0b8f657b7f64b237ff7c$paramod$962bb79c2a50a422516483c1c9c06046761917ac\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:5a6f5f83c863a4974912687caae825fa640f7c47$paramod$7d79b0bcdfa196ddfc77493d360bdeb42200d573\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:6131253bf4dffc33bd8202dc8f33f9c226c5c980$paramod$20922950378e956ec563ae959f0d9c5eecccda9f\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:16279b42aacb7578dbc4491d23e007825b9fd2dc$paramod$e02a20504e61ebe09eb52d686bcb6c2238e4a84f\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:ee5af906ae0d3d414c6a0471604c553ef70c8e09$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx for cells of type $shiftx.
+Analyzing pattern of constant bits for this cell:
+  Constant input on bit 5 of port A: 1'0
+  Constant input on bit 6 of port A: 1'0
+  Constant input on bit 7 of port A: 1'0
+Creating constmapped module `$paramod$constmap:b02313279905f5d1221d0e446e703de94e532e70$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx'.
+
+7.70. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$constmap:b02313279905f5d1221d0e446e703de94e532e70$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$76151.
+    dead port 2/2 on $mux $procmux$76145.
+    dead port 2/2 on $mux $procmux$76139.
+Removed 3 multiplexer ports.
+<suppressed ~3960 debug messages>
+
+7.71. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$constmap:b02313279905f5d1221d0e446e703de94e532e70$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx.
+<suppressed ~3 debug messages>
+Removed 0 unused cells and 10 unused wires.
+Using template $paramod$constmap:b02313279905f5d1221d0e446e703de94e532e70$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx for cells of type $shiftx.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:ecd8748163e9a4dea7dd5175c834afa6af60fba8$paramod$f4c43f49f680b818979e2c468a541ad5c59d3377\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:6dec408c347f4df208e7b233490daff1b6c6b5d6$paramod$36063960f531c522af4365a3342570b96fe3cb26\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$constmap:730f58d7fe6c4b8c1dc846f0401076d04cfb4481$paramod$89e7daf67ba8538cc0ad7edbb2ef4702cb735e6c\_90_shift_shiftx for cells of type $shiftx.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:e2101c44e3f83a0dc2da774cd1fdd19ff2da5f4f$paramod$e194a9e890de0a7be18db8bd15a1479dea055e42\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:c90332f5a09302dfebb82e80baaa2c41fcb33085$paramod$7354c247b305eda7a69b0d7d9e3b06c015b65190\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:c90332f5a09302dfebb82e80baaa2c41fcb33085$paramod$f32fe74d2f8ab5a9d1f90720afb1f17fabd90573\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:92b06b5a8b86d5cecb92c0600747e371f589a4a3$paramod$3a55d5cb0043d442f8310a0b82c3ba1d6d3f1032\_90_shift_shiftx for cells of type $shift.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=17:B_SIGNED=0:B_WIDTH=17:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=17:B_SIGNED=0:B_WIDTH=17:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=17:B_SIGNED=0:B_WIDTH=17:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:878281ba2e44087adcac2422b1aeac6a9cd05ad7$paramod$a5934e35d21a0fce1ac6cf075acb65c53aeb4230\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:82d13b1faa4b21cb1487e5b4ddefba1164cb15a1$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx for cells of type $shift.
+Analyzing pattern of constant bits for this cell:
+Creating constmapped module `$paramod$constmap:9d7c541a436e2c9bb59914d3a53cc61c099f37b0$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx'.
+
+7.157. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$constmap:9d7c541a436e2c9bb59914d3a53cc61c099f37b0$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$79115.
+    dead port 2/2 on $mux $procmux$79109.
+    dead port 2/2 on $mux $procmux$79103.
+Removed 3 multiplexer ports.
+<suppressed ~2499 debug messages>
+
+7.158. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$constmap:9d7c541a436e2c9bb59914d3a53cc61c099f37b0$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx.
+<suppressed ~2 debug messages>
+Removed 0 unused cells and 9 unused wires.
+Using template $paramod$constmap:9d7c541a436e2c9bb59914d3a53cc61c099f37b0$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx for cells of type $shift.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=4:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=4:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=4:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=4:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=4:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=4:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=4:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=4:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=4:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=32:Y_WIDTH=33:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=32:Y_WIDTH=33:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=32:Y_WIDTH=33:394426c56d1a028ba8fdd5469b163e04011def47.
+Analyzing pattern of constant bits for this cell:
+  Constant input on bit 0 of port A: 1'1
+Creating constmapped module `$paramod$constmap:51fb3526f3621c6ba109a6fa670766d42e57f474$paramod$3a55d5cb0043d442f8310a0b82c3ba1d6d3f1032\_90_shift_shiftx'.
+
+7.179. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$constmap:51fb3526f3621c6ba109a6fa670766d42e57f474$paramod$3a55d5cb0043d442f8310a0b82c3ba1d6d3f1032\_90_shift_shiftx..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$77570.
+    dead port 2/2 on $mux $procmux$77564.
+    dead port 2/2 on $mux $procmux$77558.
+    dead port 2/2 on $mux $procmux$77552.
+Removed 4 multiplexer ports.
+<suppressed ~277 debug messages>
+
+7.180. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$constmap:51fb3526f3621c6ba109a6fa670766d42e57f474$paramod$3a55d5cb0043d442f8310a0b82c3ba1d6d3f1032\_90_shift_shiftx.
+<suppressed ~30 debug messages>
+Removed 0 unused cells and 9 unused wires.
+Using template $paramod$constmap:51fb3526f3621c6ba109a6fa670766d42e57f474$paramod$3a55d5cb0043d442f8310a0b82c3ba1d6d3f1032\_90_shift_shiftx for cells of type $shift.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using template $paramod$a1bc51c02ce12ac21eb18988e83292af48ed7d72\_90_alu for cells of type $alu.
+Using template $paramod$a40b3a69ab2154dca9743e30e1e84efb03b892b4\_90_alu for cells of type $alu.
+Using template $paramod$4ccbe221165818e15f326ddee3d1183c7924e12f\_90_alu for cells of type $alu.
+Using template $paramod$18205a5da979f93ffab44671dcc4a48cf14e25e2\_90_alu for cells of type $alu.
+Using template $paramod$b52bd7d9c9f7528eea96dbf9fa48ed18ac637bc8\_90_alu for cells of type $alu.
+Using template $paramod$2af30114e9bd4ccb04dad757b3f0a8f6bf0615b0\_90_alu for cells of type $alu.
+Using template $paramod$175e67c02b86e96b1288b9dc100122520d7240d8\_90_alu for cells of type $alu.
+Using template $paramod$719aadea7a94d31a13cd25a777432aacb0e462b5\_90_alu for cells of type $alu.
+Using template $paramod$f956edc9fe4df758d9fdb10bfc518a364c99e75e\_90_alu for cells of type $alu.
+Using template $paramod$b8c0a997bce700f23568a5ada79cc6781d1f5ca0\_90_alu for cells of type $alu.
+Using template $paramod$b18e16801adf491a64caa0542270798e5d4ac6b6\_90_alu for cells of type $alu.
+Using template $paramod$dc04b7d98e503a7bab16fce2df70e6e2c5ca34d6\_90_alu for cells of type $alu.
+Using template $paramod$7e708ae28ab761f11d0fb59d3ffc72f6a4baf5d9\_90_alu for cells of type $alu.
+Using template $paramod$a1665ef28c749ebcdbe9aecd466e644647b56463\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using template $paramod$79fc7abbb3333dbd5736999d565fd903198fb1eb\_90_alu for cells of type $alu.
+Using template $paramod$672a140277c71df8314410f22acc08d55222c3c7\_90_alu for cells of type $alu.
+Using template $paramod$3bb72ad0665cdca279bbc49ed6a39f403f16497f\_90_alu for cells of type $alu.
+Using template $paramod$943564b9366bbc392bf4bbc801aa0a2d7742a4e0\_90_alu for cells of type $alu.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_90_alu for cells of type $alu.
+Using template $paramod$025d767fc934a3e7d59a671de523743ebaa07759\_90_alu for cells of type $alu.
+Using template $paramod$bfceb922395790c0ce92e9f9b5b428d4fc72cc30\_90_alu for cells of type $alu.
+Using template $paramod$b3c20b05d9b1fc2c940ef2f6c917486aead042e8\_90_alu for cells of type $alu.
+Using template $paramod$aebc44f5eedf4f1603d7564e4920ac508059c773\_90_alu for cells of type $alu.
+Using template $paramod$1d1e68f77481583066c6d429218f48ea9d5739b3\_90_alu for cells of type $alu.
+Using template $paramod$0563fff2c395e9892f21c131fa33d5e0ad144e72\_90_alu for cells of type $alu.
+Using template $paramod$649fc39eef2451024566705288528c8671211199\_90_alu for cells of type $alu.
+Using template $paramod$f85408ed1aa3d09e465edae8a7bf590332ae9f7b\_90_alu for cells of type $alu.
+Using template $paramod$1a3a0c35c4a4896fbfd612699525c057298e72d2\_90_alu for cells of type $alu.
+Using template $paramod$99501223b6f7e5af250351eeb57edb5403a5ad0b\_90_alu for cells of type $alu.
+Using template $paramod$e04283ca12514baf3d204c6994bec8f178dd89f8\_90_alu for cells of type $alu.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~36785 debug messages>
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_core.
+<suppressed ~75751 debug messages>
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_core'.
+Computing hashes of 76558 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 69096 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 66386 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 66097 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 65929 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 65807 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 65691 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 65579 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 65463 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 65355 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 65247 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 65143 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 65039 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 64935 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 64831 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 64727 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 64623 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 64519 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 64415 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 64311 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 64207 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 64103 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 63999 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 63895 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 63791 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 63687 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 63583 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 63479 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 63375 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+<suppressed ~39549 debug messages>
+Removed a total of 13183 cells.
+
+8.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_core..
+Removed 4184 unused cells and 48995 unused wires.
+<suppressed ~4185 debug messages>
+
+8.5. Finished fast OPT passes.
+
+9. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \engines[1].u_engine.rx_fifo.mem in module \aalu_core:
+  created 4 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 3 $mux cells.
+  write interface: 4 write mux blocks.
+Mapping memory \engines[2].u_engine.rx_fifo.mem in module \aalu_core:
+  created 4 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 3 $mux cells.
+  write interface: 4 write mux blocks.
+Mapping memory \engines[3].u_engine.rx_fifo.mem in module \aalu_core:
+  created 4 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 3 $mux cells.
+  write interface: 4 write mux blocks.
+Mapping memory \engines[0].u_engine.rx_fifo.mem in module \aalu_core:
+  created 4 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 3 $mux cells.
+  write interface: 4 write mux blocks.
+Mapping memory \engines[0].u_engine.tx_fifo.mem in module \aalu_core:
+  created 4 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 3 $mux cells.
+  write interface: 4 write mux blocks.
+Mapping memory \engines[1].u_engine.tx_fifo.mem in module \aalu_core:
+  created 4 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 3 $mux cells.
+  write interface: 4 write mux blocks.
+Mapping memory \engines[2].u_engine.tx_fifo.mem in module \aalu_core:
+  created 4 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 3 $mux cells.
+  write interface: 4 write mux blocks.
+Mapping memory \engines[3].u_engine.tx_fifo.mem in module \aalu_core:
+  created 4 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 3 $mux cells.
+  write interface: 4 write mux blocks.
+Mapping memory \u_imem.mem in module \aalu_core:
+  created 64 $dff cells and 0 static cells of width 16.
+  read interface: 0 $dff and 252 $mux cells.
+  write interface: 64 write mux blocks.
+
+10. Executing FORMALFF pass.
+
+11. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236730 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[62][0][0]$236728 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[62][0][0]$236726 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236724 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[61][0][0]$236722 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[61][0][0]$236720 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236718 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[60][0][0]$236716 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[60][0][0]$236714 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236712 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[59][0][0]$236710 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[59][0][0]$236708 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236706 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[58][0][0]$236704 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[58][0][0]$236702 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236700 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[57][0][0]$236698 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[57][0][0]$236696 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236694 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[56][0][0]$236692 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[56][0][0]$236690 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236688 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236686 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[55][0][0]$236684 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[55][0][0]$236682 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236680 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[54][0][0]$236678 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[54][0][0]$236676 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236674 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[53][0][0]$236672 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[53][0][0]$236670 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236668 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[52][0][0]$236666 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[52][0][0]$236664 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236662 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[51][0][0]$236660 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[51][0][0]$236658 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236656 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[50][0][0]$236654 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[50][0][0]$236652 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236650 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[49][0][0]$236648 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[49][0][0]$236646 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236644 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[48][0][0]$236642 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[48][0][0]$236640 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236638 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236636 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236634 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[47][0][0]$236632 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[47][0][0]$236630 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236628 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[46][0][0]$236626 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[46][0][0]$236624 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236622 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[45][0][0]$236620 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[45][0][0]$236618 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236616 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[44][0][0]$236614 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[44][0][0]$236612 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236610 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[43][0][0]$236608 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[43][0][0]$236606 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236604 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[42][0][0]$236602 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[42][0][0]$236600 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236598 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[41][0][0]$236596 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[41][0][0]$236594 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236592 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[40][0][0]$236590 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[40][0][0]$236588 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236586 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236584 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[39][0][0]$236582 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[39][0][0]$236580 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236578 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[38][0][0]$236576 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[38][0][0]$236574 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236572 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[37][0][0]$236570 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[37][0][0]$236568 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236566 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[36][0][0]$236564 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[36][0][0]$236562 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236560 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[35][0][0]$236558 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[35][0][0]$236556 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236554 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[34][0][0]$236552 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[34][0][0]$236550 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236548 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[33][0][0]$236546 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[33][0][0]$236544 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236542 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[32][0][0]$236540 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[32][0][0]$236538 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236536 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236534 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236532 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236530 ($eq).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[31][0][0]$236528 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[31][0][0]$236526 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236524 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[30][0][0]$236522 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[30][0][0]$236520 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236518 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[29][0][0]$236516 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[29][0][0]$236514 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236512 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[28][0][0]$236510 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[28][0][0]$236508 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236506 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[27][0][0]$236504 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[27][0][0]$236502 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236500 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[26][0][0]$236498 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[26][0][0]$236496 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236494 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[25][0][0]$236492 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[25][0][0]$236490 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236488 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[24][0][0]$236486 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[24][0][0]$236484 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236482 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236480 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[23][0][0]$236478 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[23][0][0]$236476 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236474 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[22][0][0]$236472 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[22][0][0]$236470 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236468 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[21][0][0]$236466 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[21][0][0]$236464 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236462 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[20][0][0]$236460 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[20][0][0]$236458 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236456 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[19][0][0]$236454 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[19][0][0]$236452 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236450 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[18][0][0]$236448 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[18][0][0]$236446 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236444 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[17][0][0]$236442 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[17][0][0]$236440 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236438 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[16][0][0]$236436 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[16][0][0]$236434 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236432 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236430 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236428 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236426 ($eq).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[15][0][0]$236424 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[15][0][0]$236422 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236420 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[14][0][0]$236418 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[14][0][0]$236416 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236414 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[13][0][0]$236412 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[13][0][0]$236410 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236408 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[12][0][0]$236406 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[12][0][0]$236404 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236402 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[11][0][0]$236400 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[11][0][0]$236398 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236396 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[10][0][0]$236394 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[10][0][0]$236392 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236390 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[9][0][0]$236388 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[9][0][0]$236386 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236384 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[8][0][0]$236382 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[8][0][0]$236380 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236378 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236376 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236374 ($eq).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[7][0][0]$236372 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[7][0][0]$236370 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236368 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236366 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[6][0][0]$236364 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[6][0][0]$236362 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236360 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236358 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236356 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[5][0][0]$236354 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[5][0][0]$236352 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236350 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236348 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[4][0][0]$236346 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[4][0][0]$236344 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236342 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236340 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236338 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236336 ($eq).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[3][0][0]$236334 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[3][0][0]$236332 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236330 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236328 ($and).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[2][0][0]$236326 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[2][0][0]$236324 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236322 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236320 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236318 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236316 ($eq).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[1][0][0]$236314 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[1][0][0]$236312 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236310 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236308 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236306 ($eq).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[0][0][0]$236304 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[0][0][0]$236302 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236300 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236298 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236296 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236294 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236292 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236290 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236288 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$236286 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236284 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236282 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$236280 ($eq).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][31]$236277 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][30]$236274 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][29]$236271 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][28]$236268 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][27]$236265 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][26]$236262 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][25]$236259 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][24]$236256 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][23]$236253 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][22]$236250 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][21]$236247 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][20]$236244 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][19]$236241 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][18]$236238 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][17]$236235 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][16]$236232 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][15]$236229 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][14]$236226 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][13]$236223 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][12]$236220 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][11]$236217 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][10]$236214 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][9]$236211 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][8]$236208 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][7]$236205 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][6]$236202 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][5]$236199 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][4]$236196 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][3]$236193 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][2]$236190 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][1]$236187 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][5][0]$236184 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][15]$236181 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][14]$236178 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][13]$236175 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][12]$236172 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][11]$236169 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][10]$236166 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][9]$236163 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][8]$236160 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][7]$236157 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][6]$236154 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][5]$236151 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][4]$236148 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][3]$236145 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][2]$236142 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][1]$236139 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][4][0]$236136 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][3][7]$236133 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][3][6]$236130 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][3][5]$236127 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][3][4]$236124 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][3][3]$236121 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][3][2]$236118 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][3][1]$236115 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][3][0]$236112 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][2][3]$236109 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][2][2]$236106 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][2][1]$236103 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][2][0]$236100 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][1][1]$236097 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][1][0]$236094 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[3][0][0]$236091 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][31]$236088 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][30]$236085 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][29]$236082 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][28]$236079 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][27]$236076 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][26]$236073 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][25]$236070 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][24]$236067 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][23]$236064 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][22]$236061 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][21]$236058 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][20]$236055 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][19]$236052 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][18]$236049 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][17]$236046 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][16]$236043 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][15]$236040 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][14]$236037 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][13]$236034 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][12]$236031 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][11]$236028 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][10]$236025 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][9]$236022 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][8]$236019 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][7]$236016 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][6]$236013 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][5]$236010 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][4]$236007 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][3]$236004 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][2]$236001 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][1]$235998 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][5][0]$235995 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][15]$235992 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][14]$235989 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][13]$235986 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][12]$235983 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][11]$235980 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][10]$235977 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][9]$235974 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][8]$235971 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][7]$235968 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][6]$235965 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][5]$235962 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][4]$235959 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][3]$235956 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][2]$235953 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][1]$235950 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][4][0]$235947 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][3][7]$235944 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][3][6]$235941 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][3][5]$235938 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][3][4]$235935 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][3][3]$235932 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][3][2]$235929 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][3][1]$235926 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][3][0]$235923 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][2][3]$235920 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][2][2]$235917 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][2][1]$235914 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][2][0]$235911 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][1][1]$235908 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][1][0]$235905 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[2][0][0]$235902 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][31]$235899 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][30]$235896 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][29]$235893 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][28]$235890 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][27]$235887 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][26]$235884 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][25]$235881 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][24]$235878 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][23]$235875 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][22]$235872 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][21]$235869 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][20]$235866 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][19]$235863 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][18]$235860 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][17]$235857 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][16]$235854 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][15]$235851 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][14]$235848 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][13]$235845 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][12]$235842 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][11]$235839 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][10]$235836 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][9]$235833 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][8]$235830 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][7]$235827 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][6]$235824 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][5]$235821 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][4]$235818 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][3]$235815 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][2]$235812 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][1]$235809 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][5][0]$235806 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][15]$235803 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][14]$235800 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][13]$235797 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][12]$235794 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][11]$235791 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][10]$235788 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][9]$235785 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][8]$235782 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][7]$235779 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][6]$235776 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][5]$235773 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][4]$235770 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][3]$235767 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][2]$235764 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][1]$235761 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][4][0]$235758 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][3][7]$235755 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][3][6]$235752 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][3][5]$235749 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][3][4]$235746 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][3][3]$235743 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][3][2]$235740 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][3][1]$235737 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][3][0]$235734 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][2][3]$235731 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][2][2]$235728 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][2][1]$235725 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][2][0]$235722 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][1][1]$235719 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][1][0]$235716 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[1][0][0]$235713 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][31]$235710 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][30]$235707 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][29]$235704 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][28]$235701 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][27]$235698 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][26]$235695 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][25]$235692 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][24]$235689 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][23]$235686 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][22]$235683 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][21]$235680 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][20]$235677 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][19]$235674 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][18]$235671 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][17]$235668 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][16]$235665 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][15]$235662 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][14]$235659 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][13]$235656 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][12]$235653 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][11]$235650 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][10]$235647 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][9]$235644 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][8]$235641 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][7]$235638 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][6]$235635 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][5]$235632 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][4]$235629 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][3]$235626 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][2]$235623 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][1]$235620 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][5][0]$235617 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][15]$235614 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][14]$235611 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][13]$235608 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][12]$235605 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][11]$235602 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][10]$235599 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][9]$235596 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][8]$235593 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][7]$235590 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][6]$235587 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][5]$235584 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][4]$235581 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][3]$235578 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][2]$235575 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][1]$235572 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][4][0]$235569 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][3][7]$235566 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][3][6]$235563 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][3][5]$235560 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][3][4]$235557 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][3][3]$235554 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][3][2]$235551 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][3][1]$235548 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][3][0]$235545 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][2][3]$235542 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][2][2]$235539 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][2][1]$235536 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][2][0]$235533 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][1][1]$235530 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][1][0]$235527 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$rdmux[0][0][0]$235524 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wren[63][0][0]$236732 ($and).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$wren[3][0][0]$235392 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235390 ($and).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$wrmux[2][0][0]$235388 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$wren[2][0][0]$235386 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235384 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235382 ($eq).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$wrmux[1][0][0]$235380 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$wren[1][0][0]$235378 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235376 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235374 ($eq).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$wrmux[0][0][0]$235372 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$wren[0][0][0]$235370 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235368 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235366 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235364 ($eq).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$rdmux[0][1][1]$235361 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$rdmux[0][1][0]$235358 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$rdmux[0][0][0]$235355 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$wren[3][0][0]$235343 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235341 ($and).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$wrmux[2][0][0]$235339 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$wren[2][0][0]$235337 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235335 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235333 ($eq).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$wrmux[1][0][0]$235331 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$wren[1][0][0]$235329 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235327 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235325 ($eq).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$wrmux[0][0][0]$235323 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$wren[0][0][0]$235321 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235319 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235317 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235315 ($eq).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$rdmux[0][1][1]$235312 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$rdmux[0][1][0]$235309 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$rdmux[0][0][0]$235306 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$wren[3][0][0]$235294 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235292 ($and).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$wrmux[2][0][0]$235290 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$wren[2][0][0]$235288 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235286 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235284 ($eq).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$wrmux[1][0][0]$235282 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$wren[1][0][0]$235280 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235278 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235276 ($eq).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$wrmux[0][0][0]$235274 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$wren[0][0][0]$235272 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235270 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235268 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235266 ($eq).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$rdmux[0][1][1]$235263 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$rdmux[0][1][0]$235260 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$rdmux[0][0][0]$235257 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$wren[3][0][0]$235245 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235243 ($and).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$wrmux[2][0][0]$235241 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$wren[2][0][0]$235239 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235237 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235235 ($eq).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$wrmux[1][0][0]$235233 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$wren[1][0][0]$235231 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235229 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235227 ($eq).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$wrmux[0][0][0]$235225 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$wren[0][0][0]$235223 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235221 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235219 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235217 ($eq).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$rdmux[0][1][1]$235214 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$rdmux[0][1][0]$235211 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$rdmux[0][0][0]$235208 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$wren[3][0][0]$235196 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235194 ($and).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$wrmux[2][0][0]$235192 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$wren[2][0][0]$235190 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235188 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235186 ($eq).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$wrmux[1][0][0]$235184 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$wren[1][0][0]$235182 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235180 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235178 ($eq).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$wrmux[0][0][0]$235176 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$wren[0][0][0]$235174 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235172 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235170 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235168 ($eq).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$rdmux[0][1][1]$235165 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$rdmux[0][1][0]$235162 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$rdmux[0][0][0]$235159 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$wren[3][0][0]$235147 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235145 ($and).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$wrmux[2][0][0]$235143 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$wren[2][0][0]$235141 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235139 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235137 ($eq).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$wrmux[1][0][0]$235135 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$wren[1][0][0]$235133 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235131 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235129 ($eq).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$wrmux[0][0][0]$235127 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$wren[0][0][0]$235125 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235123 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235121 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235119 ($eq).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$rdmux[0][1][1]$235116 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$rdmux[0][1][0]$235113 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$rdmux[0][0][0]$235110 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$wren[3][0][0]$235098 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235096 ($and).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$wrmux[2][0][0]$235094 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$wren[2][0][0]$235092 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235090 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235088 ($eq).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$wrmux[1][0][0]$235086 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$wren[1][0][0]$235084 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235082 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235080 ($eq).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$wrmux[0][0][0]$235078 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$wren[0][0][0]$235076 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235074 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235072 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235070 ($eq).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$rdmux[0][1][1]$235067 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$rdmux[0][1][0]$235064 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$rdmux[0][0][0]$235061 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$wren[3][0][0]$235049 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235047 ($and).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$wrmux[2][0][0]$235045 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$wren[2][0][0]$235043 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235041 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235039 ($eq).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$wrmux[1][0][0]$235037 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$wren[1][0][0]$235035 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235033 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235031 ($eq).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$wrmux[0][0][0]$235029 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$wren[0][0][0]$235027 ($and).
+Mapping aalu_core.$auto$memory_map.cc:100:addr_decode$235025 ($and).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235023 ($eq).
+Mapping aalu_core.$auto$memory_map.cc:95:addr_decode$235021 ($eq).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$rdmux[0][1][1]$235018 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$rdmux[0][1][0]$235015 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$rdmux[0][0][0]$235012 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.rx_fifo.mem$wrmux[3][0][0]$235051 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.rx_fifo.mem$wrmux[3][0][0]$235100 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.rx_fifo.mem$wrmux[3][0][0]$235149 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.rx_fifo.mem$wrmux[3][0][0]$235198 ($mux).
+Mapping aalu_core.$memory\engines[0].u_engine.tx_fifo.mem$wrmux[3][0][0]$235247 ($mux).
+Mapping aalu_core.$memory\engines[1].u_engine.tx_fifo.mem$wrmux[3][0][0]$235296 ($mux).
+Mapping aalu_core.$memory\engines[2].u_engine.tx_fifo.mem$wrmux[3][0][0]$235345 ($mux).
+Mapping aalu_core.$memory\engines[3].u_engine.tx_fifo.mem$wrmux[3][0][0]$235394 ($mux).
+Mapping aalu_core.$memory\u_imem.mem$wrmux[63][0][0]$236734 ($mux).
+
+12. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+13. Executing SETUNDEF pass (replace undef values with defined constants).
+
+14. Executing AIGMAP pass (map logic to AIG).
+Module aalu_core: replaced 50877 cells with 322311 new cells, skipped 16386 cells.
+  replaced 3 cell types:
+   37886 $_MUX_
+   11276 $_OR_
+    1715 $_XOR_
+  not replaced 8 cell types:
+   10800 $_AND_
+      89 $_FF_
+    2188 $_NOT_
+     395 $anyinit
+    2791 $anyseq
+      66 $assert
+      29 $assume
+      28 $scopeinfo
+
+15. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_core..
+Removed 1721 unused cells and 19856 unused wires.
+<suppressed ~1722 debug messages>
+
+16. Printing statistics.
+
+=== aalu_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+   328351 wires
+   361989 wire bits
+     2385 public wires
+    19291 public wire bits
+        7 ports
+       60 port bits
+   336976 cells
+   140879   $_AND_
+       89   $_FF_
+   194420   $_NOT_
+      395   $anyinit
+     1070   $anyseq
+       66   $assert
+       29   $assume
+       28   $scopeinfo
+
+17. Executing AIGER backend.
+Warning: Treating undriven bit aalu_core.\clk like $anyseq.
+Warning: Treating undriven bit aalu_core.\rst like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wr_en like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_rd_en like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_addr [0] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_addr [1] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_addr [2] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_addr [3] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_addr [4] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_addr [5] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_addr [6] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_addr [7] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [0] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [1] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [2] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [3] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [4] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [5] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [6] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [7] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [8] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [9] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [10] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [11] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [12] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [13] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [14] like $anyseq.
+Warning: Treating undriven bit aalu_core.\host_wdata [15] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [0] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [1] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [2] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [3] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [4] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [5] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [6] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [7] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [8] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [9] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [10] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [11] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [12] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [13] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [14] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [15] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [16] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [17] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [18] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [19] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [20] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [21] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [22] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [23] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [24] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [25] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [26] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [27] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [28] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [29] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [30] like $anyseq.
+Warning: Treating undriven bit aalu_core.\gpio_in [31] like $anyseq.
+Warning: Treating a total of 60 undriven bits in aalu_core like $anyseq.
+
+Warnings: 61 unique messages, 61 total
+End of script. Logfile hash: 66cc34184d
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 2% 67x opt_expr (0 sec), 2% 58x proc_clean (0 sec), ...

@@ -1,0 +1,24 @@
+[options]
+mode prove
+timeout 900
+
+[engines]
+abc pdr
+
+[script]
+read_verilog -formal -sv aalu_clkdiv.v aalu_core.v aalu_edge.v aalu_engine.v aalu_fifo.v aalu_imem.v aalu_irq.v aalu_pinmux.v aalu_regfile.v aalu_toolkit.v
+chparam -set NUM_ENGINES 2 aalu_core
+prep -top aalu_core
+setundef -anyseq
+
+[files]
+aalu_clkdiv.v
+aalu_core.v
+aalu_edge.v
+aalu_engine.v
+aalu_fifo.v
+aalu_imem.v
+aalu_irq.v
+aalu_pinmux.v
+aalu_regfile.v
+aalu_toolkit.v

@@ -1,0 +1,1190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-18T04:26:41" hostname="MSI" package="core" id="0" name="default" tests="330" errors="0" failures="0" time="0" skipped="302">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:274.5-274.31" time="0" type="ASSERT" location="aalu_core.v:274.5-274.31" id="_witness_.check_aalu_core_v_274_assert_3299">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:275.5-275.53" time="0" type="ASSERT" location="aalu_core.v:275.5-275.53" id="_witness_.check_aalu_core_v_275_assert_3302">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:277.9-277.45" time="0" type="ASSERT" location="aalu_core.v:277.9-277.45" id="_witness_.check_aalu_core_v_277_assert_3306">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:278.9-278.41" time="0" type="ASSERT" location="aalu_core.v:278.9-278.41" id="_witness_.check_aalu_core_v_278_assert_3308">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:281.9-281.124" time="0" type="ASSERT" location="aalu_core.v:281.9-281.124" id="_witness_.check_aalu_core_v_281_assert_3315">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:283.43-283.61" time="0" type="ASSERT" location="aalu_core.v:283.43-283.61" id="_witness_.check_aalu_core_v_283_assert_3321">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:284.14-284.32" time="0" type="ASSERT" location="aalu_core.v:284.14-284.32" id="_witness_.check_aalu_core_v_284_assert_3322">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:287.13-287.33" time="0" type="ASSERT" location="aalu_core.v:287.13-287.33" id="_witness_.check_aalu_core_v_287_assert_3324">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:288.13-288.33" time="0" type="ASSERT" location="aalu_core.v:288.13-288.33" id="_witness_.check_aalu_core_v_288_assert_3326">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:289.18-289.84" time="0" type="ASSERT" location="aalu_core.v:289.18-289.84" id="_witness_.check_aalu_core_v_289_assert_3328">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:290.9-290.65" time="0" type="COVER" location="aalu_core.v:290.9-290.65" id="_witness_.check_aalu_core_v_290_cover_3333" tracefile="engine_0\trace7.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:291.9-291.64" time="0" type="COVER" location="aalu_core.v:291.9-291.64" id="_witness_.check_aalu_core_v_291_cover_3339" tracefile="engine_0\trace13.vcd">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:299.9-299.31" time="0" type="ASSERT" location="aalu_core.v:299.9-299.31" id="_witness_.check_aalu_core_v_299_assert_3358">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:299.9-299.31" time="0" type="ASSERT" location="aalu_core.v:299.9-299.31" id="_witness_.check_aalu_core_v_299_assert_3440">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:299.9-299.31" time="0" type="ASSERT" location="aalu_core.v:299.9-299.31" id="_witness_.check_aalu_core_v_299_assert_3522">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:299.9-299.31" time="0" type="ASSERT" location="aalu_core.v:299.9-299.31" id="_witness_.check_aalu_core_v_299_assert_3604">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:300.9-300.67" time="0" type="ASSERT" location="aalu_core.v:300.9-300.67" id="_witness_.check_aalu_core_v_300_assert_3362">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:300.9-300.67" time="0" type="ASSERT" location="aalu_core.v:300.9-300.67" id="_witness_.check_aalu_core_v_300_assert_3444">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:300.9-300.67" time="0" type="ASSERT" location="aalu_core.v:300.9-300.67" id="_witness_.check_aalu_core_v_300_assert_3526">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:300.9-300.67" time="0" type="ASSERT" location="aalu_core.v:300.9-300.67" id="_witness_.check_aalu_core_v_300_assert_3608">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:301.9-301.67" time="0" type="ASSERT" location="aalu_core.v:301.9-301.67" id="_witness_.check_aalu_core_v_301_assert_3368">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:301.9-301.67" time="0" type="ASSERT" location="aalu_core.v:301.9-301.67" id="_witness_.check_aalu_core_v_301_assert_3450">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:301.9-301.67" time="0" type="ASSERT" location="aalu_core.v:301.9-301.67" id="_witness_.check_aalu_core_v_301_assert_3532">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:301.9-301.67" time="0" type="ASSERT" location="aalu_core.v:301.9-301.67" id="_witness_.check_aalu_core_v_301_assert_3614">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:302.9-302.63" time="0" type="ASSERT" location="aalu_core.v:302.9-302.63" id="_witness_.check_aalu_core_v_302_assert_3374">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:302.9-302.63" time="0" type="ASSERT" location="aalu_core.v:302.9-302.63" id="_witness_.check_aalu_core_v_302_assert_3456">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:302.9-302.63" time="0" type="ASSERT" location="aalu_core.v:302.9-302.63" id="_witness_.check_aalu_core_v_302_assert_3538">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:302.9-302.63" time="0" type="ASSERT" location="aalu_core.v:302.9-302.63" id="_witness_.check_aalu_core_v_302_assert_3620">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:303.9-303.83" time="0" type="ASSERT" location="aalu_core.v:303.9-303.83" id="_witness_.check_aalu_core_v_303_assert_3378">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:303.9-303.83" time="0" type="ASSERT" location="aalu_core.v:303.9-303.83" id="_witness_.check_aalu_core_v_303_assert_3460">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:303.9-303.83" time="0" type="ASSERT" location="aalu_core.v:303.9-303.83" id="_witness_.check_aalu_core_v_303_assert_3542">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:303.9-303.83" time="0" type="ASSERT" location="aalu_core.v:303.9-303.83" id="_witness_.check_aalu_core_v_303_assert_3624">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:304.9-304.80" time="0" type="ASSERT" location="aalu_core.v:304.9-304.80" id="_witness_.check_aalu_core_v_304_assert_3383">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:304.9-304.80" time="0" type="ASSERT" location="aalu_core.v:304.9-304.80" id="_witness_.check_aalu_core_v_304_assert_3465">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:304.9-304.80" time="0" type="ASSERT" location="aalu_core.v:304.9-304.80" id="_witness_.check_aalu_core_v_304_assert_3547">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:304.9-304.80" time="0" type="ASSERT" location="aalu_core.v:304.9-304.80" id="_witness_.check_aalu_core_v_304_assert_3629">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:305.9-305.79" time="0" type="ASSERT" location="aalu_core.v:305.9-305.79" id="_witness_.check_aalu_core_v_305_assert_3388">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:305.9-305.79" time="0" type="ASSERT" location="aalu_core.v:305.9-305.79" id="_witness_.check_aalu_core_v_305_assert_3470">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:305.9-305.79" time="0" type="ASSERT" location="aalu_core.v:305.9-305.79" id="_witness_.check_aalu_core_v_305_assert_3552">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:305.9-305.79" time="0" type="ASSERT" location="aalu_core.v:305.9-305.79" id="_witness_.check_aalu_core_v_305_assert_3634">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:306.27-306.69" time="0" type="ASSERT" location="aalu_core.v:306.27-306.69" id="_witness_.check_aalu_core_v_306_assert_3393">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:306.27-306.69" time="0" type="ASSERT" location="aalu_core.v:306.27-306.69" id="_witness_.check_aalu_core_v_306_assert_3475">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:306.27-306.69" time="0" type="ASSERT" location="aalu_core.v:306.27-306.69" id="_witness_.check_aalu_core_v_306_assert_3557">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:306.27-306.69" time="0" type="ASSERT" location="aalu_core.v:306.27-306.69" id="_witness_.check_aalu_core_v_306_assert_3639">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:307.31-307.76" time="0" type="ASSERT" location="aalu_core.v:307.31-307.76" id="_witness_.check_aalu_core_v_307_assert_3395">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:307.31-307.76" time="0" type="ASSERT" location="aalu_core.v:307.31-307.76" id="_witness_.check_aalu_core_v_307_assert_3477">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:307.31-307.76" time="0" type="ASSERT" location="aalu_core.v:307.31-307.76" id="_witness_.check_aalu_core_v_307_assert_3559">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:307.31-307.76" time="0" type="ASSERT" location="aalu_core.v:307.31-307.76" id="_witness_.check_aalu_core_v_307_assert_3641">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:309.13-309.32" time="0" type="ASSERT" location="aalu_core.v:309.13-309.32" id="_witness_.check_aalu_core_v_309_assert_3397">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:309.13-309.32" time="0" type="ASSERT" location="aalu_core.v:309.13-309.32" id="_witness_.check_aalu_core_v_309_assert_3479">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:309.13-309.32" time="0" type="ASSERT" location="aalu_core.v:309.13-309.32" id="_witness_.check_aalu_core_v_309_assert_3561">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:309.13-309.32" time="0" type="ASSERT" location="aalu_core.v:309.13-309.32" id="_witness_.check_aalu_core_v_309_assert_3643">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:310.13-310.55" time="0" type="ASSERT" location="aalu_core.v:310.13-310.55" id="_witness_.check_aalu_core_v_310_assert_3399">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:310.13-310.55" time="0" type="ASSERT" location="aalu_core.v:310.13-310.55" id="_witness_.check_aalu_core_v_310_assert_3481">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:310.13-310.55" time="0" type="ASSERT" location="aalu_core.v:310.13-310.55" id="_witness_.check_aalu_core_v_310_assert_3563">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:310.13-310.55" time="0" type="ASSERT" location="aalu_core.v:310.13-310.55" id="_witness_.check_aalu_core_v_310_assert_3645">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:312.50-312.68" time="0" type="ASSERT" location="aalu_core.v:312.50-312.68" id="_witness_.check_aalu_core_v_312_assert_3405">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:312.50-312.68" time="0" type="ASSERT" location="aalu_core.v:312.50-312.68" id="_witness_.check_aalu_core_v_312_assert_3487">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:312.50-312.68" time="0" type="ASSERT" location="aalu_core.v:312.50-312.68" id="_witness_.check_aalu_core_v_312_assert_3569">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:312.50-312.68" time="0" type="ASSERT" location="aalu_core.v:312.50-312.68" id="_witness_.check_aalu_core_v_312_assert_3651">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:313.50-313.85" time="0" type="ASSERT" location="aalu_core.v:313.50-313.85" id="_witness_.check_aalu_core_v_313_assert_3410">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:313.50-313.85" time="0" type="ASSERT" location="aalu_core.v:313.50-313.85" id="_witness_.check_aalu_core_v_313_assert_3492">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:313.50-313.85" time="0" type="ASSERT" location="aalu_core.v:313.50-313.85" id="_witness_.check_aalu_core_v_313_assert_3574">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:313.50-313.85" time="0" type="ASSERT" location="aalu_core.v:313.50-313.85" id="_witness_.check_aalu_core_v_313_assert_3656">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:314.44-314.66" time="0" type="ASSERT" location="aalu_core.v:314.44-314.66" id="_witness_.check_aalu_core_v_314_assert_3413">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:314.44-314.66" time="0" type="ASSERT" location="aalu_core.v:314.44-314.66" id="_witness_.check_aalu_core_v_314_assert_3495">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:314.44-314.66" time="0" type="ASSERT" location="aalu_core.v:314.44-314.66" id="_witness_.check_aalu_core_v_314_assert_3577">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:314.44-314.66" time="0" type="ASSERT" location="aalu_core.v:314.44-314.66" id="_witness_.check_aalu_core_v_314_assert_3659">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:315.9-315.28" time="0" type="COVER" location="aalu_core.v:315.9-315.28" id="_witness_.check_aalu_core_v_315_cover_3417" tracefile="engine_0\trace11.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:315.9-315.28" time="0" type="COVER" location="aalu_core.v:315.9-315.28" id="_witness_.check_aalu_core_v_315_cover_3499" tracefile="engine_0\trace8.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:315.9-315.28" time="0" type="COVER" location="aalu_core.v:315.9-315.28" id="_witness_.check_aalu_core_v_315_cover_3581" tracefile="engine_0\trace12.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:315.9-315.28" time="0" type="COVER" location="aalu_core.v:315.9-315.28" id="_witness_.check_aalu_core_v_315_cover_3663" tracefile="engine_0\trace10.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:316.9-316.65" time="0" type="COVER" location="aalu_core.v:316.9-316.65" id="_witness_.check_aalu_core_v_316_cover_3418" tracefile="engine_0\trace25.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:316.9-316.65" time="0" type="COVER" location="aalu_core.v:316.9-316.65" id="_witness_.check_aalu_core_v_316_cover_3500" tracefile="engine_0\trace27.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:316.9-316.65" time="0" type="COVER" location="aalu_core.v:316.9-316.65" id="_witness_.check_aalu_core_v_316_cover_3582" tracefile="engine_0\trace26.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:316.9-316.65" time="0" type="COVER" location="aalu_core.v:316.9-316.65" id="_witness_.check_aalu_core_v_316_cover_3664" tracefile="engine_0\trace24.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:317.9-317.65" time="0" type="COVER" location="aalu_core.v:317.9-317.65" id="_witness_.check_aalu_core_v_317_cover_3424" tracefile="engine_0\trace0.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:317.9-317.65" time="0" type="COVER" location="aalu_core.v:317.9-317.65" id="_witness_.check_aalu_core_v_317_cover_3506" tracefile="engine_0\trace5.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:317.9-317.65" time="0" type="COVER" location="aalu_core.v:317.9-317.65" id="_witness_.check_aalu_core_v_317_cover_3588" tracefile="engine_0\trace6.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:317.9-317.65" time="0" type="COVER" location="aalu_core.v:317.9-317.65" id="_witness_.check_aalu_core_v_317_cover_3670" tracefile="engine_0\trace1.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:318.9-318.32" time="0" type="COVER" location="aalu_core.v:318.9-318.32" id="_witness_.check_aalu_core_v_318_cover_3430" tracefile="engine_0\trace4.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:318.9-318.32" time="0" type="COVER" location="aalu_core.v:318.9-318.32" id="_witness_.check_aalu_core_v_318_cover_3512" tracefile="engine_0\trace3.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:318.9-318.32" time="0" type="COVER" location="aalu_core.v:318.9-318.32" id="_witness_.check_aalu_core_v_318_cover_3594" tracefile="engine_0\trace2.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:318.9-318.32" time="0" type="COVER" location="aalu_core.v:318.9-318.32" id="_witness_.check_aalu_core_v_318_cover_3676" tracefile="engine_0\trace9.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:319.9-319.56" time="0" type="COVER" location="aalu_core.v:319.9-319.56" id="_witness_.check_aalu_core_v_319_cover_3431" tracefile="engine_0\trace22.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:319.9-319.56" time="0" type="COVER" location="aalu_core.v:319.9-319.56" id="_witness_.check_aalu_core_v_319_cover_3513" tracefile="engine_0\trace21.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:319.9-319.56" time="0" type="COVER" location="aalu_core.v:319.9-319.56" id="_witness_.check_aalu_core_v_319_cover_3595" tracefile="engine_0\trace23.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:319.9-319.56" time="0" type="COVER" location="aalu_core.v:319.9-319.56" id="_witness_.check_aalu_core_v_319_cover_3677" tracefile="engine_0\trace18.vcd">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3696">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3712">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3728">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3744">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3777">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3793">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3809">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3825">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3858">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3874">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3890">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3906">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3939">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3955">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3971">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_3987">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4020">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4036">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4052">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4068">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4101">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4117">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4133">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4149">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4182">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4198">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4214">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4230">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4263">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4279">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4295">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4311">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4344">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4360">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4376">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4392">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4425">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4441">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4457">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4473">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4506">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4522">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4538">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4554">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4587">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4603">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4619">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4635">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4668">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4684">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4700">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4716">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4749">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4765">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4781">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4797">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4830">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4846">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4862">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4878">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4911">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4927">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4943">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4959">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_4992">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5008">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5024">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5040">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5073">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5089">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5105">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5121">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5154">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5170">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5186">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5202">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5235">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5251">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5267">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5283">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5316">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5332">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5348">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5364">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5397">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5413">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5429">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5445">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5478">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5494">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5510">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5526">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5559">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5575">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5591">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5607">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5640">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5656">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5672">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5688">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5721">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5737">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5753">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5769">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5802">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5818">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5834">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5850">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5883">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5899">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5915">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5931">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5964">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5980">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_5996">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6012">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6045">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6061">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6077">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6093">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6126">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6142">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6158">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6174">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6207">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6223">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6239">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:334.13-334.46" time="0" type="ASSERT" location="aalu_core.v:334.13-334.46" id="_witness_.check_aalu_core_v_334_assert_6255">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_3747">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_3828">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_3909">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_3990">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4071">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4152">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4233">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4314">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4395">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4476">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4557">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4638">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4719">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4800">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4881">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_4962">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5043">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5124">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5205">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5286">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5367">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5448">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5529">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5610">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5691">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5772">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5853">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_5934">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_6015">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_6096">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_6177">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:337.9-337.47" time="0" type="ASSERT" location="aalu_core.v:337.9-337.47" id="_witness_.check_aalu_core_v_337_assert_6258">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_3752">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_3833">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_3914">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_3995">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4076">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4157">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4238">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4319">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4400">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4481">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4562">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4643">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4724">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4805">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4886">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_4967">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5048">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5129">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5210">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5291">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5372">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5453">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5534">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5615">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5696">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5777">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5858">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_5939">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_6020">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_6101">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_6182">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:338.9-338.72" time="0" type="ASSERT" location="aalu_core.v:338.9-338.72" id="_witness_.check_aalu_core_v_338_assert_6263">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_3762">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_3843">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_3924">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4005">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4086">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4167">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4248">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4329">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4410">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4491">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4572">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4653">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4734">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4815">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4896">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_4977">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5058">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5139">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5220">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5301">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5382">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5463">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5544">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5625">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5706">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5787">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5868">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_5949">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_6030">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_6111">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_6192">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:339.32-339.53" time="0" type="ASSERT" location="aalu_core.v:339.32-339.53" id="_witness_.check_aalu_core_v_339_assert_6273">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:343.5-343.36" time="0" type="COVER" location="aalu_core.v:343.5-343.36" id="_witness_.check_aalu_core_v_343_cover_3346" tracefile="engine_0\trace14.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:344.24-344.50" time="0" type="COVER" location="aalu_core.v:344.24-344.50" id="_witness_.check_aalu_core_v_344_cover_3351" tracefile="engine_0\trace16.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:349.9-349.26" time="0" type="COVER" location="aalu_core.v:349.9-349.26" id="_witness_.check_aalu_core_v_349_cover_6281" tracefile="engine_0\trace15.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:349.9-349.26" time="0" type="COVER" location="aalu_core.v:349.9-349.26" id="_witness_.check_aalu_core_v_349_cover_6301" tracefile="engine_0\trace19.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:349.9-349.26" time="0" type="COVER" location="aalu_core.v:349.9-349.26" id="_witness_.check_aalu_core_v_349_cover_6321" tracefile="engine_0\trace20.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:349.9-349.26" time="0" type="COVER" location="aalu_core.v:349.9-349.26" id="_witness_.check_aalu_core_v_349_cover_6341" tracefile="engine_0\trace17.vcd">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:351.13-351.72" time="0" type="ASSERT" location="aalu_core.v:351.13-351.72" id="_witness_.check_aalu_core_v_351_assert_6285">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:351.13-351.72" time="0" type="ASSERT" location="aalu_core.v:351.13-351.72" id="_witness_.check_aalu_core_v_351_assert_6305">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:351.13-351.72" time="0" type="ASSERT" location="aalu_core.v:351.13-351.72" id="_witness_.check_aalu_core_v_351_assert_6325">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:351.13-351.72" time="0" type="ASSERT" location="aalu_core.v:351.13-351.72" id="_witness_.check_aalu_core_v_351_assert_6345">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:352.13-352.64" time="0" type="ASSERT" location="aalu_core.v:352.13-352.64" id="_witness_.check_aalu_core_v_352_assert_6287">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:352.13-352.64" time="0" type="ASSERT" location="aalu_core.v:352.13-352.64" id="_witness_.check_aalu_core_v_352_assert_6307">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:352.13-352.64" time="0" type="ASSERT" location="aalu_core.v:352.13-352.64" id="_witness_.check_aalu_core_v_352_assert_6327">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:352.13-352.64" time="0" type="ASSERT" location="aalu_core.v:352.13-352.64" id="_witness_.check_aalu_core_v_352_assert_6347">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:353.13-353.64" time="0" type="ASSERT" location="aalu_core.v:353.13-353.64" id="_witness_.check_aalu_core_v_353_assert_6289">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:353.13-353.64" time="0" type="ASSERT" location="aalu_core.v:353.13-353.64" id="_witness_.check_aalu_core_v_353_assert_6309">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:353.13-353.64" time="0" type="ASSERT" location="aalu_core.v:353.13-353.64" id="_witness_.check_aalu_core_v_353_assert_6329">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:353.13-353.64" time="0" type="ASSERT" location="aalu_core.v:353.13-353.64" id="_witness_.check_aalu_core_v_353_assert_6349">
+<skipped />
+</testcase>
+<system-out>SBY  4:26:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\staged\aalu_clkdiv.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\src\aalu_clkdiv.v'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\staged\aalu_core.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\src\aalu_core.v'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\staged\aalu_edge.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\src\aalu_edge.v'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\staged\aalu_engine.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\src\aalu_engine.v'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\staged\aalu_fifo.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\src\aalu_fifo.v'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\staged\aalu_imem.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\src\aalu_imem.v'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\staged\aalu_irq.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\src\aalu_irq.v'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\staged\aalu_pinmux.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\src\aalu_pinmux.v'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\staged\aalu_regfile.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\src\aalu_regfile.v'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\staged\aalu_toolkit.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\src\aalu_toolkit.v'.
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: smtbmc boolector
+SBY  4:26:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  4:26:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] base: finished (returncode=0)
+SBY  4:26:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  4:26:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] prep: finished (returncode=0)
+SBY  4:26:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  4:26:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] smt2: finished (returncode=0)
+SBY  4:26:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work&amp; yosys-smtbmc -s boolector --presat --unroll -c --noprogress -t 24  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2&quot;
+SBY  4:26:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:00  Solver: boolector
+SBY  4:26:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  4:26:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  4:26:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  4:26:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:00  Reached cover statement in step 2 at aalu_core: aalu_core.v:317.9-317.65 (_witness_.check_aalu_core_v_317_cover_3424)
+SBY  4:26:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  4:26:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  4:26:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  4:26:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Checking cover reachability in step 2..
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Reached cover statement in step 2 at aalu_core: aalu_core.v:317.9-317.65 (_witness_.check_aalu_core_v_317_cover_3670)
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Checking cover reachability in step 2..
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Reached cover statement in step 2 at aalu_core: aalu_core.v:318.9-318.32 (_witness_.check_aalu_core_v_318_cover_3594)
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace2.vcd
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace2.smtc
+SBY  4:26:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY  4:26:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Checking cover reachability in step 2..
+SBY  4:26:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Reached cover statement in step 2 at aalu_core: aalu_core.v:318.9-318.32 (_witness_.check_aalu_core_v_318_cover_3512)
+SBY  4:26:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace3.vcd
+SBY  4:26:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY  4:26:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace3.smtc
+SBY  4:26:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY  4:26:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Checking cover reachability in step 2..
+SBY  4:26:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Reached cover statement in step 2 at aalu_core: aalu_core.v:318.9-318.32 (_witness_.check_aalu_core_v_318_cover_3430)
+SBY  4:26:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace4.vcd
+SBY  4:26:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Writing trace to constraints file: engine_0/trace4.smtc
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Checking cover reachability in step 2..
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Reached cover statement in step 2 at aalu_core: aalu_core.v:317.9-317.65 (_witness_.check_aalu_core_v_317_cover_3506)
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Writing trace to VCD file: engine_0/trace5.vcd
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Writing trace to constraints file: engine_0/trace5.smtc
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Checking cover reachability in step 2..
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Reached cover statement in step 2 at aalu_core: aalu_core.v:317.9-317.65 (_witness_.check_aalu_core_v_317_cover_3588)
+SBY  4:26:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:03  Writing trace to VCD file: engine_0/trace6.vcd
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Writing trace to constraints file: engine_0/trace6.smtc
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Checking cover reachability in step 2..
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Reached cover statement in step 2 at aalu_core: aalu_core.v:290.9-290.65 (_witness_.check_aalu_core_v_290_cover_3333)
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Writing trace to VCD file: engine_0/trace7.vcd
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Writing trace to constraints file: engine_0/trace7.smtc
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Checking cover reachability in step 2..
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Reached cover statement in step 2 at aalu_core: aalu_core.v:315.9-315.28 (_witness_.check_aalu_core_v_315_cover_3499)
+SBY  4:26:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:04  Writing trace to VCD file: engine_0/trace8.vcd
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Writing trace to constraints file: engine_0/trace8.smtc
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Checking cover reachability in step 2..
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Reached cover statement in step 2 at aalu_core: aalu_core.v:318.9-318.32 (_witness_.check_aalu_core_v_318_cover_3676)
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Writing trace to VCD file: engine_0/trace9.vcd
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Writing trace to constraints file: engine_0/trace9.smtc
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Checking cover reachability in step 2..
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Reached cover statement in step 2 at aalu_core: aalu_core.v:315.9-315.28 (_witness_.check_aalu_core_v_315_cover_3663)
+SBY  4:26:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:05  Writing trace to VCD file: engine_0/trace10.vcd
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Writing trace to constraints file: engine_0/trace10.smtc
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Checking cover reachability in step 2..
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Reached cover statement in step 2 at aalu_core: aalu_core.v:315.9-315.28 (_witness_.check_aalu_core_v_315_cover_3417)
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Writing trace to VCD file: engine_0/trace11.vcd
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Writing trace to constraints file: engine_0/trace11.smtc
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Checking cover reachability in step 2..
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Reached cover statement in step 2 at aalu_core: aalu_core.v:315.9-315.28 (_witness_.check_aalu_core_v_315_cover_3581)
+SBY  4:26:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:06  Writing trace to VCD file: engine_0/trace12.vcd
+SBY  4:26:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:07  Writing trace to Verilog testbench: engine_0/trace12_tb.v
+SBY  4:26:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:07  Writing trace to constraints file: engine_0/trace12.smtc
+SBY  4:26:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:07  Writing trace to Yosys witness file: engine_0/trace12.yw
+SBY  4:26:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:07  Checking cover reachability in step 2..
+SBY  4:26:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:07  Checking cover reachability in step 3..
+SBY  4:26:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:07  Reached cover statement in step 3 at aalu_core: aalu_core.v:291.9-291.64 (_witness_.check_aalu_core_v_291_cover_3339)
+SBY  4:26:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:07  Writing trace to VCD file: engine_0/trace13.vcd
+SBY  4:26:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:08  Writing trace to Verilog testbench: engine_0/trace13_tb.v
+SBY  4:26:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:08  Writing trace to constraints file: engine_0/trace13.smtc
+SBY  4:26:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:08  Writing trace to Yosys witness file: engine_0/trace13.yw
+SBY  4:26:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:08  Checking cover reachability in step 3..
+SBY  4:26:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:08  Reached cover statement in step 3 at aalu_core: aalu_core.v:343.5-343.36 (_witness_.check_aalu_core_v_343_cover_3346)
+SBY  4:26:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:08  Writing trace to VCD file: engine_0/trace14.vcd
+SBY  4:26:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:08  Writing trace to Verilog testbench: engine_0/trace14_tb.v
+SBY  4:26:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:08  Writing trace to constraints file: engine_0/trace14.smtc
+SBY  4:26:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:08  Writing trace to Yosys witness file: engine_0/trace14.yw
+SBY  4:26:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:09  Checking cover reachability in step 3..
+SBY  4:26:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:09  Checking cover reachability in step 4..
+SBY  4:26:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:09  Reached cover statement in step 4 at aalu_core: aalu_core.v:349.9-349.26 (_witness_.check_aalu_core_v_349_cover_6281)
+SBY  4:26:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:09  Writing trace to VCD file: engine_0/trace15.vcd
+SBY  4:26:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:10  Writing trace to Verilog testbench: engine_0/trace15_tb.v
+SBY  4:26:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:10  Writing trace to constraints file: engine_0/trace15.smtc
+SBY  4:26:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:10  Writing trace to Yosys witness file: engine_0/trace15.yw
+SBY  4:26:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:10  Checking cover reachability in step 4..
+SBY  4:26:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:10  Reached cover statement in step 4 at aalu_core: aalu_core.v:344.24-344.50 (_witness_.check_aalu_core_v_344_cover_3351)
+SBY  4:26:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:10  Writing trace to VCD file: engine_0/trace16.vcd
+SBY  4:26:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:11  Writing trace to Verilog testbench: engine_0/trace16_tb.v
+SBY  4:26:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:11  Writing trace to constraints file: engine_0/trace16.smtc
+SBY  4:26:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:11  Writing trace to Yosys witness file: engine_0/trace16.yw
+SBY  4:26:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:11  Checking cover reachability in step 4..
+SBY  4:26:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:11  Reached cover statement in step 4 at aalu_core: aalu_core.v:349.9-349.26 (_witness_.check_aalu_core_v_349_cover_6341)
+SBY  4:26:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:11  Writing trace to VCD file: engine_0/trace17.vcd
+SBY  4:26:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:12  Writing trace to Verilog testbench: engine_0/trace17_tb.v
+SBY  4:26:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:12  Writing trace to constraints file: engine_0/trace17.smtc
+SBY  4:26:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:12  Writing trace to Yosys witness file: engine_0/trace17.yw
+SBY  4:26:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:12  Checking cover reachability in step 4..
+SBY  4:26:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:12  Reached cover statement in step 4 at aalu_core: aalu_core.v:319.9-319.56 (_witness_.check_aalu_core_v_319_cover_3677)
+SBY  4:26:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:12  Writing trace to VCD file: engine_0/trace18.vcd
+SBY  4:26:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:12  Writing trace to Verilog testbench: engine_0/trace18_tb.v
+SBY  4:26:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:12  Writing trace to constraints file: engine_0/trace18.smtc
+SBY  4:26:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:13  Writing trace to Yosys witness file: engine_0/trace18.yw
+SBY  4:26:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:13  Checking cover reachability in step 4..
+SBY  4:26:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:13  Reached cover statement in step 4 at aalu_core: aalu_core.v:349.9-349.26 (_witness_.check_aalu_core_v_349_cover_6301)
+SBY  4:26:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:13  Writing trace to VCD file: engine_0/trace19.vcd
+SBY  4:26:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:13  Writing trace to Verilog testbench: engine_0/trace19_tb.v
+SBY  4:26:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:13  Writing trace to constraints file: engine_0/trace19.smtc
+SBY  4:26:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:13  Writing trace to Yosys witness file: engine_0/trace19.yw
+SBY  4:26:31 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:14  Checking cover reachability in step 4..
+SBY  4:26:31 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:14  Reached cover statement in step 4 at aalu_core: aalu_core.v:349.9-349.26 (_witness_.check_aalu_core_v_349_cover_6321)
+SBY  4:26:31 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:14  Writing trace to VCD file: engine_0/trace20.vcd
+SBY  4:26:31 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:14  Writing trace to Verilog testbench: engine_0/trace20_tb.v
+SBY  4:26:31 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:14  Writing trace to constraints file: engine_0/trace20.smtc
+SBY  4:26:31 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:14  Writing trace to Yosys witness file: engine_0/trace20.yw
+SBY  4:26:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:15  Checking cover reachability in step 4..
+SBY  4:26:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:15  Reached cover statement in step 4 at aalu_core: aalu_core.v:319.9-319.56 (_witness_.check_aalu_core_v_319_cover_3513)
+SBY  4:26:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:15  Writing trace to VCD file: engine_0/trace21.vcd
+SBY  4:26:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:15  Writing trace to Verilog testbench: engine_0/trace21_tb.v
+SBY  4:26:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:15  Writing trace to constraints file: engine_0/trace21.smtc
+SBY  4:26:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:15  Writing trace to Yosys witness file: engine_0/trace21.yw
+SBY  4:26:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:16  Checking cover reachability in step 4..
+SBY  4:26:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:16  Reached cover statement in step 4 at aalu_core: aalu_core.v:319.9-319.56 (_witness_.check_aalu_core_v_319_cover_3431)
+SBY  4:26:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:16  Writing trace to VCD file: engine_0/trace22.vcd
+SBY  4:26:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:16  Writing trace to Verilog testbench: engine_0/trace22_tb.v
+SBY  4:26:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:16  Writing trace to constraints file: engine_0/trace22.smtc
+SBY  4:26:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:16  Writing trace to Yosys witness file: engine_0/trace22.yw
+SBY  4:26:33 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:16  Checking cover reachability in step 4..
+SBY  4:26:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:17  Reached cover statement in step 4 at aalu_core: aalu_core.v:319.9-319.56 (_witness_.check_aalu_core_v_319_cover_3595)
+SBY  4:26:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:17  Writing trace to VCD file: engine_0/trace23.vcd
+SBY  4:26:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:17  Writing trace to Verilog testbench: engine_0/trace23_tb.v
+SBY  4:26:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:17  Writing trace to constraints file: engine_0/trace23.smtc
+SBY  4:26:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:17  Writing trace to Yosys witness file: engine_0/trace23.yw
+SBY  4:26:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:17  Checking cover reachability in step 4..
+SBY  4:26:34 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:17  Checking cover reachability in step 5..
+SBY  4:26:35 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:18  Checking cover reachability in step 6..
+SBY  4:26:35 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:19  Reached cover statement in step 6 at aalu_core: aalu_core.v:316.9-316.65 (_witness_.check_aalu_core_v_316_cover_3664)
+SBY  4:26:35 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:19  Writing trace to VCD file: engine_0/trace24.vcd
+SBY  4:26:36 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:19  Writing trace to Verilog testbench: engine_0/trace24_tb.v
+SBY  4:26:36 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:19  Writing trace to constraints file: engine_0/trace24.smtc
+SBY  4:26:36 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:19  Writing trace to Yosys witness file: engine_0/trace24.yw
+SBY  4:26:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:20  Checking cover reachability in step 6..
+SBY  4:26:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:20  Reached cover statement in step 6 at aalu_core: aalu_core.v:316.9-316.65 (_witness_.check_aalu_core_v_316_cover_3418)
+SBY  4:26:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:20  Writing trace to VCD file: engine_0/trace25.vcd
+SBY  4:26:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:20  Writing trace to Verilog testbench: engine_0/trace25_tb.v
+SBY  4:26:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:20  Writing trace to constraints file: engine_0/trace25.smtc
+SBY  4:26:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:20  Writing trace to Yosys witness file: engine_0/trace25.yw
+SBY  4:26:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:21  Checking cover reachability in step 6..
+SBY  4:26:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:21  Reached cover statement in step 6 at aalu_core: aalu_core.v:316.9-316.65 (_witness_.check_aalu_core_v_316_cover_3582)
+SBY  4:26:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:21  Writing trace to VCD file: engine_0/trace26.vcd
+SBY  4:26:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:22  Writing trace to Verilog testbench: engine_0/trace26_tb.v
+SBY  4:26:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:22  Writing trace to constraints file: engine_0/trace26.smtc
+SBY  4:26:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:22  Writing trace to Yosys witness file: engine_0/trace26.yw
+SBY  4:26:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:22  Checking cover reachability in step 6..
+SBY  4:26:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:22  Reached cover statement in step 6 at aalu_core: aalu_core.v:316.9-316.65 (_witness_.check_aalu_core_v_316_cover_3500)
+SBY  4:26:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:22  Writing trace to VCD file: engine_0/trace27.vcd
+SBY  4:26:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:23  Writing trace to Verilog testbench: engine_0/trace27_tb.v
+SBY  4:26:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:23  Writing trace to constraints file: engine_0/trace27.smtc
+SBY  4:26:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:23  Writing trace to Yosys witness file: engine_0/trace27.yw
+SBY  4:26:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: ##   0:00:24  Status: passed
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: finished (returncode=0)
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] engine_0: Status returned by engine: pass
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:30 (30)
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary: Elapsed process time unvailable on Windows
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary: engine_0 (smtbmc boolector) returned pass
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\engine_0\trace0.vcd
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary:   reached cover statement aalu_core._witness_.check_aalu_core_v_317_cover_3424 at aalu_core.v:317.9-317.65 step 2
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\engine_0\trace1.vcd
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary:   reached cover statement aalu_core._witness_.check_aalu_core_v_317_cover_3670 at aalu_core.v:317.9-317.65 step 2
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\engine_0\trace10.vcd
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary:   reached cover statement aalu_core._witness_.check_aalu_core_v_315_cover_3663 at aalu_core.v:315.9-315.28 step 2
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\engine_0\trace11.vcd
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary:   reached cover statement aalu_core._witness_.check_aalu_core_v_315_cover_3417 at aalu_core.v:315.9-315.28 step 2
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work\engine_0\trace12.vcd
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary:   reached cover statement aalu_core._witness_.check_aalu_core_v_315_cover_3581 at aalu_core.v:315.9-315.28 step 2
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary: and 23 further traces
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] summary: see C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work/PASS for a complete summary
+SBY  4:26:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\cover\20261218_042610_794223\work] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

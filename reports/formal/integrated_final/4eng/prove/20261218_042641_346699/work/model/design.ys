@@ -1,0 +1,10 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_final\4eng\prove\20261218_042641_346699\work/src/
+read_verilog -formal -sv aalu_clkdiv.v aalu_core.v aalu_edge.v aalu_engine.v aalu_fifo.v aalu_imem.v aalu_irq.v aalu_pinmux.v aalu_regfile.v aalu_toolkit.v
+chparam -set NUM_ENGINES 4 aalu_core
+prep -top aalu_core
+setundef -anyseq
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

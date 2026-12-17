@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-18T04:09:11" hostname="MSI" package="core" id="0" name="default" tests="50" errors="0" failures="0" time="0" skipped="12">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:274.5-274.31" time="0" type="ASSERT" location="aalu_core.v:274.5-274.31" id="_witness_.check_aalu_core_v_274_assert_1643">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:275.5-275.53" time="0" type="ASSERT" location="aalu_core.v:275.5-275.53" id="_witness_.check_aalu_core_v_275_assert_1646">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:277.9-277.45" time="0" type="ASSERT" location="aalu_core.v:277.9-277.45" id="_witness_.check_aalu_core_v_277_assert_1650">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:278.9-278.41" time="0" type="ASSERT" location="aalu_core.v:278.9-278.41" id="_witness_.check_aalu_core_v_278_assert_1652">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:281.9-281.124" time="0" type="ASSERT" location="aalu_core.v:281.9-281.124" id="_witness_.check_aalu_core_v_281_assert_1659">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:283.43-283.61" time="0" type="ASSERT" location="aalu_core.v:283.43-283.61" id="_witness_.check_aalu_core_v_283_assert_1665">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:284.14-284.32" time="0" type="ASSERT" location="aalu_core.v:284.14-284.32" id="_witness_.check_aalu_core_v_284_assert_1666">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:287.13-287.33" time="0" type="ASSERT" location="aalu_core.v:287.13-287.33" id="_witness_.check_aalu_core_v_287_assert_1668">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:288.13-288.33" time="0" type="ASSERT" location="aalu_core.v:288.13-288.33" id="_witness_.check_aalu_core_v_288_assert_1670">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:289.18-289.84" time="0" type="ASSERT" location="aalu_core.v:289.18-289.84" id="_witness_.check_aalu_core_v_289_assert_1672">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:290.9-290.65" time="0" type="COVER" location="aalu_core.v:290.9-290.65" id="_witness_.check_aalu_core_v_290_cover_1677">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:291.9-291.64" time="0" type="COVER" location="aalu_core.v:291.9-291.64" id="_witness_.check_aalu_core_v_291_cover_1683">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:299.9-299.31" time="0" type="ASSERT" location="aalu_core.v:299.9-299.31" id="_witness_.check_aalu_core_v_299_assert_1692">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:299.9-299.31" time="0" type="ASSERT" location="aalu_core.v:299.9-299.31" id="_witness_.check_aalu_core_v_299_assert_1774">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:300.9-300.67" time="0" type="ASSERT" location="aalu_core.v:300.9-300.67" id="_witness_.check_aalu_core_v_300_assert_1696">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:300.9-300.67" time="0" type="ASSERT" location="aalu_core.v:300.9-300.67" id="_witness_.check_aalu_core_v_300_assert_1778">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:301.9-301.67" time="0" type="ASSERT" location="aalu_core.v:301.9-301.67" id="_witness_.check_aalu_core_v_301_assert_1702">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:301.9-301.67" time="0" type="ASSERT" location="aalu_core.v:301.9-301.67" id="_witness_.check_aalu_core_v_301_assert_1784">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:302.9-302.63" time="0" type="ASSERT" location="aalu_core.v:302.9-302.63" id="_witness_.check_aalu_core_v_302_assert_1708">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:302.9-302.63" time="0" type="ASSERT" location="aalu_core.v:302.9-302.63" id="_witness_.check_aalu_core_v_302_assert_1790">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:303.9-303.83" time="0" type="ASSERT" location="aalu_core.v:303.9-303.83" id="_witness_.check_aalu_core_v_303_assert_1712">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:303.9-303.83" time="0" type="ASSERT" location="aalu_core.v:303.9-303.83" id="_witness_.check_aalu_core_v_303_assert_1794">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:304.9-304.80" time="0" type="ASSERT" location="aalu_core.v:304.9-304.80" id="_witness_.check_aalu_core_v_304_assert_1717">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:304.9-304.80" time="0" type="ASSERT" location="aalu_core.v:304.9-304.80" id="_witness_.check_aalu_core_v_304_assert_1799">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:305.9-305.79" time="0" type="ASSERT" location="aalu_core.v:305.9-305.79" id="_witness_.check_aalu_core_v_305_assert_1722">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:305.9-305.79" time="0" type="ASSERT" location="aalu_core.v:305.9-305.79" id="_witness_.check_aalu_core_v_305_assert_1804">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:306.27-306.69" time="0" type="ASSERT" location="aalu_core.v:306.27-306.69" id="_witness_.check_aalu_core_v_306_assert_1727">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:306.27-306.69" time="0" type="ASSERT" location="aalu_core.v:306.27-306.69" id="_witness_.check_aalu_core_v_306_assert_1809">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:307.31-307.76" time="0" type="ASSERT" location="aalu_core.v:307.31-307.76" id="_witness_.check_aalu_core_v_307_assert_1729">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:307.31-307.76" time="0" type="ASSERT" location="aalu_core.v:307.31-307.76" id="_witness_.check_aalu_core_v_307_assert_1811">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:309.13-309.32" time="0" type="ASSERT" location="aalu_core.v:309.13-309.32" id="_witness_.check_aalu_core_v_309_assert_1731">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:309.13-309.32" time="0" type="ASSERT" location="aalu_core.v:309.13-309.32" id="_witness_.check_aalu_core_v_309_assert_1813">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:310.13-310.55" time="0" type="ASSERT" location="aalu_core.v:310.13-310.55" id="_witness_.check_aalu_core_v_310_assert_1733">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:310.13-310.55" time="0" type="ASSERT" location="aalu_core.v:310.13-310.55" id="_witness_.check_aalu_core_v_310_assert_1815">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:312.50-312.68" time="0" type="ASSERT" location="aalu_core.v:312.50-312.68" id="_witness_.check_aalu_core_v_312_assert_1739">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:312.50-312.68" time="0" type="ASSERT" location="aalu_core.v:312.50-312.68" id="_witness_.check_aalu_core_v_312_assert_1821">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:313.50-313.85" time="0" type="ASSERT" location="aalu_core.v:313.50-313.85" id="_witness_.check_aalu_core_v_313_assert_1744">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:313.50-313.85" time="0" type="ASSERT" location="aalu_core.v:313.50-313.85" id="_witness_.check_aalu_core_v_313_assert_1826">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:314.44-314.66" time="0" type="ASSERT" location="aalu_core.v:314.44-314.66" id="_witness_.check_aalu_core_v_314_assert_1747">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_core at aalu_core.v:314.44-314.66" time="0" type="ASSERT" location="aalu_core.v:314.44-314.66" id="_witness_.check_aalu_core_v_314_assert_1829">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:315.9-315.28" time="0" type="COVER" location="aalu_core.v:315.9-315.28" id="_witness_.check_aalu_core_v_315_cover_1751">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:315.9-315.28" time="0" type="COVER" location="aalu_core.v:315.9-315.28" id="_witness_.check_aalu_core_v_315_cover_1833">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:316.9-316.65" time="0" type="COVER" location="aalu_core.v:316.9-316.65" id="_witness_.check_aalu_core_v_316_cover_1752">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:316.9-316.65" time="0" type="COVER" location="aalu_core.v:316.9-316.65" id="_witness_.check_aalu_core_v_316_cover_1834">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:317.9-317.65" time="0" type="COVER" location="aalu_core.v:317.9-317.65" id="_witness_.check_aalu_core_v_317_cover_1758">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:317.9-317.65" time="0" type="COVER" location="aalu_core.v:317.9-317.65" id="_witness_.check_aalu_core_v_317_cover_1840">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:318.9-318.32" time="0" type="COVER" location="aalu_core.v:318.9-318.32" id="_witness_.check_aalu_core_v_318_cover_1764">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:318.9-318.32" time="0" type="COVER" location="aalu_core.v:318.9-318.32" id="_witness_.check_aalu_core_v_318_cover_1846">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:319.9-319.56" time="0" type="COVER" location="aalu_core.v:319.9-319.56" id="_witness_.check_aalu_core_v_319_cover_1765">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_core at aalu_core.v:319.9-319.56" time="0" type="COVER" location="aalu_core.v:319.9-319.56" id="_witness_.check_aalu_core_v_319_cover_1847">
+<skipped />
+</testcase>
+<system-out>SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\staged\aalu_clkdiv.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work\src\aalu_clkdiv.v'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\staged\aalu_core.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work\src\aalu_core.v'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\staged\aalu_edge.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work\src\aalu_edge.v'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\staged\aalu_engine.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work\src\aalu_engine.v'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\staged\aalu_fifo.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work\src\aalu_fifo.v'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\staged\aalu_imem.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work\src\aalu_imem.v'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\staged\aalu_irq.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work\src\aalu_irq.v'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\staged\aalu_pinmux.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work\src\aalu_pinmux.v'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\staged\aalu_regfile.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work\src\aalu_regfile.v'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\staged\aalu_toolkit.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work\src\aalu_toolkit.v'.
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: smtbmc boolector
+SBY  4:08:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  4:08:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] base: finished (returncode=0)
+SBY  4:08:57 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  4:08:58 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] prep: finished (returncode=0)
+SBY  4:08:58 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  4:08:58 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] smt2: finished (returncode=0)
+SBY  4:08:58 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work&amp; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 12  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  4:08:58 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:00  Solver: boolector
+SBY  4:08:59 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY  4:08:59 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY  4:08:59 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY  4:08:59 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:00  Checking assertions in step 1..
+SBY  4:09:00 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:01  Checking assumptions in step 2..
+SBY  4:09:00 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:01  Checking assertions in step 2..
+SBY  4:09:00 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:01  Checking assumptions in step 3..
+SBY  4:09:00 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:01  Checking assertions in step 3..
+SBY  4:09:00 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:01  Checking assumptions in step 4..
+SBY  4:09:00 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:01  Checking assertions in step 4..
+SBY  4:09:01 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:02  Checking assumptions in step 5..
+SBY  4:09:01 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:02  Checking assertions in step 5..
+SBY  4:09:01 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:02  Checking assumptions in step 6..
+SBY  4:09:01 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:02  Checking assertions in step 6..
+SBY  4:09:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:03  Checking assumptions in step 7..
+SBY  4:09:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:03  Checking assertions in step 7..
+SBY  4:09:02 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:03  Checking assumptions in step 8..
+SBY  4:09:03 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:04  Checking assertions in step 8..
+SBY  4:09:03 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:04  Checking assumptions in step 9..
+SBY  4:09:03 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:04  Checking assertions in step 9..
+SBY  4:09:06 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:07  Checking assumptions in step 10..
+SBY  4:09:08 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:09  Checking assertions in step 10..
+SBY  4:09:08 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:09  Checking assumptions in step 11..
+SBY  4:09:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:11  Checking assertions in step 11..
+SBY  4:09:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: ##   0:00:12  Status: passed
+SBY  4:09:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: finished (returncode=0)
+SBY  4:09:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] engine_0: Status returned by engine: pass
+SBY  4:09:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:20 (20)
+SBY  4:09:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] summary: Elapsed process time unvailable on Windows
+SBY  4:09:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] summary: engine_0 (smtbmc boolector) returned pass
+SBY  4:09:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] summary: engine_0 did not produce any traces
+SBY  4:09:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\2eng\bmc\20261218_040849_354529\work] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

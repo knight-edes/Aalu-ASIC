@@ -1,0 +1,438 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_core'. Setting top module to aalu_core.
+
+2.1. Analyzing design hierarchy..
+Top module:  \aalu_core
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'00
+Used module:         \aalu_clkdiv
+Used module:         $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:         $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+Used module:         $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'01
+Used module:     $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000010
+Used module:     $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000010
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000010
+Used module:     $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000010
+
+2.2. Analyzing design hierarchy..
+Top module:  \aalu_core
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'00
+Used module:         \aalu_clkdiv
+Used module:         $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:         $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+Used module:         $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+Used module:     $paramod\aalu_engine\ENGINE_ID=2'01
+Used module:     $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000010
+Used module:     $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000010
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000010
+Used module:     $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000010
+Removed 0 unused modules.
+Module aalu_core directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       45 wires
+      204 wire bits
+       18 public wires
+       84 public wire bits
+       10 ports
+       42 port bits
+       40 cells
+        3   $add
+        3   $anyinit
+        4   $anyseq
+        1   $assume
+        5   $eq
+        2   $logic_and
+        3   $logic_not
+        1   $logic_or
+        1   $mem_v2
+       14   $mux
+        1   $not
+        1   $pmux
+        1   $sub
+
+=== $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+      155 wire bits
+       11 public wires
+       42 public wire bits
+        8 ports
+       24 port bits
+       29 cells
+        1   $add
+        4   $anyinit
+        1   $assume
+        3   $eq
+        5   $logic_and
+        2   $logic_not
+        2   $logic_or
+        9   $mux
+        1   $not
+        1   $xor
+
+=== $paramod\aalu_engine\ENGINE_ID=2'00 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1234 wires
+     8904 wire bits
+      379 public wires
+     2716 public wire bits
+       62 ports
+      346 port bits
+     1147 cells
+       19   $add
+       50   $and
+       14   $anyinit
+      223   $anyseq
+        1   $assume
+       30   $eq
+        3   $ge
+        4   $gt
+       28   $logic_and
+       24   $logic_not
+        6   $logic_or
+       21   $lt
+      465   $mux
+        6   $ne
+       20   $neg
+       21   $not
+       50   $or
+       55   $pmux
+        4   $reduce_bool
+       26   $reduce_or
+       47   $shift
+        8   $shiftx
+        5   $shl
+        6   $shr
+       10   $sub
+        1   $xor
+        5 submodules
+        2   $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+        1   $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+        1   $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+        1   aalu_clkdiv
+
+=== $paramod\aalu_engine\ENGINE_ID=2'01 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1235 wires
+     8906 wire bits
+      379 public wires
+     2716 public wire bits
+       62 ports
+      346 port bits
+     1148 cells
+       20   $add
+       50   $and
+       14   $anyinit
+      223   $anyseq
+        1   $assume
+       30   $eq
+        3   $ge
+        4   $gt
+       28   $logic_and
+       24   $logic_not
+        6   $logic_or
+       21   $lt
+      465   $mux
+        6   $ne
+       20   $neg
+       21   $not
+       50   $or
+       55   $pmux
+        4   $reduce_bool
+       26   $reduce_or
+       47   $shift
+        8   $shiftx
+        5   $shl
+        6   $shr
+       10   $sub
+        1   $xor
+        5 submodules
+        2   $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+        1   $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+        1   $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+        1   aalu_clkdiv
+
+=== $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000010 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       11 wires
+      128 wire bits
+        8 public wires
+       90 public wire bits
+        6 ports
+       68 port bits
+        6 cells
+        2   $anyseq
+        1   $mem_v2
+        3   $mux
+
+=== $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000010 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+      155 wire bits
+       10 public wires
+      106 public wire bits
+        7 ports
+       58 port bits
+       11 cells
+        1   $and
+        1   $anyinit
+        1   $assume
+        1   $mux
+        2   $not
+        5   $or
+
+=== $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000010 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       49 wires
+     1059 wire bits
+       27 public wires
+      482 public wire bits
+       11 ports
+      220 port bits
+       36 cells
+        4   $and
+        2   $anyinit
+        1   $assume
+        5   $mux
+        2   $not
+        8   $or
+        6   $shl
+        6   $shr
+        2   $sub
+
+=== $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000010 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      467 wires
+     2652 wire bits
+       74 public wires
+      749 public wire bits
+       71 ports
+      715 port bits
+      558 cells
+       77   $anyinit
+        1   $assume
+       43   $eq
+        5   $ge
+       14   $logic_and
+       10   $logic_not
+        5   $logic_or
+      374   $mux
+        1   $not
+       24   $pmux
+        4   $reduce_or
+
+=== $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       75 wires
+      320 wire bits
+       39 public wires
+      166 public wire bits
+       38 ports
+      161 port bits
+       55 cells
+        2   $add
+        2   $and
+        8   $anyinit
+        1   $assume
+        6   $eq
+        1   $logic_and
+        1   $logic_not
+       23   $mux
+        1   $ne
+        4   $not
+        1   $shiftx
+        1   $shl
+        1   $shr
+        1   $sub
+        2   $xor
+
+=== aalu_clkdiv ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       28 wires
+      237 wire bits
+       16 public wires
+      115 public wire bits
+        8 ports
+       30 port bits
+       22 cells
+        4   $add
+        3   $anyinit
+        1   $assume
+        1   $ge
+        1   $logic_and
+        1   $logic_not
+        1   $logic_or
+        8   $mux
+        1   $not
+        1   $sub
+
+=== aalu_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1611 wires
+     5006 wire bits
+      294 public wires
+     1528 public wire bits
+       12 ports
+      142 port bits
+     1733 cells
+       32   $add
+       33   $and
+       13   $anyinit
+      204   $assert
+        2   $assume
+      170   $eq
+      321   $ff
+        3   $ge
+        4   $le
+      268   $logic_and
+      113   $logic_not
+       36   $logic_or
+       68   $lt
+      168   $mux
+        2   $not
+        5   $or
+       34   $reduce_bool
+       33   $reduce_or
+      128   $shiftx
+       96   $sub
+        6 submodules
+        1   $paramod\aalu_engine\ENGINE_ID=2'00
+        1   $paramod\aalu_engine\ENGINE_ID=2'01
+        1   $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000010
+        1   $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000010
+        1   $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000010
+        1   $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000010
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     5011 aalu_core
+     1147 $paramod\aalu_engine\ENGINE_ID=2'00
+       40   $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+       29   $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+       55   $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+       22   aalu_clkdiv
+     1148 $paramod\aalu_engine\ENGINE_ID=2'01
+       40   $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo
+       29   $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000
+       55   $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000
+       22   aalu_clkdiv
+        6 $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000010
+       11 $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000010
+       36 $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000010
+      558 $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000010
+
+        +----------Count including submodules.
+        | 
+     5078 wires
+    29050 wire bits
+     1375 public wires
+     9369 public wire bits
+      379 ports
+     2493 port bits
+        - memories
+        - memory bits
+        - processes
+     5011 cells
+       97   $add
+      142   $and
+      163   $anyinit
+      464   $anyseq
+      204   $assert
+       17   $assume
+      311   $eq
+      321   $ff
+       16   $ge
+        8   $gt
+        4   $le
+      360   $logic_and
+      191   $logic_not
+       63   $logic_or
+      110   $lt
+        5   $mem_v2
+     1617   $mux
+       14   $ne
+       40   $neg
+       65   $not
+      118   $or
+      138   $pmux
+       42   $reduce_bool
+       89   $reduce_or
+       94   $shift
+      146   $shiftx
+       18   $shl
+       20   $shr
+      126   $sub
+        8   $xor
+        6 submodules
+        1   $paramod\aalu_engine\ENGINE_ID=2'00
+        1   $paramod\aalu_engine\ENGINE_ID=2'01
+        1   $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000010
+        1   $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000010
+        1   $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000010
+        1   $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000010
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000010.
+Creating SMT-LIBv2 representation of module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000010.
+Creating SMT-LIBv2 representation of module $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000010.
+Creating SMT-LIBv2 representation of module $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000010.
+Creating SMT-LIBv2 representation of module aalu_clkdiv.
+Creating SMT-LIBv2 representation of module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Creating SMT-LIBv2 representation of module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Creating SMT-LIBv2 representation of module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Creating SMT-LIBv2 representation of module $paramod\aalu_engine\ENGINE_ID=2'01.
+Creating SMT-LIBv2 representation of module $paramod\aalu_engine\ENGINE_ID=2'00.
+Creating SMT-LIBv2 representation of module aalu_core.
+
+End of script. Logfile hash: fe08f58004
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 11% 2x write_smt2 (0 sec), 11% 2x read_rtlil (0 sec), ...

@@ -1,0 +1,20 @@
+{
+  "engines": 4,
+  "seed": 42,
+  "cycles": 100000,
+  "sha256": {
+    "aalu_clkdiv.v": "545fec68edd130c36389818ae5becd8b16c9ea7616686845e4b2a87ff18ed10c",
+    "aalu_core.v": "6aa9bf9fa23881c60c60eec6c0b6ae353e3b11b05c926352a129e88405a9e669",
+    "aalu_edge.v": "3fe1c3823f9826492e6bc3d3da98c45c0d5faf53e90236b9032e3b9298b708c8",
+    "aalu_engine.v": "82fe22cfc5374ec8d490aefb5b7392e270742e7bb56a4319c2b1a3c238c27311",
+    "aalu_fifo.v": "99b42e1a98eb7a7ae0b4732840b0b84208706f0e1ba903325ff2c436a2b4dce5",
+    "aalu_imem.v": "52a35b0fd25542c3c179d9a0695b7944900679a5540f5c1701dac4a5d98e6253",
+    "aalu_irq.v": "851d08097046da238dbe1017c098ad0ce05d07eee739aed9591a01c5bc7642a8",
+    "aalu_pinmux.v": "ecd8567aad9cc35f66d430944aa28f02ef69e92fa4d24b124315f98c3f5f62b5",
+    "aalu_regfile.v": "0b7c13ab6c97f1b8fb294204ad51561f9a051cc2e834120659d727e6d02b4979",
+    "aalu_toolkit.v": "0eff77fda0442fe130aaed32cc4ff794a19efb56869ee8917e01f89149a9f1f4",
+    "test_core_stress.py": "33c9c6349d18c8a6428d13792cd35fbde08a1fe13430a7e3a167486e4726e82c",
+    "test_integrated_core.py": "088436e473cc5f7ba7e0a5e0fbc8e0df766cba00fc866b96ef7951db15a5662b",
+    "run_core_stress.py": "f3d212d1ed4c938c54ccdc2e056b4c6a408df92279eb52cd5ef1e0014c846d53"
+  }
+}

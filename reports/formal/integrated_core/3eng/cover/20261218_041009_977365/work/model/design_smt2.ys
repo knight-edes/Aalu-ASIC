@@ -1,0 +1,8 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\cover\20261218_041009_977365\work\model/
+read_rtlil design_prep.il
+hierarchy -smtcheck
+delete */t:$print
+formalff -assume
+dffunmap
+stat
+write_smt2 -wires design_smt2.smt2

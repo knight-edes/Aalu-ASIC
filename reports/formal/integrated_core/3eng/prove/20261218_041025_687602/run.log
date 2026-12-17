@@ -1,0 +1,165 @@
+SBY  4:10:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work'.
+SBY  4:10:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\staged\aalu_clkdiv.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\src\aalu_clkdiv.v'.
+SBY  4:10:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\staged\aalu_core.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\src\aalu_core.v'.
+SBY  4:10:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\staged\aalu_edge.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\src\aalu_edge.v'.
+SBY  4:10:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\staged\aalu_engine.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\src\aalu_engine.v'.
+SBY  4:10:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\staged\aalu_fifo.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\src\aalu_fifo.v'.
+SBY  4:10:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\staged\aalu_imem.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\src\aalu_imem.v'.
+SBY  4:10:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\staged\aalu_irq.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\src\aalu_irq.v'.
+SBY  4:10:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\staged\aalu_pinmux.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\src\aalu_pinmux.v'.
+SBY  4:10:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\staged\aalu_regfile.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\src\aalu_regfile.v'.
+SBY  4:10:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\staged\aalu_toolkit.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\src\aalu_toolkit.v'.
+SBY  4:10:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: abc pdr
+SBY  4:10:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] base: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY  4:10:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] base: finished (returncode=0)
+SBY  4:10:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] prep: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work/model& yosys -ql design_prep.log design_prep.ys"
+SBY  4:10:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] prep: finished (returncode=0)
+SBY  4:10:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work\model& yosys -ql design_aiger.log design_aiger.ys"
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\clk like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\rst like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wr_en like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_rd_en like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_addr [0] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_addr [1] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_addr [2] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_addr [3] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_addr [4] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_addr [5] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_addr [6] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_addr [7] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [0] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [1] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [2] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [3] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [4] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [5] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [6] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [7] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [8] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [9] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [10] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [11] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [12] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [13] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [14] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\host_wdata [15] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [0] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [1] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [2] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [3] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [4] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [5] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [6] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [7] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [8] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [9] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [10] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [11] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [12] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [13] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [14] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [15] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [16] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [17] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [18] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [19] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [20] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [21] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [22] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [23] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [24] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [25] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [26] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [27] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [28] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [29] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [30] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating undriven bit aalu_core.\gpio_in [31] like $anyseq.
+SBY  4:10:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: Warning: Treating a total of 60 undriven bits in aalu_core like $anyseq.
+SBY  4:10:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] aig: finished (returncode=0)
+SBY  4:10:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work& yosys-abc -c "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw""
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: ======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Cannot open file "abc.rc".
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Cannot open file "..\abc.rc".
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Cannot open file "..\..\abc.rc".
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Warning: The last 23 outputs are interpreted as constraints.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 1139. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 0 in frame 0 (trivial).
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 2 in frame 0 (trivial).
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 3 in frame 0 (trivial).
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: 1 : 0 25                                                                1    28      0.17 sec  T/O =  0  PRV =  3
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 1 in frame 1.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 5 in frame 1.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 6 in frame 1.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: 2 : 0 46 95 ~3                                                           5   125      0.47 sec  T/O =  0  PRV =  6
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 4 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 7 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 8 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 13 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 14 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 15 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 16 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 17 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 18 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 19 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 20 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 21 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 22 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 23 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 24 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 25 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 26 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 27 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 28 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 29 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 30 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 31 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 32 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 33 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 34 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 35 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 36 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 37 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 38 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 39 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 43 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 44 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 45 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 46 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 47 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 48 in frame 2.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: 3 : 0 41 21 21 ~72                                                       2   130      0.63 sec  T/O =  0  PRV = 42
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 40 in frame 3.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 41 in frame 3.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 42 in frame 3.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: 4 : 0 41 17 11 27 ~81                                                    3   130      0.78 sec  T/O =  0  PRV = 45
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 9 in frame 4.
+SBY  4:10:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: 5 : 0 41 17 5 9 22 ~102                                                  3   130      0.90 sec  T/O =  0  PRV = 46
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 10 in frame 5.
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 11 in frame 5.
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 12 in frame 5.
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 49 in frame 5.
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 50 in frame 5.
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Proved output 51 in frame 5.
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: 6 : 0 41 17 5 0 0 5 ~124                                                 0   130      0.95 sec  T/O =  0  PRV = 52
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Block =   88  Oblig =   312  Clause =   206  Call =  1496 (sat=61.4%)  Cex =   0  Start =   1
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: SAT solving =     0.56 sec ( 58.81 %)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: unsat     =     0.03 sec (  2.71 %)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: sat       =     0.54 sec ( 56.10 %)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Generalize  =     0.42 sec ( 44.11 %)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Push clause =     0.20 sec ( 21.06 %)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Ternary sim =     0.02 sec (  1.77 %)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Containment =     0.00 sec (  0.00 %)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: CNF compute =     0.11 sec ( 11.37 %)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: TOTAL       =     0.96 sec (100.00 %)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Property proved.  Time =     0.99 sec
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Counter-example is not available.
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: finished (returncode=0)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] engine_0: Status returned by engine: PASS
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:15 (15)
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] summary: Elapsed process time unvailable on Windows
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] summary: engine_0 (abc pdr) returned PASS
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] summary: engine_0 did not produce any traces
+SBY  4:10:41 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\integrated_core\3eng\prove\20261218_041025_687602\work] DONE (PASS, rc=0)

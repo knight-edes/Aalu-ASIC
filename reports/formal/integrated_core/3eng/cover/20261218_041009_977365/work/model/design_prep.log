@@ -1,0 +1,192 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Found 0 SCCs in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Found 0 SCCs in module $paramod\aalu_engine\ENGINE_ID=2'00.
+Found 0 SCCs in module $paramod\aalu_engine\ENGINE_ID=2'01.
+Found 0 SCCs in module $paramod\aalu_engine\ENGINE_ID=2'10.
+Found 0 SCCs in module $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000011.
+Found 0 SCCs in module $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000011.
+Found 0 SCCs in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+Found 0 SCCs in module $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000011.
+Found 0 SCCs in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Found 0 SCCs in module aalu_clkdiv.
+Found 0 SCCs in module aalu_core.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing ASYNC2SYNC pass.
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'00..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'01..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'10..
+Finding unused cells or wires in module $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module \aalu_core..
+Removed 195 unused cells and 195 unused wires.
+<suppressed ~196 debug messages>
+
+7. Executing FORMALFF pass.
+Setting unused undefined initial value of aalu_core.$procdff$43453 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_core.$procdff$43455 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_core.$procdff$43457 ($dff) from 1'x to 1'0
+Setting unused undefined initial value of aalu_core.$procdff$43459 ($dff) from 1'x to 1'0
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'00..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'01..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'10..
+Finding unused cells or wires in module $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module \aalu_core..
+Removed 274 unused cells and 274 unused wires.
+<suppressed ~287 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo...
+Checking module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000...
+Checking module $paramod\aalu_engine\ENGINE_ID=2'00...
+Checking module $paramod\aalu_engine\ENGINE_ID=2'01...
+Checking module $paramod\aalu_engine\ENGINE_ID=2'10...
+Checking module $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000011...
+Checking module $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000011...
+Checking module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011...
+Checking module $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000011...
+Checking module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000...
+Checking module aalu_clkdiv...
+Checking module aalu_core...
+Found and reported 0 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo.
+Optimizing module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module $paramod\aalu_engine\ENGINE_ID=2'00.
+<suppressed ~40 debug messages>
+Optimizing module $paramod\aalu_engine\ENGINE_ID=2'01.
+<suppressed ~39 debug messages>
+Optimizing module $paramod\aalu_engine\ENGINE_ID=2'10.
+<suppressed ~39 debug messages>
+Optimizing module $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000011.
+Optimizing module $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000011.
+Optimizing module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+Optimizing module $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000011.
+Optimizing module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000.
+Optimizing module aalu_clkdiv.
+Optimizing module aalu_core.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Computing hashes of 38 cells of `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding duplicate cells in `$paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo'.
+Finding identical cells in module `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 27 cells of `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding identical cells in module `$paramod\aalu_engine\ENGINE_ID=2'00'.
+Computing hashes of 1167 cells of `$paramod\aalu_engine\ENGINE_ID=2'00'.
+Finding duplicate cells in `$paramod\aalu_engine\ENGINE_ID=2'00'.
+Finding identical cells in module `$paramod\aalu_engine\ENGINE_ID=2'01'.
+Computing hashes of 1167 cells of `$paramod\aalu_engine\ENGINE_ID=2'01'.
+Finding duplicate cells in `$paramod\aalu_engine\ENGINE_ID=2'01'.
+Finding identical cells in module `$paramod\aalu_engine\ENGINE_ID=2'10'.
+Computing hashes of 1167 cells of `$paramod\aalu_engine\ENGINE_ID=2'10'.
+Finding duplicate cells in `$paramod\aalu_engine\ENGINE_ID=2'10'.
+Finding identical cells in module `$paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Computing hashes of 6 cells of `$paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding duplicate cells in `$paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding identical cells in module `$paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Computing hashes of 11 cells of `$paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding duplicate cells in `$paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding identical cells in module `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Computing hashes of 51 cells of `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding duplicate cells in `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding identical cells in module `$paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Computing hashes of 1088 cells of `$paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding duplicate cells in `$paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding identical cells in module `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Computing hashes of 53 cells of `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding duplicate cells in `$paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000'.
+Finding identical cells in module `\aalu_clkdiv'.
+Computing hashes of 20 cells of `\aalu_clkdiv'.
+Finding duplicate cells in `\aalu_clkdiv'.
+Finding identical cells in module `\aalu_core'.
+Computing hashes of 122 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+Computing hashes of 106 cells of `\aalu_core'.
+Finding duplicate cells in `\aalu_core'.
+<suppressed ~48 debug messages>
+Removed a total of 16 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'00..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'01..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'10..
+Finding unused cells or wires in module $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module \aalu_core..
+Removed 39 unused cells and 158 unused wires.
+<suppressed ~92 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0535dab35fc28019e7501db1fa4eb25d6ee4996e\aalu_fifo..
+Finding unused cells or wires in module $paramod\aalu_edge\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'00..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'01..
+Finding unused cells or wires in module $paramod\aalu_engine\ENGINE_ID=2'10..
+Finding unused cells or wires in module $paramod\aalu_imem\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_irq\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_regfile\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module $paramod\aalu_toolkit\DATA_WIDTH=s32'00000000000000000000000000010000..
+Finding unused cells or wires in module \aalu_clkdiv..
+Finding unused cells or wires in module \aalu_core..
+Removed 0 unused cells and 831 unused wires.
+<suppressed ~7 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+End of script. Logfile hash: 788ae14a81
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 5% 4x opt_clean (0 sec), 5% 3x chformal (0 sec), ...
