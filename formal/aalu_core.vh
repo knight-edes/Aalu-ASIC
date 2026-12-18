@@ -65,3 +65,38 @@ generate for (f_e=0; f_e<NUM_ENGINES; f_e=f_e+1) begin : f_engine
         cover($past(fifo_flush[f_e] && tx!=0) && tx==0);
     end
 end endgenerate
+// Independent per-pin priority reference; lowest engine index wins.
+genvar fp, fe2;
+generate for (fp=0; fp<32; fp=fp+1) begin : f_pin
+    wire [NUM_ENGINES-1:0] drives, values;
+    for (fe2=0; fe2<NUM_ENGINES; fe2=fe2+1) begin : f_driver
+        wire [4:0] local_index = fp - win_base[5*fe2 +: 5];
+        assign drives[fe2] = local_index<8 && engine_oe[8*fe2+local_index[2:0]];
+        assign values[fe2] = engine_out[8*fe2+local_index[2:0]];
+        wire lower;
+        if (fe2==0) assign lower=0;
+        else assign lower=|drives[fe2-1:0];
+        always @(posedge clk) if (f_valid && !rst && drives[fe2] && !lower)
+            assert(gpio_out[fp]==values[fe2]);
+    end
+    always @(posedge clk) if (f_valid) begin
+        assert(gpio_oe[fp]==(!rst && |drives));
+        assert(contention[fp]==(!rst && ((drives & (drives-1'b1))!=0)));
+        if (rst || !(|drives)) assert(!gpio_out[fp]);
+    end
+end endgenerate
+always @(posedge clk) if (f_valid) begin
+    cover(!rst && |(f_set & f_clr));
+    if (NUM_ENGINES>1) cover(!rst && |contention);
+end
+genvar fc;
+generate for (fc=0; fc<NUM_ENGINES; fc=fc+1) begin : f_extra
+    always @(posedge clk) if (f_valid) begin
+        cover(rx_pop[fc]);
+        if (!$past(rst) && !$past(f_wr && host_addr>=32*(fc+1) && host_addr<32*(fc+2))) begin
+            assert(clkdiv_int[16*fc+:16]==$past(clkdiv_int[16*fc+:16]));
+            assert(win_base[5*fc+:5]==$past(win_base[5*fc+:5]));
+            assert(progbase[6*fc+:6]==$past(progbase[6*fc+:6]));
+        end
+    end
+end endgenerate

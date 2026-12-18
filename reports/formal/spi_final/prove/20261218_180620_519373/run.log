@@ -1,0 +1,102 @@
+SBY 18:06:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work'.
+SBY 18:06:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\staged\aalu_spi.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work\src\aalu_spi.v'.
+SBY 18:06:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: abc pdr
+SBY 18:06:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] base: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] base: finished (returncode=0)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] prep: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work/model& yosys -ql design_prep.log design_prep.ys"
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] prep: finished (returncode=0)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] aig: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work\model& yosys -ql design_aiger.log design_aiger.ys"
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] aig: finished (returncode=0)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work& yosys-abc -c "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw""
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: ======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Cannot open file "abc.rc".
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Cannot open file "..\abc.rc".
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Cannot open file "..\..\abc.rc".
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 479. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 1 : 0 17                                                                1    17      0.00 sec  T/O =  0  PRV =  0
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 2 : 0 20 246                                                            3   265      0.05 sec  T/O =  0  PRV =  0
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 2 in frame 2.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 3 in frame 2.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 4 in frame 2.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 5 in frame 2.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 6 in frame 2.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 14 in frame 2.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 18 in frame 2.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 3 : 0 19 7 20 ~228                                                       2   268      0.07 sec  T/O =  0  PRV =  7
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 4 : 0 19 3 7 61 ~221                                                     2   268      0.09 sec  T/O =  0  PRV =  7
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 4 : 0 19 3 7 111 ~221                                                    2   268      0.10 sec  T/O =  0  PRV =  7
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 4 : 0 19 3 7 158 ~221                                                    2   268      0.11 sec  T/O =  0  PRV =  7
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 8 in frame 4.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 5 : 0 19 2 1 2 18 ~362                                                   2   268      0.12 sec  T/O =  0  PRV =  8
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 6 : 0 19 2 1 1 4 15 ~337                                                 2   268      0.12 sec  T/O =  0  PRV =  8
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 7 : 0 19 2 1 1 4 11 15 ~338                                              4   268      0.13 sec  T/O =  0  PRV =  8
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 15 in frame 7.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 8 : 0 19 1 1 1 1 1 1 17 ~341                                             0   268      0.14 sec  T/O =  0  PRV =  9
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 9 : 0 19 1 1 1 1 1 1 3 14 ~341                                           0   268      0.14 sec  T/O =  0  PRV =  9
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 10 : 0 19 1 2 2 2 3 2 4 9 12 ~341                                        15   268      0.15 sec  T/O =  0  PRV =  9
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 11 : 0 19 1 1 1 1 1 1 1 2 1 16 ~341                                       0   268      0.15 sec  T/O =  0  PRV =  9
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 12 : 0 19 1 1 1 1 1 1 1 2 1 2 14 ~341                                     0   268      0.15 sec  T/O =  0  PRV =  9
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 13 : 0 19 1 1 1 1 1 1 1 2 1 3 9 12 ~341                                   5   268      0.15 sec  T/O =  0  PRV =  9
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 13 in frame 13.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 14 : 0 19 1 1 1 1 1 1 1 2 1 1 1 1 16 ~342                                 0   268      0.16 sec  T/O =  0  PRV = 10
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 15 : 0 19 1 1 1 1 1 1 1 2 1 1 1 1 2 14 ~342                               0   268      0.16 sec  T/O =  0  PRV = 10
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 16 : 0 19 1 1 1 1 1 2 3 4 2 2 3 3 5 10 11 ~342                           24   269      0.17 sec  T/O =  0  PRV = 10
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 17 : 0 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 18 ~342                           0   269      0.17 sec  T/O =  0  PRV = 10
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 18 : 0 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 17 ~342                         0   269      0.17 sec  T/O =  0  PRV = 10
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 19 : 0 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 15 ~342                       0   269      0.17 sec  T/O =  0  PRV = 10
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 20 : 0 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 9 22 ~342                     2   271      0.17 sec  T/O =  0  PRV = 10
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 16 in frame 20.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 21 : 0 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 11 52 ~356                  4   272      0.20 sec  T/O =  0  PRV = 11
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 0 in frame 21.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 7 in frame 21.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 9 in frame 21.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 11 in frame 21.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 22 : 0 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 4 8 ~400                  2   272      0.20 sec  T/O =  0  PRV = 15
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 23 : 0 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 4 6 9 ~383                5   272      0.21 sec  T/O =  0  PRV = 15
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 10 in frame 23.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 12 in frame 23.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 17 in frame 23.
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 24 : 0 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 3 2 1 3 ~389              0   272      0.23 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 25 : 0 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 2 0 ~389            0   272      0.23 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 26 : 0 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 3 2 3 ~389          8   272      0.23 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 27 : ... 19 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 2 ~389      0   272      0.23 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 28 : ... 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 2 0 ~389       0   272      0.23 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 29 : ... 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 1 2 1 3 3 3 ~389      13   272      0.23 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 30 : ... 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 1 1 1 3 ~389       0   272      0.24 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 31 : ... 1 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 1 1 1 1 2 ~389       0   272      0.24 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 32 : ... 1 1 1 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 1 1 1 1 2 0 ~389       0   272      0.25 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 33 : ... 1 1 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 1 1 1 1 4 2 3 ~389       5   272      0.26 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 34 : ... 1 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 1 1 1 1 1 1 1 3 ~389       0   272      0.26 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 35 : ... 1 1 1 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 1 1 1 1 1 1 1 1 2 ~389       0   272      0.26 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 36 : ... 1 1 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 1 1 1 1 1 1 1 1 2 0 ~389       0   272      0.27 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 37 : ... 1 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 1 1 1 1 1 1 1 1 3 2 3 ~389       4   272      0.27 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 38 : ... 2 1 1 1 1 1 2 8 4 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 ~389       0   272      0.27 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 39 : ... 1 1 1 1 1 2 8 4 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 0 ~389       0   272      0.27 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 40 : ... 1 1 1 1 2 8 5 2 2 1 1 1 1 2 1 1 3 2 2 1 2 2 1 1 4 2 3 ~389      29   272      0.28 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 41 : ... 1 1 1 2 8 5 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 3 ~389       0   272      0.29 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 42 : ... 1 1 2 8 5 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 ~389       0   272      0.29 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 43 : ... 1 2 8 6 2 2 1 1 1 1 1 1 2 1 1 1 1 2 4 5 2 1 1 1 2 2 2 ~389      32   272      0.29 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: 44 : ... 2 8 6 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 3 ~391       0   272      0.30 sec  T/O =  0  PRV = 18
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Proved output 1 in frame 2103641344 (converged).
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Block =   86  Oblig =  1357  Clause =   622  Call =  8442 (sat=74.3%)  Cex =   0  Start =  15
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: SAT solving =     0.12 sec ( 39.30 %)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: unsat     =     0.01 sec (  4.47 %)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: sat       =     0.11 sec ( 34.82 %)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Generalize  =     0.10 sec ( 30.67 %)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Push clause =     0.04 sec ( 11.50 %)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Ternary sim =     0.01 sec (  4.15 %)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Containment =     0.00 sec (  0.32 %)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: CNF compute =     0.02 sec (  6.39 %)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: TOTAL       =     0.31 sec (100.00 %)
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Property proved.  Time =     0.32 sec
+SBY 18:06:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Counter-example is not available.
+SBY 18:06:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: finished (returncode=0)
+SBY 18:06:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] engine_0: Status returned by engine: PASS
+SBY 18:06:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY 18:06:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] summary: Elapsed process time unvailable on Windows
+SBY 18:06:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] summary: engine_0 (abc pdr) returned PASS
+SBY 18:06:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] summary: engine_0 did not produce any traces
+SBY 18:06:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\prove\20261218_180620_519373\work] DONE (PASS, rc=0)

@@ -1,0 +1,8 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\cover\20261218_181915_837155\work/src/
+read_verilog -formal -sv aalu_spi.v
+prep -top aalu_spi
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

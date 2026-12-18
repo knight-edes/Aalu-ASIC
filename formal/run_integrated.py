@@ -14,7 +14,7 @@ def main():
     for tool in ('sby','yosys'):
         if not shutil.which(tool): p.error(tool+' not on PATH')
     root=Path(__file__).resolve().parent.parent
-    out=root/'reports'/'formal'/'integrated_core'/f'{a.engines}eng'/a.mode/datetime.now().strftime('%Y%m%d_%H%M%S_%f')
+    out=root/'reports'/'formal'/'integrated_final'/f'{a.engines}eng'/a.mode/datetime.now().strftime('%Y%m%d_%H%M%S_%f')
     stage=out/'staged'; stage.mkdir(parents=True)
     props=root/'formal'/'aalu_core.vh'
     sources=sorted((root/'src').glob('aalu_*.v'))

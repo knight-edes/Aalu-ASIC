@@ -1,0 +1,381 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: aalu_spi.v
+Parsing formal SystemVerilog input from `aalu_spi.v' to AST representation.
+Generating RTLIL representation for module `\aalu_spi'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \aalu_spi
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \aalu_spi
+Removed 0 unused modules.
+Module aalu_spi directly or indirectly contains formal properties -> setting "keep" attribute.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $aalu_spi.v:85$proc$57 in module aalu_spi.
+Marked 4 switch rules as full_case in process $aalu_spi.v:41$proc$28 in module aalu_spi.
+Marked 1 switch rules as full_case in process $aalu_spi.v:37$proc$27 in module aalu_spi.
+Marked 1 switch rules as full_case in process $aalu_spi.v:27$proc$26 in module aalu_spi.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 10 redundant assignments.
+Promoted 13 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\aalu_spi.$aalu_spi.v:83$proc$157'.
+  Set init value: \f_valid = 1'0
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~28 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\aalu_spi.$aalu_spi.v:83$proc$157'.
+Creating decoders for process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+     1/20: $aalu_spi.v:108$cover$142_EN
+     2/20: $aalu_spi.v:107$cover$137_EN
+     3/20: $aalu_spi.v:106$cover$132_EN
+     4/20: $aalu_spi.v:105$cover$127_EN
+     5/20: $aalu_spi.v:104$cover$126_EN
+     6/20: $aalu_spi.v:104$cover$125_EN
+     7/20: $aalu_spi.v:103$assert$123_EN
+     8/20: $aalu_spi.v:101$assert$117_EN
+     9/20: $aalu_spi.v:98$assert$112_EN
+    10/20: $aalu_spi.v:96$assert$108_EN
+    11/20: $aalu_spi.v:95$assert$102_EN
+    12/20: $aalu_spi.v:95$assert$100_EN
+    13/20: $aalu_spi.v:94$assert$98_EN
+    14/20: $aalu_spi.v:93$assert$93_EN
+    15/20: $aalu_spi.v:92$assert$82_EN
+    16/20: $aalu_spi.v:91$assert$76_EN
+    17/20: $aalu_spi.v:90$assert$74_EN
+    18/20: $aalu_spi.v:89$assert$71_EN
+    19/20: $aalu_spi.v:87$assume$70_EN
+    20/20: $0\f_seen[0:0]
+Creating decoders for process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+     1/11: $0\pending_write[0:0]
+     2/11: $0\pending_read[0:0]
+     3/11: $0\miso[0:0]
+     4/11: $0\status[7:0]
+     5/11: $0\response[15:0]
+     6/11: $0\rx_shift[15:0]
+     7/11: $0\command[7:0]
+     8/11: $0\count[5:0]
+     9/11: $0\armed[0:0]
+    10/11: $0\host_wdata[15:0]
+    11/11: $0\host_addr[7:0]
+Creating decoders for process `\aalu_spi.$aalu_spi.v:37$proc$27'.
+     1/1: $0\startup[2:0]
+Creating decoders for process `\aalu_spi.$aalu_spi.v:27$proc$26'.
+     1/7: $0\ck_prev[0:0]
+     2/7: $0\mo2[0:0]
+     3/7: $0\mo1[0:0]
+     4/7: $0\ck2[0:0]
+     5/7: $0\ck1[0:0]
+     6/7: $0\cs2[0:0]
+     7/7: $0\cs1[0:0]
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\aalu_spi.\f_valid' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$369' with positive edge clock.
+Creating register for signal `\aalu_spi.\f_seen' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$370' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:95$1$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$371' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:96$2$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$372' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:96$3$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$373' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:97$4$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$374' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:97$5$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$375' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:98$6$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$376' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:98$7$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$377' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:100$8$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$378' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:100$9$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$379' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:101$10$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$380' with positive edge clock.
+Creating register for signal `\aalu_spi.$past$aalu_spi.v:101$11$0' using process `\aalu_spi.$aalu_spi.v:85$proc$57'.
+  created $dff cell `$procdff$381' with positive edge clock.
+Creating register for signal `\aalu_spi.\host_addr' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$382' with positive edge clock.
+Creating register for signal `\aalu_spi.\host_wdata' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$383' with positive edge clock.
+Creating register for signal `\aalu_spi.\armed' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$384' with positive edge clock.
+Creating register for signal `\aalu_spi.\count' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$385' with positive edge clock.
+Creating register for signal `\aalu_spi.\command' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$386' with positive edge clock.
+Creating register for signal `\aalu_spi.\rx_shift' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$387' with positive edge clock.
+Creating register for signal `\aalu_spi.\response' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$388' with positive edge clock.
+Creating register for signal `\aalu_spi.\status' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$389' with positive edge clock.
+Creating register for signal `\aalu_spi.\pending_read' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$390' with positive edge clock.
+Creating register for signal `\aalu_spi.\pending_write' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$391' with positive edge clock.
+Creating register for signal `\aalu_spi.\miso' using process `\aalu_spi.$aalu_spi.v:41$proc$28'.
+  created $dff cell `$procdff$392' with positive edge clock.
+Creating register for signal `\aalu_spi.\startup' using process `\aalu_spi.$aalu_spi.v:37$proc$27'.
+  created $dff cell `$procdff$393' with positive edge clock.
+Creating register for signal `\aalu_spi.\cs1' using process `\aalu_spi.$aalu_spi.v:27$proc$26'.
+  created $dff cell `$procdff$394' with positive edge clock.
+Creating register for signal `\aalu_spi.\cs2' using process `\aalu_spi.$aalu_spi.v:27$proc$26'.
+  created $dff cell `$procdff$395' with positive edge clock.
+Creating register for signal `\aalu_spi.\ck1' using process `\aalu_spi.$aalu_spi.v:27$proc$26'.
+  created $dff cell `$procdff$396' with positive edge clock.
+Creating register for signal `\aalu_spi.\ck2' using process `\aalu_spi.$aalu_spi.v:27$proc$26'.
+  created $dff cell `$procdff$397' with positive edge clock.
+Creating register for signal `\aalu_spi.\mo1' using process `\aalu_spi.$aalu_spi.v:27$proc$26'.
+  created $dff cell `$procdff$398' with positive edge clock.
+Creating register for signal `\aalu_spi.\mo2' using process `\aalu_spi.$aalu_spi.v:27$proc$26'.
+  created $dff cell `$procdff$399' with positive edge clock.
+Creating register for signal `\aalu_spi.\ck_prev' using process `\aalu_spi.$aalu_spi.v:27$proc$26'.
+  created $dff cell `$procdff$400' with positive edge clock.
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `aalu_spi.$aalu_spi.v:83$proc$157'.
+Found and cleaned up 13 empty switches in `\aalu_spi.$aalu_spi.v:85$proc$57'.
+Removing empty process `aalu_spi.$aalu_spi.v:85$proc$57'.
+Found and cleaned up 13 empty switches in `\aalu_spi.$aalu_spi.v:41$proc$28'.
+Removing empty process `aalu_spi.$aalu_spi.v:41$proc$28'.
+Found and cleaned up 1 empty switch in `\aalu_spi.$aalu_spi.v:37$proc$27'.
+Removing empty process `aalu_spi.$aalu_spi.v:37$proc$27'.
+Found and cleaned up 1 empty switch in `\aalu_spi.$aalu_spi.v:27$proc$26'.
+Removing empty process `aalu_spi.$aalu_spi.v:27$proc$26'.
+Cleaned up 28 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_spi.
+<suppressed ~4 debug messages>
+
+2.3. Executing FUTURE pass.
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_spi.
+
+2.5. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_spi...
+Found and reported 0 problems.
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_spi..
+Removed 3 unused cells and 141 unused wires.
+<suppressed ~4 debug messages>
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_spi.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_spi'.
+Computing hashes of 251 cells of `\aalu_spi'.
+Finding duplicate cells in `\aalu_spi'.
+Computing hashes of 232 cells of `\aalu_spi'.
+Finding duplicate cells in `\aalu_spi'.
+Computing hashes of 227 cells of `\aalu_spi'.
+Finding duplicate cells in `\aalu_spi'.
+<suppressed ~72 debug messages>
+Removed a total of 24 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_spi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~143 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_spi.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_spi'.
+Computing hashes of 227 cells of `\aalu_spi'.
+Finding duplicate cells in `\aalu_spi'.
+Computing hashes of 219 cells of `\aalu_spi'.
+Finding duplicate cells in `\aalu_spi'.
+Computing hashes of 218 cells of `\aalu_spi'.
+Finding duplicate cells in `\aalu_spi'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_spi..
+Removed 0 unused cells and 33 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_spi.
+
+2.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \aalu_spi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~126 debug messages>
+
+2.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \aalu_spi.
+Performed a total of 0 changes.
+
+2.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_spi'.
+Computing hashes of 218 cells of `\aalu_spi'.
+Finding duplicate cells in `\aalu_spi'.
+Removed a total of 0 cells.
+
+2.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_spi..
+
+2.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_spi.
+
+2.7.14. Finished fast OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 7 bits (of 8) from mux cell aalu_spi.$aalu_spi.v:53$ternary$34 ($mux).
+Removed top 6 bits (of 8) from mux cell aalu_spi.$aalu_spi.v:53$ternary$35 ($mux).
+Removed top 6 bits (of 8) from port B of cell aalu_spi.$aalu_spi.v:62$gt$42 ($gt).
+Removed top 27 bits (of 32) from port B of cell aalu_spi.$aalu_spi.v:75$ge$45 ($ge).
+Removed top 26 bits (of 32) from port B of cell aalu_spi.$aalu_spi.v:75$lt$46 ($lt).
+Removed top 27 bits (of 32) from port A of cell aalu_spi.$aalu_spi.v:76$sub$50 ($sub).
+Removed top 25 bits (of 32) from port Y of cell aalu_spi.$aalu_spi.v:76$sub$50 ($sub).
+Removed top 25 bits (of 32) from port B of cell aalu_spi.$aalu_spi.v:76$shiftx$51 ($shiftx).
+Removed top 26 bits (of 32) from port B of cell aalu_spi.$aalu_spi.v:77$ge$52 ($ge).
+Removed top 26 bits (of 32) from port B of cell aalu_spi.$aalu_spi.v:77$lt$53 ($lt).
+Removed top 26 bits (of 32) from port A of cell aalu_spi.$aalu_spi.v:77$sub$55 ($sub).
+Removed top 25 bits (of 32) from port Y of cell aalu_spi.$aalu_spi.v:77$sub$55 ($sub).
+Removed top 25 bits (of 32) from port B of cell aalu_spi.$aalu_spi.v:77$shiftx$56 ($shiftx).
+Removed top 26 bits (of 32) from port B of cell aalu_spi.$aalu_spi.v:90$le$75 ($le).
+Removed top 1 bits (of 6) from port B of cell aalu_spi.$aalu_spi.v:91$eq$78 ($eq).
+Removed top 7 bits (of 8) from mux cell aalu_spi.$aalu_spi.v:101$ternary$119 ($mux).
+Removed top 6 bits (of 8) from mux cell aalu_spi.$aalu_spi.v:101$ternary$120 ($mux).
+Removed top 6 bits (of 8) from port B of cell aalu_spi.$aalu_spi.v:101$eq$121 ($eq).
+Removed top 6 bits (of 8) from port B of cell aalu_spi.$aalu_spi.v:105$eq$130 ($eq).
+Removed top 7 bits (of 8) from port B of cell aalu_spi.$aalu_spi.v:106$eq$135 ($eq).
+Removed top 6 bits (of 8) from port B of cell aalu_spi.$aalu_spi.v:107$eq$140 ($eq).
+Removed top 6 bits (of 8) from port B of cell aalu_spi.$aalu_spi.v:108$eq$145 ($eq).
+Removed top 3 bits (of 6) from port B of cell aalu_spi.$procmux$297_CMP0 ($eq).
+Removed top 1 bits (of 6) from port B of cell aalu_spi.$procmux$325_CMP0 ($eq).
+Removed top 2 bits (of 6) from port B of cell aalu_spi.$procmux$336_CMP0 ($eq).
+Removed top 6 bits (of 8) from wire aalu_spi.$aalu_spi.v:101$ternary$120_Y.
+Removed top 7 bits (of 8) from wire aalu_spi.$aalu_spi.v:101$ternary$119_Y.
+Removed top 6 bits (of 8) from wire aalu_spi.$aalu_spi.v:53$ternary$35_Y.
+Removed top 7 bits (of 8) from wire aalu_spi.$aalu_spi.v:53$ternary$34_Y.
+
+2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_spi..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module aalu_spi.
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\aalu_spi'.
+Computing hashes of 218 cells of `\aalu_spi'.
+Finding duplicate cells in `\aalu_spi'.
+Removed a total of 0 cells.
+
+2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aalu_spi..
+
+2.11.4. Finished fast OPT passes.
+
+2.12. Executing SORT pass.
+
+2.13. Printing statistics.
+
+=== aalu_spi ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      208 wires
+      705 wire bits
+       36 public wires
+      124 public wire bits
+       14 ports
+       51 port bits
+      218 cells
+        1   $add
+       19   $check
+       32   $dff
+       12   $eq
+        2   $ge
+        1   $gt
+        1   $le
+       33   $logic_and
+       20   $logic_not
+        8   $logic_or
+        2   $lt
+       83   $mux
+        2   $shiftx
+        2   $sub
+
+2.14. Executing CHECK pass (checking for obvious problems).
+Checking module aalu_spi...
+Found and reported 0 problems.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `aalu_spi'. Setting top module to aalu_spi.
+
+3.1. Analyzing design hierarchy..
+Top module:  \aalu_spi
+
+3.2. Analyzing design hierarchy..
+Top module:  \aalu_spi
+Removed 0 unused modules.
+Module aalu_spi directly or indirectly contains formal properties -> setting "keep" attribute.
+
+4. Executing jny backend.
+
+5. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 1af5694d19
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 3% 6x opt_expr (0 sec), 3% 5x opt_clean (0 sec), ...

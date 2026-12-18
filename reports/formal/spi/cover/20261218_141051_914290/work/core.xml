@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-18T14:10:56" hostname="MSI" package="core" id="0" name="default" tests="18" errors="0" failures="0" time="0" skipped="12">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:101.6-101.86" time="0" type="ASSERT" location="aalu_spi.v:101.6-101.86" id="_witness_.check_aalu_spi_v_101_assert_117">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:103.34-103.49" time="0" type="ASSERT" location="aalu_spi.v:103.34-103.49" id="_witness_.check_aalu_spi_v_103_assert_123">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:104.4-104.21" time="0" type="COVER" location="aalu_spi.v:104.4-104.21" id="_witness_.check_aalu_spi_v_104_cover_125" tracefile="engine_0\trace0.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:104.23-104.40" time="0" type="COVER" location="aalu_spi.v:104.23-104.40" id="_witness_.check_aalu_spi_v_104_cover_126" tracefile="engine_0\trace1.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:105.4-105.46" time="0" type="COVER" location="aalu_spi.v:105.4-105.46" id="_witness_.check_aalu_spi_v_105_cover_127" tracefile="engine_0\trace5.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:106.4-106.46" time="0" type="COVER" location="aalu_spi.v:106.4-106.46" id="_witness_.check_aalu_spi_v_106_cover_132" tracefile="engine_0\trace3.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:107.4-107.45" time="0" type="COVER" location="aalu_spi.v:107.4-107.45" id="_witness_.check_aalu_spi_v_107_cover_137" tracefile="engine_0\trace2.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:108.4-108.45" time="0" type="COVER" location="aalu_spi.v:108.4-108.45" id="_witness_.check_aalu_spi_v_108_cover_142" tracefile="engine_0\trace4.vcd">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:89.4-89.39" time="0" type="ASSERT" location="aalu_spi.v:89.4-89.39" id="_witness_.check_aalu_spi_v_89_assert_71">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:90.4-90.21" time="0" type="ASSERT" location="aalu_spi.v:90.4-90.21" id="_witness_.check_aalu_spi_v_90_assert_74">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:91.20-91.77" time="0" type="ASSERT" location="aalu_spi.v:91.20-91.77" id="_witness_.check_aalu_spi_v_91_assert_76">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:92.20-92.77" time="0" type="ASSERT" location="aalu_spi.v:92.20-92.77" id="_witness_.check_aalu_spi_v_92_assert_82">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:93.45-93.79" time="0" type="ASSERT" location="aalu_spi.v:93.45-93.79" id="_witness_.check_aalu_spi_v_93_assert_93">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:94.25-94.45" time="0" type="ASSERT" location="aalu_spi.v:94.25-94.45" id="_witness_.check_aalu_spi_v_94_assert_98">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:95.26-95.42" time="0" type="ASSERT" location="aalu_spi.v:95.26-95.42" id="_witness_.check_aalu_spi_v_95_assert_100">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:95.44-95.83" time="0" type="ASSERT" location="aalu_spi.v:95.44-95.83" id="_witness_.check_aalu_spi_v_95_assert_102">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:96.53-96.70" time="0" type="ASSERT" location="aalu_spi.v:96.53-96.70" id="_witness_.check_aalu_spi_v_96_assert_108">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:98.6-98.89" time="0" type="ASSERT" location="aalu_spi.v:98.6-98.89" id="_witness_.check_aalu_spi_v_98_assert_112">
+<skipped />
+</testcase>
+<system-out>SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work'.
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\staged\aalu_spi.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work\src\aalu_spi.v'.
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: smtbmc boolector
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] base: finished (returncode=0)
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] prep: finished (returncode=0)
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] smt2: finished (returncode=0)
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work&amp; yosys-smtbmc -s boolector --presat --unroll -c --noprogress -t 120  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2&quot;
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Solver: boolector
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 11..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 12..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 13..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 14..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 15..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 16..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 17..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 18..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 19..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 20..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 21..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 22..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 23..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 24..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 25..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 26..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 27..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 28..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 29..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 30..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 31..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 32..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 33..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 34..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 35..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 36..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 37..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Reached cover statement in step 37 at aalu_spi: aalu_spi.v:104.4-104.21 (_witness_.check_aalu_spi_v_104_cover_125)
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 37..
+SBY 14:10:52 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 38..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 39..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 40..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 41..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 42..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 43..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 44..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 45..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 46..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 47..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 48..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 49..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 50..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 51..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 52..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 53..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 54..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 55..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 56..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 57..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 58..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 59..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 60..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 61..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 62..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 63..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 64..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 65..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 66..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 67..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 68..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Checking cover reachability in step 69..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Reached cover statement in step 69 at aalu_spi: aalu_spi.v:104.23-104.40 (_witness_.check_aalu_spi_v_104_cover_126)
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 69..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 70..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 71..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 72..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 73..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 74..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 75..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 76..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 77..
+SBY 14:10:53 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 78..
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 79..
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 80..
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 81..
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 82..
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 83..
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 84..
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Checking cover reachability in step 85..
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Reached cover statement in step 85 at aalu_spi: aalu_spi.v:107.4-107.45 (_witness_.check_aalu_spi_v_107_cover_137)
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:01  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Checking cover reachability in step 85..
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Reached cover statement in step 85 at aalu_spi: aalu_spi.v:106.4-106.46 (_witness_.check_aalu_spi_v_106_cover_132)
+SBY 14:10:54 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Checking cover reachability in step 85..
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Reached cover statement in step 85 at aalu_spi: aalu_spi.v:108.4-108.45 (_witness_.check_aalu_spi_v_108_cover_142)
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Checking cover reachability in step 85..
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Reached cover statement in step 85 at aalu_spi: aalu_spi.v:105.4-105.46 (_witness_.check_aalu_spi_v_105_cover_127)
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:02  Writing trace to VCD file: engine_0/trace5.vcd
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:03  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:03  Writing trace to constraints file: engine_0/trace5.smtc
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:03  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY 14:10:55 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: ##   0:00:03  Status: passed
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: finished (returncode=0)
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] engine_0: Status returned by engine: pass
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:03 (3)
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary: Elapsed process time unvailable on Windows
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary: engine_0 (smtbmc boolector) returned pass
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work\engine_0\trace0.vcd
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary:   reached cover statement aalu_spi._witness_.check_aalu_spi_v_104_cover_125 at aalu_spi.v:104.4-104.21 step 37
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work\engine_0\trace1.vcd
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary:   reached cover statement aalu_spi._witness_.check_aalu_spi_v_104_cover_126 at aalu_spi.v:104.23-104.40 step 69
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work\engine_0\trace2.vcd
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary:   reached cover statement aalu_spi._witness_.check_aalu_spi_v_107_cover_137 at aalu_spi.v:107.4-107.45 step 85
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work\engine_0\trace3.vcd
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary:   reached cover statement aalu_spi._witness_.check_aalu_spi_v_106_cover_132 at aalu_spi.v:106.4-106.46 step 85
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary: cover trace: C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work\engine_0\trace4.vcd
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary:   reached cover statement aalu_spi._witness_.check_aalu_spi_v_108_cover_142 at aalu_spi.v:108.4-108.45 step 85
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary: and 1 further trace
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] summary: see C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work/PASS for a complete summary
+SBY 14:10:56 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi\cover\20261218_141051_914290\work] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

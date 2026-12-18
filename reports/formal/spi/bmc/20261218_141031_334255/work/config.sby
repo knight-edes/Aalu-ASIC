@@ -1,0 +1,14 @@
+[options]
+mode bmc
+depth 100
+timeout 600
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -formal -sv aalu_spi.v
+prep -top aalu_spi
+
+[files]
+aalu_spi.v

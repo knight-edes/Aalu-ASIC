@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-18T18:03:25" hostname="MSI" package="core" id="0" name="default" tests="25" errors="0" failures="0" time="0" skipped="6">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:101.6-101.86" time="0" type="ASSERT" location="aalu_spi.v:101.6-101.86" id="_witness_.check_aalu_spi_v_101_assert_141">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:103.34-103.49" time="0" type="ASSERT" location="aalu_spi.v:103.34-103.49" id="_witness_.check_aalu_spi_v_103_assert_147">
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:104.4-104.21" time="0" type="COVER" location="aalu_spi.v:104.4-104.21" id="_witness_.check_aalu_spi_v_104_cover_149">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:104.23-104.40" time="0" type="COVER" location="aalu_spi.v:104.23-104.40" id="_witness_.check_aalu_spi_v_104_cover_150">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:105.4-105.46" time="0" type="COVER" location="aalu_spi.v:105.4-105.46" id="_witness_.check_aalu_spi_v_105_cover_151">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:106.4-106.46" time="0" type="COVER" location="aalu_spi.v:106.4-106.46" id="_witness_.check_aalu_spi_v_106_cover_156">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:107.4-107.45" time="0" type="COVER" location="aalu_spi.v:107.4-107.45" id="_witness_.check_aalu_spi_v_107_cover_161">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in aalu_spi at aalu_spi.v:108.4-108.45" time="0" type="COVER" location="aalu_spi.v:108.4-108.45" id="_witness_.check_aalu_spi_v_108_cover_166">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:116.4-116.56" time="0" type="ASSERT" location="aalu_spi.v:116.4-116.56" id="_witness_.check_aalu_spi_v_116_assert_208">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:117.25-117.75" time="0" type="ASSERT" location="aalu_spi.v:117.25-117.75" id="_witness_.check_aalu_spi_v_117_assert_211">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:118.26-118.78" time="0" type="ASSERT" location="aalu_spi.v:118.26-118.78" id="_witness_.check_aalu_spi_v_118_assert_214">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:120.6-120.60" time="0" type="ASSERT" location="aalu_spi.v:120.6-120.60" id="_witness_.check_aalu_spi_v_120_assert_219">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:124.6-124.64" time="0" type="ASSERT" location="aalu_spi.v:124.6-124.64" id="_witness_.check_aalu_spi_v_124_assert_226">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:126.6-126.62" time="0" type="ASSERT" location="aalu_spi.v:126.6-126.62" id="_witness_.check_aalu_spi_v_126_assert_234">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:127.9-127.22" time="0" type="ASSERT" location="aalu_spi.v:127.9-127.22" id="_witness_.check_aalu_spi_v_127_assert_239">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:89.4-89.39" time="0" type="ASSERT" location="aalu_spi.v:89.4-89.39" id="_witness_.check_aalu_spi_v_89_assert_95">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:90.4-90.21" time="0" type="ASSERT" location="aalu_spi.v:90.4-90.21" id="_witness_.check_aalu_spi_v_90_assert_98">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:91.20-91.77" time="0" type="ASSERT" location="aalu_spi.v:91.20-91.77" id="_witness_.check_aalu_spi_v_91_assert_100">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:92.20-92.77" time="0" type="ASSERT" location="aalu_spi.v:92.20-92.77" id="_witness_.check_aalu_spi_v_92_assert_106">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:93.45-93.79" time="0" type="ASSERT" location="aalu_spi.v:93.45-93.79" id="_witness_.check_aalu_spi_v_93_assert_117">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:94.25-94.45" time="0" type="ASSERT" location="aalu_spi.v:94.25-94.45" id="_witness_.check_aalu_spi_v_94_assert_122">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:95.26-95.42" time="0" type="ASSERT" location="aalu_spi.v:95.26-95.42" id="_witness_.check_aalu_spi_v_95_assert_124">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:95.44-95.83" time="0" type="ASSERT" location="aalu_spi.v:95.44-95.83" id="_witness_.check_aalu_spi_v_95_assert_126">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:96.53-96.70" time="0" type="ASSERT" location="aalu_spi.v:96.53-96.70" id="_witness_.check_aalu_spi_v_96_assert_132">
+</testcase>
+<testcase classname="default" name="Property ASSERT in aalu_spi at aalu_spi.v:98.6-98.89" time="0" type="ASSERT" location="aalu_spi.v:98.6-98.89" id="_witness_.check_aalu_spi_v_98_assert_136">
+</testcase>
+<system-out>SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work'.
+SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\staged\aalu_spi.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work\src\aalu_spi.v'.
+SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: smtbmc boolector
+SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] base: finished (returncode=0)
+SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] prep: finished (returncode=0)
+SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] smt2: finished (returncode=0)
+SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work&amp; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 100  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 18:03:10 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:00  Solver: boolector
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 0..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 0..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 1..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 1..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 2..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 2..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 3..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 3..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 4..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 4..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 5..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 5..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 6..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 6..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 7..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 7..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 8..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 8..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 9..
+SBY 18:03:11 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 9..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 10..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 10..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 11..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 11..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 12..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 12..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 13..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 13..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 14..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 14..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 15..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 15..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 16..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 16..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 17..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 17..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 18..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 18..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 19..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 19..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 20..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assertions in step 20..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:01  Checking assumptions in step 21..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assertions in step 21..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assumptions in step 22..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assertions in step 22..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assumptions in step 23..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assertions in step 23..
+SBY 18:03:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assumptions in step 24..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assertions in step 24..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assumptions in step 25..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assertions in step 25..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assumptions in step 26..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assertions in step 26..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assumptions in step 27..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assertions in step 27..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assumptions in step 28..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assertions in step 28..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assumptions in step 29..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assertions in step 29..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:02  Checking assumptions in step 30..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assertions in step 30..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assumptions in step 31..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assertions in step 31..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assumptions in step 32..
+SBY 18:03:13 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assertions in step 32..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assumptions in step 33..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assertions in step 33..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assumptions in step 34..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assertions in step 34..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assumptions in step 35..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assertions in step 35..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assumptions in step 36..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:03  Checking assertions in step 36..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assumptions in step 37..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assertions in step 37..
+SBY 18:03:14 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assumptions in step 38..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assertions in step 38..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assumptions in step 39..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assertions in step 39..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assumptions in step 40..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assertions in step 40..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assumptions in step 41..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assertions in step 41..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assumptions in step 42..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assertions in step 42..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assumptions in step 43..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assertions in step 43..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assumptions in step 44..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assertions in step 44..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assumptions in step 45..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:04  Checking assertions in step 45..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assumptions in step 46..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assertions in step 46..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assumptions in step 47..
+SBY 18:03:15 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assertions in step 47..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assumptions in step 48..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assertions in step 48..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assumptions in step 49..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assertions in step 49..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assumptions in step 50..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assertions in step 50..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assumptions in step 51..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assertions in step 51..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assumptions in step 52..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assertions in step 52..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:05  Checking assumptions in step 53..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assertions in step 53..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assumptions in step 54..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assertions in step 54..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assumptions in step 55..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assertions in step 55..
+SBY 18:03:16 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assumptions in step 56..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assertions in step 56..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assumptions in step 57..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assertions in step 57..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assumptions in step 58..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assertions in step 58..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assumptions in step 59..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assertions in step 59..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assumptions in step 60..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assertions in step 60..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assumptions in step 61..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:06  Checking assertions in step 61..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assumptions in step 62..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assertions in step 62..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assumptions in step 63..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assertions in step 63..
+SBY 18:03:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assumptions in step 64..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assertions in step 64..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assumptions in step 65..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assertions in step 65..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assumptions in step 66..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assertions in step 66..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assumptions in step 67..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:07  Checking assertions in step 67..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:08  Checking assumptions in step 68..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:08  Checking assertions in step 68..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:08  Checking assumptions in step 69..
+SBY 18:03:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:08  Checking assertions in step 69..
+SBY 18:03:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:08  Checking assumptions in step 70..
+SBY 18:03:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:08  Checking assertions in step 70..
+SBY 18:03:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:08  Checking assumptions in step 71..
+SBY 18:03:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:08  Checking assertions in step 71..
+SBY 18:03:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:08  Checking assumptions in step 72..
+SBY 18:03:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assertions in step 72..
+SBY 18:03:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assumptions in step 73..
+SBY 18:03:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assertions in step 73..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assumptions in step 74..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assertions in step 74..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assumptions in step 75..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assertions in step 75..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assumptions in step 76..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assertions in step 76..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assumptions in step 77..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:09  Checking assertions in step 77..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assumptions in step 78..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assertions in step 78..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assumptions in step 79..
+SBY 18:03:20 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assertions in step 79..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assumptions in step 80..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assertions in step 80..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assumptions in step 81..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assertions in step 81..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assumptions in step 82..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assertions in step 82..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assumptions in step 83..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:10  Checking assertions in step 83..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:11  Checking assumptions in step 84..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:11  Checking assertions in step 84..
+SBY 18:03:21 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:11  Checking assumptions in step 85..
+SBY 18:03:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:11  Checking assertions in step 85..
+SBY 18:03:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:11  Checking assumptions in step 86..
+SBY 18:03:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:11  Checking assertions in step 86..
+SBY 18:03:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:11  Checking assumptions in step 87..
+SBY 18:03:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:11  Checking assertions in step 87..
+SBY 18:03:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:11  Checking assumptions in step 88..
+SBY 18:03:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:12  Checking assertions in step 88..
+SBY 18:03:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:12  Checking assumptions in step 89..
+SBY 18:03:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:12  Checking assertions in step 89..
+SBY 18:03:22 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:12  Checking assumptions in step 90..
+SBY 18:03:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:12  Checking assertions in step 90..
+SBY 18:03:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:12  Checking assumptions in step 91..
+SBY 18:03:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:12  Checking assertions in step 91..
+SBY 18:03:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:12  Checking assumptions in step 92..
+SBY 18:03:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:12  Checking assertions in step 92..
+SBY 18:03:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:13  Checking assumptions in step 93..
+SBY 18:03:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:13  Checking assertions in step 93..
+SBY 18:03:23 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:13  Checking assumptions in step 94..
+SBY 18:03:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:13  Checking assertions in step 94..
+SBY 18:03:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:13  Checking assumptions in step 95..
+SBY 18:03:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:13  Checking assertions in step 95..
+SBY 18:03:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:13  Checking assumptions in step 96..
+SBY 18:03:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:13  Checking assertions in step 96..
+SBY 18:03:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:13  Checking assumptions in step 97..
+SBY 18:03:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:14  Checking assertions in step 97..
+SBY 18:03:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:14  Checking assumptions in step 98..
+SBY 18:03:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:14  Checking assertions in step 98..
+SBY 18:03:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:14  Checking assumptions in step 99..
+SBY 18:03:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:14  Checking assertions in step 99..
+SBY 18:03:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: ##   0:00:14  Status: passed
+SBY 18:03:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: finished (returncode=0)
+SBY 18:03:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] engine_0: Status returned by engine: pass
+SBY 18:03:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:15 (15)
+SBY 18:03:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] summary: Elapsed process time unvailable on Windows
+SBY 18:03:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] summary: engine_0 (smtbmc boolector) returned pass
+SBY 18:03:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] summary: engine_0 did not produce any traces
+SBY 18:03:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\spi_final\bmc\20261218_180308_696239\work] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

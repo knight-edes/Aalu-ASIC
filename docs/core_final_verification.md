@@ -3,7 +3,7 @@
 Additive package against review v4. No production RTL changes. Run from repository root.
 
 - `python verification/run_core_final.py --engines 2 --cycles 1000`
-- `python formal/run_integrated_final.py --engines 2 --mode bmc --depth 12 --timeout 600`
+- `python formal/run_integrated.py --engines 2 --mode bmc --depth 12 --timeout 600`
 - Run simulation for N=1..4, seeds 42 and 123, 10000 cycles each.
 - Run formal cover (depth 24) and prove for N=1..4. The new property file includes the original properties and adds per-pin priority, contention, RX pop and IRQ race reachability, and selected config isolation.
 

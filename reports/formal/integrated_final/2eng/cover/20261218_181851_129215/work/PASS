@@ -1,0 +1,51 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:12 (12)
+Elapsed process time unvailable on Windows
+engine_0 (smtbmc boolector) returned pass
+cover trace: engine_0\trace0.vcd
+cover trace: engine_0\trace0.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_317_cover_3451 at aalu_core.v:317.9-317.65 step 2
+cover trace: engine_0\trace1.vcd
+cover trace: engine_0\trace1.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_315_cover_3444 at aalu_core.v:315.9-315.28 step 2
+cover trace: engine_0\trace10.vcd
+cover trace: engine_0\trace10.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_349_cover_5140 at aalu_core.v:349.9-349.26 step 4
+cover trace: engine_0\trace11.vcd
+cover trace: engine_0\trace11.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_319_cover_3540 at aalu_core.v:319.9-319.56 step 4
+cover trace: engine_0\trace12.vcd
+cover trace: engine_0\trace12.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_319_cover_3458 at aalu_core.v:319.9-319.56 step 4
+cover trace: engine_0\trace13.vcd
+cover trace: engine_0\trace13.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_344_cover_3378 at aalu_core.v:344.24-344.50 step 4
+cover trace: engine_0\trace14.vcd
+cover trace: engine_0\trace14.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_316_cover_3445 at aalu_core.v:316.9-316.65 step 6
+cover trace: engine_0\trace15.vcd
+cover trace: engine_0\trace15.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_316_cover_3527 at aalu_core.v:316.9-316.65 step 6
+cover trace: engine_0\trace2.vcd
+cover trace: engine_0\trace2.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_317_cover_3533 at aalu_core.v:317.9-317.65 step 2
+cover trace: engine_0\trace3.vcd
+cover trace: engine_0\trace3.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_318_cover_3539 at aalu_core.v:318.9-318.32 step 2
+cover trace: engine_0\trace4.vcd
+cover trace: engine_0\trace4.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_318_cover_3457 at aalu_core.v:318.9-318.32 step 2
+cover trace: engine_0\trace5.vcd
+cover trace: engine_0\trace5.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_315_cover_3526 at aalu_core.v:315.9-315.28 step 2
+cover trace: engine_0\trace6.vcd
+cover trace: engine_0\trace6.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_290_cover_3360 at aalu_core.v:290.9-290.65 step 2
+cover trace: engine_0\trace7.vcd
+cover trace: engine_0\trace7.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_291_cover_3366 at aalu_core.v:291.9-291.64 step 3
+cover trace: engine_0\trace8.vcd
+cover trace: engine_0\trace8.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_343_cover_3373 at aalu_core.v:343.5-343.36 step 3
+cover trace: engine_0\trace9.vcd
+cover trace: engine_0\trace9.yw
+  reached cover statement aalu_core._witness_.check_aalu_core_v_349_cover_5120 at aalu_core.v:349.9-349.26 step 4

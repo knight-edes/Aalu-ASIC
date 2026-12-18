@@ -1,0 +1,14 @@
+[options]
+mode prove
+timeout 900
+
+[engines]
+abc pdr
+
+[script]
+read_verilog -formal -sv aalu_spi.v
+prep -top aalu_spi
+setundef -anyseq
+
+[files]
+aalu_spi.v
