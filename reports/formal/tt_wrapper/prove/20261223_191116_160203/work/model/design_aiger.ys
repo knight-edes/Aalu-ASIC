@@ -1,0 +1,21 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\prove\20261223_191116_160203\work\model/
+read_rtlil design_prep.il
+delete */t:$print
+hierarchy -simcheck
+formalff -assume
+flatten
+setundef -undriven -anyseq
+setattr -unset keep
+delete -output
+opt -full
+techmap
+opt -fast
+memory_map -formal
+formalff -clk2ff -ff2anyinit
+simplemap
+dffunmap
+setundef -undriven -anyseq
+aigmap
+opt_clean
+stat
+write_aiger -I -B -zinit -no-startoffset -map design_aiger.aim -ywmap design_aiger.ywa design_aiger.aig

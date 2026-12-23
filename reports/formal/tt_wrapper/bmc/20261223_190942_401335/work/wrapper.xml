@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-23T19:09:51" hostname="MSI" package="wrapper" id="0" name="default" tests="18" errors="0" failures="0" time="0" skipped="3">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:61.34-61.45" time="0" type="ASSERT" location="tt_um_aalu.v:61.34-61.45" id="_witness_.assert_tt_um_aalu_v_61_assert_1445">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:63.13-63.39" time="0" type="ASSERT" location="tt_um_aalu.v:63.13-63.39" id="_witness_.assert_tt_um_aalu_v_63_assert_1448">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:64.13-64.47" time="0" type="ASSERT" location="tt_um_aalu.v:64.13-64.47" id="_witness_.assert_tt_um_aalu_v_64_assert_1449">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:65.13-65.33" time="0" type="ASSERT" location="tt_um_aalu.v:65.13-65.33" id="_witness_.assert_tt_um_aalu_v_65_assert_1451">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:66.13-66.34" time="0" type="ASSERT" location="tt_um_aalu.v:66.13-66.34" id="_witness_.assert_tt_um_aalu_v_66_assert_1453">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:69.13-69.62" time="0" type="ASSERT" location="tt_um_aalu.v:69.13-69.62" id="_witness_.assert_tt_um_aalu_v_69_assert_1455">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:70.13-70.63" time="0" type="ASSERT" location="tt_um_aalu.v:70.13-70.63" id="_witness_.assert_tt_um_aalu_v_70_assert_1461">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:78.25-78.50" time="0" type="ASSERT" location="tt_um_aalu.v:78.25-78.50" id="_witness_.assert_tt_um_aalu_v_78_assert_1478">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:79.21-79.71" time="0" type="ASSERT" location="tt_um_aalu.v:79.21-79.71" id="_witness_.assert_tt_um_aalu_v_79_assert_1482">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:80.19-80.37" time="0" type="ASSERT" location="tt_um_aalu.v:80.19-80.37" id="_witness_.assert_tt_um_aalu_v_80_assert_1488">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:81.5-81.56" time="0" type="ASSERT" location="tt_um_aalu.v:81.5-81.56" id="_witness_.assert_tt_um_aalu_v_81_assert_1490">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:82.5-82.108" time="0" type="ASSERT" location="tt_um_aalu.v:82.5-82.108" id="_witness_.assert_tt_um_aalu_v_82_assert_1494">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:83.5-83.54" time="0" type="ASSERT" location="tt_um_aalu.v:83.5-83.54" id="_witness_.assert_tt_um_aalu_v_83_assert_1496">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:84.5-84.48" time="0" type="ASSERT" location="tt_um_aalu.v:84.5-84.48" id="_witness_.assert_tt_um_aalu_v_84_assert_1499">
+</testcase>
+<testcase classname="default" name="Property ASSERT in tt_um_aalu at tt_um_aalu.v:85.5-85.225" time="0" type="ASSERT" location="tt_um_aalu.v:85.5-85.225" id="_witness_.assert_tt_um_aalu_v_85_assert_1502">
+</testcase>
+<testcase classname="default" name="Property COVER in tt_um_aalu at tt_um_aalu.v:72.9-72.25" time="0" type="COVER" location="tt_um_aalu.v:72.9-72.25" id="_witness_.cover_tt_um_aalu_v_72_cover_1467">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in tt_um_aalu at tt_um_aalu.v:73.9-73.44" time="0" type="COVER" location="tt_um_aalu.v:73.9-73.44" id="_witness_.cover_tt_um_aalu_v_73_cover_1468">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in tt_um_aalu at tt_um_aalu.v:74.9-74.41" time="0" type="COVER" location="tt_um_aalu.v:74.9-74.41" id="_witness_.cover_tt_um_aalu_v_74_cover_1472">
+<skipped />
+</testcase>
+<system-out>SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_clkdiv.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_clkdiv.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_core.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_core.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_edge.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_edge.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_engine.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_engine.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_fifo.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_fifo.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_imem.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_imem.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_irq.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_irq.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_pinmap.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_pinmap.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_pinmux.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_pinmux.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_regfile.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_regfile.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_spi.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_spi.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\aalu_toolkit.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\aalu_toolkit.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\staged\tt_um_aalu.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work\src\tt_um_aalu.v'.
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: smtbmc boolector
+SBY 19:09:42 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 19:09:47 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] base: finished (returncode=0)
+SBY 19:09:47 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 19:09:47 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] prep: finished (returncode=0)
+SBY 19:09:47 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] smt2: finished (returncode=0)
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work&amp; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 20  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Solver: boolector
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 1..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 2..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 2..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 3..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 3..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 4..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 4..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 5..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 5..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 6..
+SBY 19:09:48 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 6..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 7..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 7..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 8..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 8..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 9..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 9..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 10..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 10..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assumptions in step 11..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:00  Checking assertions in step 11..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assumptions in step 12..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assertions in step 12..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assumptions in step 13..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assertions in step 13..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assumptions in step 14..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assertions in step 14..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assumptions in step 15..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assertions in step 15..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assumptions in step 16..
+SBY 19:09:49 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assertions in step 16..
+SBY 19:09:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assumptions in step 17..
+SBY 19:09:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assertions in step 17..
+SBY 19:09:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:01  Checking assumptions in step 18..
+SBY 19:09:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:02  Checking assertions in step 18..
+SBY 19:09:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:02  Checking assumptions in step 19..
+SBY 19:09:50 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:02  Checking assertions in step 19..
+SBY 19:09:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: ##   0:00:02  Status: passed
+SBY 19:09:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: finished (returncode=0)
+SBY 19:09:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] engine_0: Status returned by engine: pass
+SBY 19:09:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:08 (8)
+SBY 19:09:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] summary: Elapsed process time unvailable on Windows
+SBY 19:09:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] summary: engine_0 (smtbmc boolector) returned pass
+SBY 19:09:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] summary: engine_0 did not produce any traces
+SBY 19:09:51 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\tt_wrapper\bmc\20261223_190942_401335\work] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

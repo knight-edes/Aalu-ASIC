@@ -1,0 +1,1 @@
+{'mode': 'bmc', 'depth': 20, 'timeout': 600}
