@@ -1,0 +1,58 @@
+name: gds
+"on":
+  workflow_dispatch:
+    inputs:
+      publish_viewer:
+        description: 'Publish layout viewer (requires GitHub Pages configured for Actions)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  gds:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'PyYAML>=6,<7'
+      - run: python physical/check_setup.py
+      - name: Harden Aalu on IHP CMOS5L
+        uses: TinyTapeout/tt-gds-action@ttihp27a
+        with:
+          pdk: ihp-sg13cmos5l
+      - name: Preserve partial run on failure
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: aalu-partial-physical-run
+          path: |
+            runs/wokwi/
+            src/config*.json
+          if-no-files-found: warn
+  precheck:
+    needs: gds
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: TinyTapeout/tt-gds-action/precheck@ttihp27a
+  gl_test:
+    needs: gds
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - uses: TinyTapeout/tt-gds-action/gl_test@ttihp27a
+  viewer:
+    if: ${{ inputs.publish_viewer }}
+    needs: gds
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: TinyTapeout/tt-gds-action/viewer@ttihp27a
