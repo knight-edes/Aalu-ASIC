@@ -1,0 +1,24 @@
+{
+  "format": "Yosys Witness Trace",
+  "generator": "smtbmc",
+  "clocks": [
+    {"path": ["\\clk"], "edge": "posedge", "offset": 0}
+  ],
+  "signals": [
+    {"path": ["\\clk"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\engine_oe"], "width": 8, "offset": 0, "init_only": false},
+    {"path": ["\\engine_out"], "width": 8, "offset": 0, "init_only": false},
+    {"path": ["\\io_enable"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\pin_in"], "width": 5, "offset": 0, "init_only": false},
+    {"path": ["\\pin_io_in"], "width": 8, "offset": 0, "init_only": false},
+    {"path": ["\\rst"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\win_base"], "width": 5, "offset": 0, "init_only": false},
+    {"path": ["\\f_pin"], "width": 5, "offset": 0, "init_only": true},
+    {"path": ["\\u_mux", "\\sync1"], "width": 32, "offset": 0, "init_only": true},
+    {"path": ["\\u_mux", "\\sync2"], "width": 32, "offset": 0, "init_only": true}
+  ],
+  "steps": [
+    {"bits": "0000000000000000000000000000000000000000000000000000000000000000010000100001111111111111100000010111111110"},
+    {"bits": "0000001111111100001000000000000000000"}
+  ]
+}

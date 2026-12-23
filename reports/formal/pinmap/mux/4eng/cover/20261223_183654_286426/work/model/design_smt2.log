@@ -1,0 +1,154 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `pinmap_mux_top'. Setting top module to pinmap_mux_top.
+
+2.1. Analyzing design hierarchy..
+Top module:  \pinmap_mux_top
+Used module:     \aalu_pinmap
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000100
+
+2.2. Analyzing design hierarchy..
+Top module:  \pinmap_mux_top
+Used module:     \aalu_pinmap
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000100
+Removed 0 unused modules.
+Module pinmap_mux_top directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000100 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       89 wires
+     2051 wire bits
+       41 public wires
+      738 public wire bits
+       11 ports
+      278 port bits
+       70 cells
+       10   $and
+        2   $anyinit
+        1   $assume
+        5   $mux
+        4   $not
+       20   $or
+       12   $shl
+       12   $shr
+        4   $sub
+
+=== aalu_pinmap ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       16 wires
+      140 wire bits
+        9 public wires
+      133 public wire bits
+        9 ports
+      133 port bits
+       16 cells
+       16   $and
+
+=== pinmap_mux_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       97 wires
+      530 wire bits
+       26 public wires
+      366 public wire bits
+       17 ports
+      315 port bits
+       98 cells
+        3   $add
+        1   $anyconst
+        1   $assume
+       14   $cover
+        8   $eq
+       16   $ff
+       29   $logic_and
+        7   $logic_not
+        4   $lt
+        1   $mux
+        1   $not
+        1   $reduce_and
+        3   $reduce_or
+        5   $shiftx
+        4   $sub
+        2 submodules
+        1   $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000100
+        1   aalu_pinmap
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      184 pinmap_mux_top
+       70 $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000100
+       16 aalu_pinmap
+
+        +----------Count including submodules.
+        | 
+      202 wires
+     2721 wire bits
+       76 public wires
+     1237 public wire bits
+       37 ports
+      726 port bits
+        - memories
+        - memory bits
+        - processes
+      184 cells
+        3   $add
+       26   $and
+        1   $anyconst
+        2   $anyinit
+        2   $assume
+       14   $cover
+        8   $eq
+       16   $ff
+       29   $logic_and
+        7   $logic_not
+        4   $lt
+        6   $mux
+        5   $not
+       20   $or
+        1   $reduce_and
+        3   $reduce_or
+        5   $shiftx
+       12   $shl
+       12   $shr
+        8   $sub
+        2 submodules
+        1   $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000100
+        1   aalu_pinmap
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module aalu_pinmap.
+Creating SMT-LIBv2 representation of module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000100.
+Creating SMT-LIBv2 representation of module pinmap_mux_top.
+
+End of script. Logfile hash: 7e19e75de8
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 11% 2x write_smt2 (0 sec), 11% 2x read_rtlil (0 sec), ...

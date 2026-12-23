@@ -1,0 +1,6 @@
+read_verilog src/aalu_pinmap.v src/aalu_pinmux.v verification/pinmap_mux_top.v
+chparam -set NUM_ENGINES 1 pinmap_mux_top
+hierarchy -check -top pinmap_mux_top
+synth -top pinmap_mux_top -flatten
+check -assert
+stat

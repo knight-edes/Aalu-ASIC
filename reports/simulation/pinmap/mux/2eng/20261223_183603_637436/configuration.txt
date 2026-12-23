@@ -1,0 +1,7 @@
+{'target': 'mux', 'engines': 2, 'seed': 2026}
+src/aalu_pinmap.v 7f7a0bf2c049094ae1fdbf07b5ef0ce285f982647b1082f3d69fc97df012a8c5
+src/aalu_pinmux.v ecd8567aad9cc35f66d430944aa28f02ef69e92fa4d24b124315f98c3f5f62b5
+verification/pinmap_mux_top.v 93b9f8a4b721465dc3e5026bd0430672ecef9fe18cba1a2528f2edec5c9afd38
+verification/test_pinmap_mux.py 8c40e4d3987f8ffad2b32d25fe7a6fcf3f1ff0aa50a11eb894f25d2a9c536135
+verification/pinmap_model.py 60d61f4ff19fecfb28f00494a4440bd17a2ea650b56cc82c8937b6ad55f17399
+verification/run_pinmap.py 7a405adc19376b1788fb3d5ec86268cb8826f3ef87e8fc3e38d7c0de8fdcf4ea

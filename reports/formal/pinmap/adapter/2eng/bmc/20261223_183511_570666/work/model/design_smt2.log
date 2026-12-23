@@ -1,0 +1,108 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `pinmap_adapter_formal'. Setting top module to pinmap_adapter_formal.
+
+2.1. Analyzing design hierarchy..
+Top module:  \pinmap_adapter_formal
+Used module:     \aalu_pinmap
+
+2.2. Analyzing design hierarchy..
+Top module:  \pinmap_adapter_formal
+Used module:     \aalu_pinmap
+Removed 0 unused modules.
+Module pinmap_adapter_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== aalu_pinmap ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       16 wires
+      140 wire bits
+        9 public wires
+      133 public wire bits
+        9 ports
+      133 port bits
+       16 cells
+       16   $and
+
+=== pinmap_adapter_formal ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       31 wires
+      278 wire bits
+       14 public wires
+      179 public wire bits
+        6 ports
+       79 port bits
+       24 cells
+        2   $and
+        5   $assert
+        1   $assume
+        4   $eq
+        6   $ff
+        1   $logic_not
+        3   $mux
+        2   $not
+        1 submodules
+        1   aalu_pinmap
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       40 pinmap_adapter_formal
+       16 aalu_pinmap
+
+        +----------Count including submodules.
+        | 
+       47 wires
+      418 wire bits
+       23 public wires
+      312 public wire bits
+       15 ports
+      212 port bits
+        - memories
+        - memory bits
+        - processes
+       40 cells
+       18   $and
+        5   $assert
+        1   $assume
+        4   $eq
+        6   $ff
+        1   $logic_not
+        3   $mux
+        2   $not
+        1 submodules
+        1   aalu_pinmap
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module aalu_pinmap.
+Creating SMT-LIBv2 representation of module pinmap_adapter_formal.
+
+End of script. Logfile hash: c9c2a85e25
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 11% 2x write_smt2 (0 sec), 11% 2x read_rtlil (0 sec), ...

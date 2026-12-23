@@ -1,0 +1,72 @@
+##   0:00:00  Solver: boolector
+##   0:00:00  Checking cover reachability in step 0..
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:37.5-37.76 (_witness_.check_pinmap_mux_top_v_37_cover_329)
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:64.9-64.55 (_witness_.check_pinmap_mux_top_v_64_cover_461)
+##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:77.5-77.39 (_witness_.check_pinmap_mux_top_v_77_cover_383)
+##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:76.5-76.38 (_witness_.check_pinmap_mux_top_v_76_cover_379)
+##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:64.9-64.55 (_witness_.check_pinmap_mux_top_v_64_cover_581)
+##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:64.9-64.55 (_witness_.check_pinmap_mux_top_v_64_cover_521)
+##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:64.9-64.55 (_witness_.check_pinmap_mux_top_v_64_cover_401)
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:75.5-75.71 (_witness_.check_pinmap_mux_top_v_75_cover_373)
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:80.36-80.98 (_witness_.check_pinmap_mux_top_v_80_cover_628)
+##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:51.5-51.31 (_witness_.check_pinmap_mux_top_v_51_cover_353)
+##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:36.5-36.54 (_witness_.check_pinmap_mux_top_v_36_cover_325)
+##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:35.5-35.65 (_witness_.check_pinmap_mux_top_v_35_cover_320)
+##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace8.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace8.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:33.5-33.38 (_witness_.check_pinmap_mux_top_v_33_cover_313)
+##   0:00:00  Writing trace to VCD file: engine_0/trace9.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace9.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace9.yw
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Reached cover statement in step 1 at pinmap_mux_top: pinmap_mux_top.v:34.5-34.69 (_witness_.check_pinmap_mux_top_v_34_cover_315)
+##   0:00:00  Writing trace to VCD file: engine_0/trace10.vcd
+##   0:00:00  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+##   0:00:00  Writing trace to constraints file: engine_0/trace10.smtc
+##   0:00:00  Writing trace to Yosys witness file: engine_0/trace10.yw
+##   0:00:00  Status: passed

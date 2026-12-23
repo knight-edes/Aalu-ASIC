@@ -1,0 +1,47 @@
+======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+Cannot open file "abc.rc".
+Cannot open file "..\abc.rc".
+Cannot open file "..\..\abc.rc".
+Warning: The last 2 outputs are interpreted as constraints.
+VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 519. MonoCNF = no. SkipGen = no. SolveAll = no.
+Proved output 0 in frame 0 (trivial).
+Proved output 19 in frame 0 (trivial).
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 19                                                                1    23      0.03 sec  T/O =  0  PRV =  2
+Proved output 1 in frame 1.
+Proved output 2 in frame 1.
+Proved output 3 in frame 1.
+Proved output 4 in frame 1.
+Proved output 8 in frame 1.
+Proved output 9 in frame 1.
+Proved output 10 in frame 1.
+Proved output 11 in frame 1.
+Proved output 12 in frame 1.
+Proved output 13 in frame 1.
+Proved output 14 in frame 1.
+Proved output 15 in frame 1.
+Proved output 16 in frame 1.
+Proved output 17 in frame 1.
+Proved output 18 in frame 1.
+Proved output 20 in frame 1.
+2 : 0 4 38 ~16                                                           3    61      0.07 sec  T/O =  0  PRV = 18
+Proved output 5 in frame 2.
+3 : 0 2 2 49 ~52                                                         3    87      0.10 sec  T/O =  0  PRV = 19
+3 : 0 2 2 113 ~52                                                        3   144      0.12 sec  T/O =  0  PRV = 19
+3 : 0 2 2 155 ~52                                                        3   160      0.13 sec  T/O =  0  PRV = 19
+Proved output 6 in frame 3.
+Proved output 7 in frame 3.
+4 : 0 2 2 0 0 ~207                                                       0   160      0.14 sec  T/O =  0  PRV = 21
+Block =   24  Oblig =   401  Clause =   213  Call =  1133 (sat=52.3%)  Cex =   0  Start =   1
+SAT solving =     0.05 sec ( 34.01 %)
+unsat     =     0.02 sec ( 12.24 %)
+sat       =     0.03 sec ( 21.77 %)
+Generalize  =     0.06 sec ( 38.10 %)
+Push clause =     0.00 sec (  0.00 %)
+Ternary sim =     0.01 sec (  3.40 %)
+Containment =     0.00 sec (  0.00 %)
+CNF compute =     0.01 sec (  4.76 %)
+Refinement  =     0.00 sec (  0.00 %)
+TOTAL       =     0.15 sec (100.00 %)
+Property proved.  Time =     0.15 sec
+Counter-example is not available.

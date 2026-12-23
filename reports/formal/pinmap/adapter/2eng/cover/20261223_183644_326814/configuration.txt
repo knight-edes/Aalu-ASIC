@@ -1,0 +1,1 @@
+{'target': 'adapter', 'engines': 2, 'mode': 'cover', 'depth': 12, 'timeout': 600}

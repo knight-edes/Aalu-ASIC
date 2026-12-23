@@ -1,0 +1,2 @@
+src/aalu_pinmap.v 7f7a0bf2c049094ae1fdbf07b5ef0ce285f982647b1082f3d69fc97df012a8c5
+verification/run_pinmap_synth.py 4ac208eeb9e3fc258bf9e6e83c4be886a26ef84df4ae50c55b5a052bbcecd2fb

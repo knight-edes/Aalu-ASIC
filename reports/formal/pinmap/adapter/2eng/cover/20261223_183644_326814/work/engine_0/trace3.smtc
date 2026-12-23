@@ -1,0 +1,23 @@
+initial
+assume (= [$auto$async2sync.cc:107:execute$89] false)
+assume (= [$auto$async2sync.cc:116:execute$105] true)
+assume (= [$auto$async2sync.cc:116:execute$111] true)
+assume (= [$auto$async2sync.cc:116:execute$117] true)
+assume (= [$auto$async2sync.cc:116:execute$93] true)
+assume (= [$auto$async2sync.cc:116:execute$99] true)
+
+state 0
+assume (= [clk] false)
+assume (= [gpio_oe] #b11111111111111111111110111111111)
+assume (= [gpio_out] #b11111111111111111111110111111111)
+assume (= [io_enable] true)
+assume (= [pin_in] #b11111)
+assume (= [pin_io_in] #b11111111)
+
+state 1
+assume (= [clk] false)
+assume (= [gpio_oe] #b00000000000000000000000000000000)
+assume (= [gpio_out] #b00000000000000000000000000000000)
+assume (= [io_enable] false)
+assume (= [pin_in] #b00001)
+assume (= [pin_io_in] #b11111111)

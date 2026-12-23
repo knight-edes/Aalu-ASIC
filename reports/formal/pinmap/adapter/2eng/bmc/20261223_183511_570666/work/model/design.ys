@@ -1,0 +1,8 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work/src/
+read_verilog -formal -sv aalu_pinmap.v pinmap_adapter_formal.v
+prep -top pinmap_adapter_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

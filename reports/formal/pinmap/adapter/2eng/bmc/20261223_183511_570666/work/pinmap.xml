@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-23T18:35:19" hostname="MSI" package="pinmap" id="0" name="default" tests="10" errors="0" failures="0" time="0" skipped="5">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_adapter_formal at pinmap_adapter_formal.v:22.5-22.29" time="0" type="ASSERT" location="pinmap_adapter_formal.v:22.5-22.29" id="_witness_.check_pinmap_adapter_formal_v_22_assert_19">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_adapter_formal at pinmap_adapter_formal.v:23.5-23.53" time="0" type="ASSERT" location="pinmap_adapter_formal.v:23.5-23.53" id="_witness_.check_pinmap_adapter_formal_v_23_assert_21">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_adapter_formal at pinmap_adapter_formal.v:24.5-24.62" time="0" type="ASSERT" location="pinmap_adapter_formal.v:24.5-24.62" id="_witness_.check_pinmap_adapter_formal_v_24_assert_24">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_adapter_formal at pinmap_adapter_formal.v:25.5-25.64" time="0" type="ASSERT" location="pinmap_adapter_formal.v:25.5-25.64" id="_witness_.check_pinmap_adapter_formal_v_25_assert_27">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_adapter_formal at pinmap_adapter_formal.v:26.5-26.43" time="0" type="ASSERT" location="pinmap_adapter_formal.v:26.5-26.43" id="_witness_.check_pinmap_adapter_formal_v_26_assert_30">
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_adapter_formal at pinmap_adapter_formal.v:27.5-27.38" time="0" type="COVER" location="pinmap_adapter_formal.v:27.5-27.38" id="_witness_.check_pinmap_adapter_formal_v_27_cover_35">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_adapter_formal at pinmap_adapter_formal.v:28.5-28.69" time="0" type="COVER" location="pinmap_adapter_formal.v:28.5-28.69" id="_witness_.check_pinmap_adapter_formal_v_28_cover_37">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_adapter_formal at pinmap_adapter_formal.v:29.5-29.65" time="0" type="COVER" location="pinmap_adapter_formal.v:29.5-29.65" id="_witness_.check_pinmap_adapter_formal_v_29_cover_42">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_adapter_formal at pinmap_adapter_formal.v:30.5-30.54" time="0" type="COVER" location="pinmap_adapter_formal.v:30.5-30.54" id="_witness_.check_pinmap_adapter_formal_v_30_cover_47">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_adapter_formal at pinmap_adapter_formal.v:31.5-31.76" time="0" type="COVER" location="pinmap_adapter_formal.v:31.5-31.76" id="_witness_.check_pinmap_adapter_formal_v_31_cover_51">
+<skipped />
+</testcase>
+<system-out>SBY 18:35:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work'.
+SBY 18:35:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\staged\aalu_pinmap.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work\src\aalu_pinmap.v'.
+SBY 18:35:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\staged\pinmap_adapter_formal.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work\src\pinmap_adapter_formal.v'.
+SBY 18:35:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: smtbmc boolector
+SBY 18:35:12 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 18:35:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] base: finished (returncode=0)
+SBY 18:35:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 18:35:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] prep: finished (returncode=0)
+SBY 18:35:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 18:35:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] smt2: finished (returncode=0)
+SBY 18:35:17 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work&amp; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 12  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 18:35:18 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:00  Solver: boolector
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 0..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 0..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 1..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 1..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 2..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 2..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 3..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 3..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 4..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 4..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 5..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 5..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 6..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 6..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 7..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 7..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 8..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 8..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 9..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 9..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 10..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 10..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assumptions in step 11..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Checking assertions in step 11..
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: ##   0:00:01  Status: passed
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: finished (returncode=0)
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] engine_0: Status returned by engine: pass
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:06 (6)
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] summary: Elapsed process time unvailable on Windows
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] summary: engine_0 (smtbmc boolector) returned pass
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] summary: engine_0 did not produce any traces
+SBY 18:35:19 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\adapter\2eng\bmc\20261223_183511_570666\work] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

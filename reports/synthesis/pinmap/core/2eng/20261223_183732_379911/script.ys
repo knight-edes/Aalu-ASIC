@@ -1,0 +1,6 @@
+read_verilog src/aalu_clkdiv.v src/aalu_core.v src/aalu_edge.v src/aalu_engine.v src/aalu_fifo.v src/aalu_imem.v src/aalu_irq.v src/aalu_pinmap.v src/aalu_pinmux.v src/aalu_regfile.v src/aalu_spi.v src/aalu_toolkit.v verification/pinmap_core_top.v
+chparam -set NUM_ENGINES 2 pinmap_core_top
+hierarchy -check -top pinmap_core_top
+synth -top pinmap_core_top -flatten
+check -assert
+stat

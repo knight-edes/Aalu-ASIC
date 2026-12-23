@@ -1,0 +1,5 @@
+read_verilog src/aalu_pinmap.v
+hierarchy -check -top aalu_pinmap
+synth -top aalu_pinmap -flatten
+check -assert
+stat

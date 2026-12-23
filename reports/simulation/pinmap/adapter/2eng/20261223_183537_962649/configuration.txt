@@ -1,0 +1,5 @@
+{'target': 'adapter', 'engines': 2, 'seed': 2026}
+src/aalu_pinmap.v 7f7a0bf2c049094ae1fdbf07b5ef0ce285f982647b1082f3d69fc97df012a8c5
+verification/test_pinmap_adapter.py 3bb4bfd9528517e5dd0fb89c8ace8ccf309db75206d3eef20ef6f9631c2cd29c
+verification/pinmap_model.py 60d61f4ff19fecfb28f00494a4440bd17a2ea650b56cc82c8937b6ad55f17399
+verification/run_pinmap.py 7a405adc19376b1788fb3d5ec86268cb8826f3ef87e8fc3e38d7c0de8fdcf4ea

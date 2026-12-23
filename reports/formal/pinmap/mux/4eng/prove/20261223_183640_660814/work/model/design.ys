@@ -1,0 +1,10 @@
+# running in C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\4eng\prove\20261223_183640_660814\work/src/
+read_verilog -formal -sv aalu_pinmap.v aalu_pinmux.v pinmap_mux_top.v
+chparam -set NUM_ENGINES 4 pinmap_mux_top
+prep -top pinmap_mux_top
+setundef -anyseq
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

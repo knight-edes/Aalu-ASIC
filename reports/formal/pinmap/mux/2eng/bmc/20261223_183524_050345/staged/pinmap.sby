@@ -1,0 +1,17 @@
+[options]
+mode bmc
+depth 12
+timeout 600
+
+[engines]
+smtbmc boolector
+
+[script]
+read_verilog -formal -sv aalu_pinmap.v aalu_pinmux.v pinmap_mux_top.v
+chparam -set NUM_ENGINES 2 pinmap_mux_top
+prep -top pinmap_mux_top
+
+[files]
+aalu_pinmap.v
+aalu_pinmux.v
+pinmap_mux_top.v

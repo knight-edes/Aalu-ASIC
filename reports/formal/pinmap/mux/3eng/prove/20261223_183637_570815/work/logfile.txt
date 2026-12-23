@@ -1,0 +1,163 @@
+SBY 18:36:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work'.
+SBY 18:36:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\staged\aalu_pinmap.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work\src\aalu_pinmap.v'.
+SBY 18:36:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\staged\aalu_pinmux.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work\src\aalu_pinmux.v'.
+SBY 18:36:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\staged\pinmap_mux_top.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work\src\pinmap_mux_top.v'.
+SBY 18:36:37 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: abc pdr
+SBY 18:36:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] base: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY 18:36:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] base: finished (returncode=0)
+SBY 18:36:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] prep: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work/model& yosys -ql design_prep.log design_prep.ys"
+SBY 18:36:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] prep: finished (returncode=0)
+SBY 18:36:38 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work\model& yosys -ql design_aiger.log design_aiger.ys"
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\clk like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_in [0] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_in [1] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_in [2] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_in [3] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_in [4] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [0] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [1] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [2] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [3] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [4] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [5] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [6] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [7] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\rst like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [0] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [1] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [2] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [3] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [4] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [5] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [6] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [7] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [8] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [9] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [10] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [11] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [12] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [13] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\win_base [14] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [0] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [1] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [2] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [3] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [4] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [5] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [6] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [7] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [8] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [9] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [10] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [11] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [12] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [13] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [14] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [15] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [16] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [17] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [18] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [19] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [20] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [21] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [22] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_out [23] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [0] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [1] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [2] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [3] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [4] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [5] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [6] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [7] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [8] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [9] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [10] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [11] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [12] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [13] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [14] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [15] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [16] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [17] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [18] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [19] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [20] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [21] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [22] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating undriven bit pinmap_mux_top.\engine_oe [23] like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: Warning: Treating a total of 78 undriven bits in pinmap_mux_top like $anyseq.
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] aig: finished (returncode=0)
+SBY 18:36:39 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: starting process "cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work& yosys-abc -c "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw""
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: ======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Cannot open file "abc.rc".
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Cannot open file "..\abc.rc".
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Cannot open file "..\..\abc.rc".
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 879. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 0 in frame 0 (trivial).
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: 1 : 0 38                                                                1    44      0.10 sec  T/O =  0  PRV =  1
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 1 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 2 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 3 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 4 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 8 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 9 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 10 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 11 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 12 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 13 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 14 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 15 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 16 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 17 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 18 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 19 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 20 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 21 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 22 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 23 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 24 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 25 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 26 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 27 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 28 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 29 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 30 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 31 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 32 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 33 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 34 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 35 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 36 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 37 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 38 in frame 1.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: 2 : 0 4 38 ~35                                                           3    82      0.24 sec  T/O =  0  PRV = 36
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 5 in frame 2.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: 3 : 0 2 2 49 ~71                                                         3   108      0.26 sec  T/O =  0  PRV = 37
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: 3 : 0 2 2 113 ~71                                                        3   165      0.27 sec  T/O =  0  PRV = 37
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: 3 : 0 2 2 155 ~71                                                        3   181      0.28 sec  T/O =  0  PRV = 37
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 6 in frame 3.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Proved output 7 in frame 3.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: 4 : 0 2 2 0 0 ~226                                                       0   181      0.29 sec  T/O =  0  PRV = 39
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Block =   43  Oblig =   420  Clause =   232  Call =  1234 (sat=50.1%)  Cex =   0  Start =   1
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: SAT solving =     0.12 sec ( 41.30 %)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: unsat     =     0.08 sec ( 27.30 %)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: sat       =     0.04 sec ( 13.99 %)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Generalize  =     0.13 sec ( 43.00 %)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Push clause =     0.00 sec (  0.00 %)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Ternary sim =     0.00 sec (  1.37 %)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Containment =     0.00 sec (  0.00 %)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: CNF compute =     0.00 sec (  1.02 %)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: TOTAL       =     0.29 sec (100.00 %)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Property proved.  Time =     0.30 sec
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Counter-example is not available.
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: finished (returncode=0)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] engine_0: Status returned by engine: PASS
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:02 (2)
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] summary: Elapsed process time unvailable on Windows
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] summary: engine_0 (abc pdr) returned PASS
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] summary: engine_0 did not produce any traces
+SBY 18:36:40 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\3eng\prove\20261223_183637_570815\work] DONE (PASS, rc=0)

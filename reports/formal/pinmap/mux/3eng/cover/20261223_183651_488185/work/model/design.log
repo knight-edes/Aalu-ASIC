@@ -1,0 +1,669 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: aalu_pinmap.v
+Parsing formal SystemVerilog input from `aalu_pinmap.v' to AST representation.
+Generating RTLIL representation for module `\aalu_pinmap'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: aalu_pinmux.v
+Parsing formal SystemVerilog input from `aalu_pinmux.v' to AST representation.
+Generating RTLIL representation for module `\aalu_pinmux'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: pinmap_mux_top.v
+Parsing formal SystemVerilog input from `pinmap_mux_top.v' to AST representation.
+Generating RTLIL representation for module `\pinmap_mux_top'.
+Successfully finished Verilog frontend.
+Parameter \NUM_ENGINES = 3
+
+4. Executing AST frontend in derive mode using pre-parsed AST for module `\pinmap_mux_top'.
+Parameter \NUM_ENGINES = 3
+Generating RTLIL representation for module `$paramod\pinmap_mux_top\NUM_ENGINES=s32'00000000000000000000000000000011'.
+
+5. Executing PREP pass.
+
+5.1. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1.1. Analyzing design hierarchy..
+Top module:  \pinmap_mux_top
+Used module:     \aalu_pinmux
+Used module:     \aalu_pinmap
+Parameter \NUM_ENGINES = 3
+
+5.1.2. Executing AST frontend in derive mode using pre-parsed AST for module `\aalu_pinmux'.
+Parameter \NUM_ENGINES = 3
+Generating RTLIL representation for module `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+
+5.1.3. Analyzing design hierarchy..
+Top module:  \pinmap_mux_top
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011
+Used module:     \aalu_pinmap
+
+5.1.4. Analyzing design hierarchy..
+Top module:  \pinmap_mux_top
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011
+Used module:     \aalu_pinmap
+Removing unused module `\aalu_pinmux'.
+Removed 1 unused modules.
+Module pinmap_mux_top directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5.2. Executing PROC pass (convert processes to netlists).
+
+5.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $pinmap_mux_top.v:43$proc$335 in module pinmap_mux_top.
+Marked 1 switch rules as full_case in process $aalu_pinmux.v:31$proc$576 in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+Marked 1 switch rules as full_case in process $aalu_pinmux.v:12$proc$575 in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+Removed a total of 0 dead cases.
+
+5.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 37 redundant assignments.
+Promoted 53 assignments to connections.
+
+5.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\pinmap_mux_top.$pinmap_mux_top.v:42$proc$574'.
+  Set init value: \f_history = 2'00
+
+5.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~15 debug messages>
+
+5.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:42$proc$574'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:80$proc$566'.
+     1/1: $pinmap_mux_top.v:80$cover$568_EN
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$562'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$557'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$552'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$547'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$542'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$537'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$532'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$527'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:62$proc$514'.
+     1/2: $pinmap_mux_top.v:64$cover$521_EN
+     2/2: $pinmap_mux_top.v:63$assert$518_EN
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$502'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$497'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$492'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$487'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$482'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$477'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$472'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$467'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:62$proc$454'.
+     1/2: $pinmap_mux_top.v:64$cover$461_EN
+     2/2: $pinmap_mux_top.v:63$assert$458_EN
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$442'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$437'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$432'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$427'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$422'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$417'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$412'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:68$proc$407'.
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:62$proc$394'.
+     1/2: $pinmap_mux_top.v:64$cover$401_EN
+     2/2: $pinmap_mux_top.v:63$assert$398_EN
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:71$proc$357'.
+     1/6: $pinmap_mux_top.v:77$cover$383_EN
+     2/6: $pinmap_mux_top.v:76$cover$379_EN
+     3/6: $pinmap_mux_top.v:75$cover$373_EN
+     4/6: $pinmap_mux_top.v:74$assert$370_EN
+     5/6: $pinmap_mux_top.v:73$assert$363_EN
+     6/6: $pinmap_mux_top.v:72$assert$359_EN
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:43$proc$335'.
+     1/4: $pinmap_mux_top.v:50$assert$351_EN
+     2/4: $pinmap_mux_top.v:48$assert$349_EN
+     3/4: $pinmap_mux_top.v:47$assert$347_EN
+     4/4: $pinmap_mux_top.v:45$assert$343_EN
+Creating decoders for process `\pinmap_mux_top.$pinmap_mux_top.v:27$proc$296'.
+Creating decoders for process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$proc$631'.
+Creating decoders for process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$proc$627'.
+Creating decoders for process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$proc$623'.
+Creating decoders for process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$proc$619'.
+Creating decoders for process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$proc$615'.
+Creating decoders for process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$proc$611'.
+Creating decoders for process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:31$proc$576'.
+     1/4: $1\i[31:0]
+     2/4: $1\gpio_oe[31:0]
+     3/4: $1\gpio_out[31:0]
+     4/4: $1\contention[31:0]
+Creating decoders for process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:12$proc$575'.
+     1/2: $0\sync2[31:0]
+     2/2: $0\sync1[31:0]
+
+5.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\mapped_oe[2]' from process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$proc$631'.
+No latch inferred for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\mapped_out[2]' from process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$proc$627'.
+No latch inferred for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\mapped_oe[1]' from process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$proc$623'.
+No latch inferred for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\mapped_out[1]' from process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$proc$619'.
+No latch inferred for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\mapped_oe[0]' from process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$proc$615'.
+No latch inferred for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\mapped_out[0]' from process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$proc$611'.
+No latch inferred for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\gpio_out' from process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:31$proc$576'.
+No latch inferred for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\gpio_oe' from process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:31$proc$576'.
+No latch inferred for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\contention' from process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:31$proc$576'.
+
+5.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\pinmap_mux_top.\f_history' using process `\pinmap_mux_top.$pinmap_mux_top.v:43$proc$335'.
+  created $dff cell `$procdff$701' with positive edge clock.
+Creating register for signal `\pinmap_mux_top.$past$pinmap_mux_top.v:45$287$0' using process `\pinmap_mux_top.$pinmap_mux_top.v:43$proc$335'.
+  created $dff cell `$procdff$702' with positive edge clock.
+Creating register for signal `\pinmap_mux_top.$past$pinmap_mux_top.v:46$288$0' using process `\pinmap_mux_top.$pinmap_mux_top.v:43$proc$335'.
+  created $dff cell `$procdff$703' with positive edge clock.
+Creating register for signal `\pinmap_mux_top.$past$pinmap_mux_top.v:47$289$0' using process `\pinmap_mux_top.$pinmap_mux_top.v:43$proc$335'.
+  created $dff cell `$procdff$704' with positive edge clock.
+Creating register for signal `\pinmap_mux_top.$past$pinmap_mux_top.v:47$289$1' using process `\pinmap_mux_top.$pinmap_mux_top.v:43$proc$335'.
+  created $dff cell `$procdff$705' with positive edge clock.
+Creating register for signal `\pinmap_mux_top.$past$pinmap_mux_top.v:48$290$0' using process `\pinmap_mux_top.$pinmap_mux_top.v:43$proc$335'.
+  created $dff cell `$procdff$706' with positive edge clock.
+Creating register for signal `\pinmap_mux_top.$past$pinmap_mux_top.v:48$290$1' using process `\pinmap_mux_top.$pinmap_mux_top.v:43$proc$335'.
+  created $dff cell `$procdff$707' with positive edge clock.
+Creating register for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\sync1' using process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:12$proc$575'.
+  created $dff cell `$procdff$708' with positive edge clock.
+Creating register for signal `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.\sync2' using process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:12$proc$575'.
+  created $dff cell `$procdff$709' with positive edge clock.
+
+5.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:42$proc$574'.
+Found and cleaned up 1 empty switch in `\pinmap_mux_top.$pinmap_mux_top.v:80$proc$566'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:80$proc$566'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$562'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$557'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$552'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$547'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$542'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$537'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$532'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$527'.
+Found and cleaned up 2 empty switches in `\pinmap_mux_top.$pinmap_mux_top.v:62$proc$514'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:62$proc$514'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$502'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$497'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$492'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$487'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$482'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$477'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$472'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$467'.
+Found and cleaned up 2 empty switches in `\pinmap_mux_top.$pinmap_mux_top.v:62$proc$454'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:62$proc$454'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$442'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$437'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$432'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$427'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$422'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$417'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$412'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:68$proc$407'.
+Found and cleaned up 2 empty switches in `\pinmap_mux_top.$pinmap_mux_top.v:62$proc$394'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:62$proc$394'.
+Found and cleaned up 2 empty switches in `\pinmap_mux_top.$pinmap_mux_top.v:71$proc$357'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:71$proc$357'.
+Found and cleaned up 4 empty switches in `\pinmap_mux_top.$pinmap_mux_top.v:43$proc$335'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:43$proc$335'.
+Removing empty process `pinmap_mux_top.$pinmap_mux_top.v:27$proc$296'.
+Removing empty process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$proc$631'.
+Removing empty process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$proc$627'.
+Removing empty process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$proc$623'.
+Removing empty process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$proc$619'.
+Removing empty process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$proc$615'.
+Removing empty process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$proc$611'.
+Found and cleaned up 1 empty switch in `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:31$proc$576'.
+Removing empty process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:31$proc$576'.
+Found and cleaned up 1 empty switch in `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:12$proc$575'.
+Removing empty process `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:12$proc$575'.
+Cleaned up 15 empty switches.
+
+5.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+<suppressed ~26 debug messages>
+Optimizing module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+<suppressed ~10 debug messages>
+Optimizing module aalu_pinmap.
+
+5.3. Executing FUTURE pass.
+
+5.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+Optimizing module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+Optimizing module aalu_pinmap.
+
+5.5. Executing CHECK pass (checking for obvious problems).
+Checking module pinmap_mux_top...
+Checking module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011...
+Checking module aalu_pinmap...
+Found and reported 0 problems.
+
+5.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pinmap_mux_top..
+Finding unused cells or wires in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module \aalu_pinmap..
+Removed 9 unused cells and 164 unused wires.
+<suppressed ~14 debug messages>
+
+5.7. Executing OPT pass (performing simple optimizations).
+
+5.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+Optimizing module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+Optimizing module aalu_pinmap.
+
+5.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pinmap_mux_top'.
+Computing hashes of 266 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Computing hashes of 248 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Computing hashes of 244 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+<suppressed ~66 debug messages>
+Finding identical cells in module `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Computing hashes of 51 cells of `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding duplicate cells in `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding identical cells in module `\aalu_pinmap'.
+Computing hashes of 16 cells of `\aalu_pinmap'.
+Finding duplicate cells in `\aalu_pinmap'.
+Removed a total of 22 cells.
+
+5.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pinmap_mux_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aalu_pinmap..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~56 debug messages>
+
+5.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pinmap_mux_top.
+  Optimizing cells in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+  Optimizing cells in module \aalu_pinmap.
+Performed a total of 0 changes.
+
+5.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pinmap_mux_top'.
+Computing hashes of 244 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Computing hashes of 236 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+<suppressed ~24 debug messages>
+Finding identical cells in module `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Computing hashes of 51 cells of `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding duplicate cells in `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding identical cells in module `\aalu_pinmap'.
+Computing hashes of 16 cells of `\aalu_pinmap'.
+Finding duplicate cells in `\aalu_pinmap'.
+Removed a total of 8 cells.
+
+5.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pinmap_mux_top..
+Finding unused cells or wires in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module \aalu_pinmap..
+Removed 0 unused cells and 30 unused wires.
+<suppressed ~1 debug messages>
+
+5.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+Optimizing module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+Optimizing module aalu_pinmap.
+
+5.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pinmap_mux_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \aalu_pinmap..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~40 debug messages>
+
+5.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pinmap_mux_top.
+  Optimizing cells in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+  Optimizing cells in module \aalu_pinmap.
+Performed a total of 0 changes.
+
+5.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pinmap_mux_top'.
+Computing hashes of 236 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Finding identical cells in module `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Computing hashes of 51 cells of `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding duplicate cells in `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding identical cells in module `\aalu_pinmap'.
+Computing hashes of 16 cells of `\aalu_pinmap'.
+Finding duplicate cells in `\aalu_pinmap'.
+Removed a total of 0 cells.
+
+5.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pinmap_mux_top..
+Finding unused cells or wires in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module \aalu_pinmap..
+
+5.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+Optimizing module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+Optimizing module aalu_pinmap.
+
+5.7.14. Finished fast OPT passes. (There is nothing left to do.)
+
+5.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 12 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:25$and$295 ($and).
+Removed top 12 bits (of 32) from port A of cell pinmap_mux_top.$pinmap_mux_top.v:25$and$295 ($and).
+Removed top 12 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:25$and$295 ($and).
+Removed top 15 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:28$eq$298 ($eq).
+Removed top 24 bits (of 32) from port A of cell pinmap_mux_top.$pinmap_mux_top.v:32$not$310 ($not).
+Removed top 15 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:37$eq$333 ($eq).
+Removed top 1 bits (of 5) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:76$eq$380 ($eq).
+Removed top 28 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:58$lt$388 ($lt).
+Removed top 31 bits (of 32) from port A of cell pinmap_mux_top.$pinmap_mux_top.v:59$add$392 ($add).
+Removed top 28 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:59$add$392 ($add).
+Removed top 27 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:59$shiftx$393 ($shiftx).
+Removed top 31 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$406 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$406 ($add).
+Removed top 31 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$411 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$411 ($add).
+Removed top 30 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$416 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$416 ($add).
+Removed top 30 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$421 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$421 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$426 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$426 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$431 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$431 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$436 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$436 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$441 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$441 ($add).
+Removed top 28 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:58$lt$447 ($lt).
+Removed top 28 bits (of 32) from port A of cell pinmap_mux_top.$pinmap_mux_top.v:59$add$451 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:59$add$451 ($add).
+Removed top 26 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:59$shiftx$452 ($shiftx).
+Removed top 31 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$466 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$466 ($add).
+Removed top 31 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$471 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$471 ($add).
+Removed top 30 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$476 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$476 ($add).
+Removed top 30 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$481 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$481 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$486 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$486 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$491 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$491 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$496 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$496 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$501 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$501 ($add).
+Removed top 28 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:58$lt$507 ($lt).
+Removed top 27 bits (of 32) from port A of cell pinmap_mux_top.$pinmap_mux_top.v:59$add$511 ($add).
+Removed top 26 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:59$add$511 ($add).
+Removed top 25 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:59$shiftx$512 ($shiftx).
+Removed top 31 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$526 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$526 ($add).
+Removed top 31 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$531 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$531 ($add).
+Removed top 30 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$536 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$536 ($add).
+Removed top 30 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$541 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$541 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$546 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$546 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$551 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$551 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$556 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$556 ($add).
+Removed top 29 bits (of 32) from port B of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$561 ($add).
+Removed top 27 bits (of 32) from port Y of cell pinmap_mux_top.$pinmap_mux_top.v:67$add$561 ($add).
+Removed top 27 bits (of 32) from wire pinmap_mux_top.$pinmap_mux_top.v:58$add$448_Y.
+Removed top 28 bits (of 32) from wire pinmap_mux_top.$pinmap_mux_top.v:58$add$389_Y.
+Removed top 26 bits (of 32) from wire pinmap_mux_top.$pinmap_mux_top.v:58$add$508_Y.
+Removed top 12 bits (of 32) from wire pinmap_mux_top.f_driven.
+Removed top 15 bits (of 32) from wire pinmap_mux_top.f_raw.
+Removed top 1 bits (of 6) from port B of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:22$sub$599 ($sub).
+Removed top 24 bits (of 32) from port Y of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$or$602 ($or).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$or$602 ($or).
+Removed top 24 bits (of 32) from port B of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$or$602 ($or).
+Removed top 1 bits (of 6) from port B of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:22$sub$603 ($sub).
+Removed top 24 bits (of 32) from port Y of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$or$606 ($or).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$or$606 ($or).
+Removed top 24 bits (of 32) from port B of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$or$606 ($or).
+Removed top 1 bits (of 6) from port B of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:22$sub$607 ($sub).
+Removed top 24 bits (of 32) from port Y of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$or$610 ($or).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$or$610 ($or).
+Removed top 24 bits (of 32) from port B of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$or$610 ($or).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$shl$612 ($shl).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$shr$613 ($shr).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$shl$616 ($shl).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$shr$617 ($shr).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$shl$620 ($shl).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$shr$621 ($shr).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$shl$624 ($shl).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$shr$625 ($shr).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$shl$628 ($shl).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:27$shr$629 ($shr).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$shl$632 ($shl).
+Removed top 24 bits (of 32) from port A of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:28$shr$633 ($shr).
+Removed top 24 bits (of 32) from port Y of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shr$600 ($shr).
+Removed top 24 bits (of 32) from port Y of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shl$601 ($shl).
+Removed top 24 bits (of 32) from port Y of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shr$604 ($shr).
+Removed top 24 bits (of 32) from port Y of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shl$605 ($shl).
+Removed top 24 bits (of 32) from port Y of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shr$608 ($shr).
+Removed top 24 bits (of 32) from port Y of cell $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shl$609 ($shl).
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shl$609_Y.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shr$608_Y.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shl$605_Y.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shr$604_Y.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shl$601_Y.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.windows[2].rotated_in.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.windows[2].oe.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.windows[2].data.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.windows[1].rotated_in.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.windows[1].oe.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.windows[1].data.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.windows[0].rotated_in.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.windows[0].oe.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.windows[0].data.
+Removed top 24 bits (of 32) from wire $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.$aalu_pinmux.v:25$shr$600_Y.
+
+5.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pinmap_mux_top..
+Finding unused cells or wires in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module \aalu_pinmap..
+Removed 0 unused cells and 44 unused wires.
+<suppressed ~2 debug messages>
+
+5.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.11. Executing OPT pass (performing simple optimizations).
+
+5.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+Optimizing module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+Optimizing module aalu_pinmap.
+
+5.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pinmap_mux_top'.
+Computing hashes of 236 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Finding identical cells in module `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Computing hashes of 51 cells of `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding duplicate cells in `$paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011'.
+Finding identical cells in module `\aalu_pinmap'.
+Computing hashes of 16 cells of `\aalu_pinmap'.
+Finding duplicate cells in `\aalu_pinmap'.
+Removed a total of 0 cells.
+
+5.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pinmap_mux_top..
+Finding unused cells or wires in module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011..
+Finding unused cells or wires in module \aalu_pinmap..
+
+5.11.4. Finished fast OPT passes.
+
+5.12. Executing SORT pass.
+
+5.13. Printing statistics.
+
+=== $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       68 wires
+     1554 wire bits
+       34 public wires
+      610 public wire bits
+       11 ports
+      249 port bits
+       51 cells
+        7   $and
+        2   $dff
+        5   $mux
+        2   $not
+       14   $or
+        9   $shl
+        9   $shr
+        3   $sub
+
+=== aalu_pinmap ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       16 wires
+      140 wire bits
+        9 public wires
+      133 public wire bits
+        9 ports
+      133 port bits
+       16 cells
+       16   $and
+
+=== pinmap_mux_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      197 wires
+      865 wire bits
+       53 public wires
+      482 public wire bits
+       17 ports
+      286 port bits
+      234 cells
+       27   $add
+        3   $and
+        1   $anyconst
+       52   $check
+        7   $dff
+       42   $eq
+       28   $logic_and
+       11   $logic_not
+        3   $lt
+       18   $mux
+        1   $not
+        1   $reduce_and
+        4   $reduce_or
+       33   $shiftx
+        3   $sub
+        2 submodules
+        1   $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011
+        1   aalu_pinmap
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      301 pinmap_mux_top
+       51 $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011
+       16 aalu_pinmap
+
+        +----------Count including submodules.
+        | 
+      281 wires
+     2559 wire bits
+       96 public wires
+     1225 public wire bits
+       37 ports
+      668 port bits
+        - memories
+        - memory bits
+        - processes
+      301 cells
+       27   $add
+       26   $and
+        1   $anyconst
+       52   $check
+        9   $dff
+       42   $eq
+       28   $logic_and
+       11   $logic_not
+        3   $lt
+       23   $mux
+        3   $not
+       14   $or
+        1   $reduce_and
+        4   $reduce_or
+       33   $shiftx
+        9   $shl
+        9   $shr
+        6   $sub
+        2 submodules
+        1   $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011
+        1   aalu_pinmap
+
+5.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011...
+Checking module aalu_pinmap...
+Checking module pinmap_mux_top...
+Found and reported 0 problems.
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `pinmap_mux_top'. Setting top module to pinmap_mux_top.
+
+6.1. Analyzing design hierarchy..
+Top module:  \pinmap_mux_top
+Used module:     \aalu_pinmap
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011
+
+6.2. Analyzing design hierarchy..
+Top module:  \pinmap_mux_top
+Used module:     \aalu_pinmap
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011
+Removed 0 unused modules.
+Module pinmap_mux_top directly or indirectly contains formal properties -> setting "keep" attribute.
+
+7. Executing jny backend.
+
+8. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 42b2d6aafc
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 3% 6x opt_expr (0 sec), 3% 5x opt_clean (0 sec), ...

@@ -1,0 +1,411 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `design_aiger.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `pinmap_mux_top'. Setting top module to pinmap_mux_top.
+
+2.1. Analyzing design hierarchy..
+Top module:  \pinmap_mux_top
+Used module:     \aalu_pinmap
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011
+
+2.2. Analyzing design hierarchy..
+Top module:  \pinmap_mux_top
+Used module:     \aalu_pinmap
+Used module:     $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011
+Removed 0 unused modules.
+Module pinmap_mux_top directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod\aalu_pinmux\NUM_ENGINES=s32'00000000000000000000000000000011.
+Deleting now unused module aalu_pinmap.
+<suppressed ~2 debug messages>
+
+5. Executing SETUNDEF pass (replace undef values with defined constants).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+<suppressed ~42 debug messages>
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pinmap_mux_top'.
+Computing hashes of 297 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Computing hashes of 296 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pinmap_mux_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pinmap_mux_top.
+    Consolidated identical input bits for $mux cell $flatten\u_mux.$procmux$699:
+      Old ports: A=\u_mux.gpio_in, B=0, Y=$flatten\u_mux.$0\sync1[31:0]
+      New ports: A={ \pin_in \pin_io_in }, B=13'0000000000000, Y={ $flatten\u_mux.$0\sync1[31:0] [16] $flatten\u_mux.$0\sync1[31:0] [14] $flatten\u_mux.$0\sync1[31:0] [12] $flatten\u_mux.$0\sync1[31:0] [10] $flatten\u_mux.$0\sync1[31:0] [8:0] }
+      New connections: { $flatten\u_mux.$0\sync1[31:0] [31:17] $flatten\u_mux.$0\sync1[31:0] [15] $flatten\u_mux.$0\sync1[31:0] [13] $flatten\u_mux.$0\sync1[31:0] [11] $flatten\u_mux.$0\sync1[31:0] [9] } = 19'0000000000000000000
+  Optimizing cells in module \pinmap_mux_top.
+Performed a total of 1 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pinmap_mux_top'.
+Computing hashes of 296 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_SHARE pass.
+
+6.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pinmap_mux_top..
+Removed 0 unused cells and 15 unused wires.
+<suppressed ~1 debug messages>
+
+6.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+<suppressed ~1 debug messages>
+
+6.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pinmap_mux_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+6.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pinmap_mux_top.
+Performed a total of 0 changes.
+
+6.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pinmap_mux_top'.
+Computing hashes of 295 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Removed a total of 0 cells.
+
+6.14. Executing OPT_SHARE pass.
+
+6.15. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 1-bit at position 0 on $auto$async2sync.cc:118:execute$735 ($ff) from module pinmap_mux_top.
+
+6.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pinmap_mux_top..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+6.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+
+6.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pinmap_mux_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+6.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pinmap_mux_top.
+Performed a total of 0 changes.
+
+6.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pinmap_mux_top'.
+Computing hashes of 294 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Removed a total of 0 cells.
+
+6.22. Executing OPT_SHARE pass.
+
+6.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pinmap_mux_top..
+
+6.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+
+6.26. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing TECHMAP pass (map to technology primitives).
+
+7.1. Executing Verilog-2005 frontend: C:\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+7.2. Continuing TECHMAP pass.
+Using template $paramod$constmap:4d0f7ebb66e5677c7b0e5d310fc5d2e47758c098$paramod$63279fb94d339e54d432af848aacba1975c636e2\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using extmapper simplemap for cells of type $ff.
+Using template $paramod$constmap:b0bbfe36625768ef87409af5765eb6db4928c85f$paramod$b4500b8e1d38591fb70e5df51e2ea025768e2ea5\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$constmap:1ff4f507e5b071feb21c7bfb387556f61898bc66$paramod$1e183f40592f784597ca01082787fdab10a410bd\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:42e9fabe7272326afff28229feaec6724b99bad9$paramod$ad850b2a2cea01477bb13d4ec27786d24f3c967f\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=6:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=6:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod$constmap:e2101c44e3f83a0dc2da774cd1fdd19ff2da5f4f$paramod$e194a9e890de0a7be18db8bd15a1479dea055e42\_90_shift_shiftx for cells of type $shiftx.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=5:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:ddcc6aab583b89e19e068ac774b6c0a653b05e73$paramod$3c38546a0c06db8a8788235095a87b32f78c9e76\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:5f9011412885d1658b7d192ae8991c9cb91665ca$paramod$9dca6dfc61e957cb350aedb1230be8ec737636e0\_90_shift_shiftx for cells of type $shiftx.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=5:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=5:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=4:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:eca87f0d85bc298df70d1f6d90788409f75d6694$paramod$5f5f49716299685f0f964f259e4b6bfe81ed06d5\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:183eb3e392d5c481bce8a978407fb84d559a67bf$paramod$2a8e2123f05309c2c59370b8baf5ee4e205c75fe\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:23df03ad00c2fa571b1390daa2ff4645978c5e0d$paramod$3ea6c24a0e8969ef5a8006eb9e22464dcd8b0257\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:3ca8e78ab5cbce2ff4799dff372f2ded3cd6df6a$paramod$5b0c3fd5d383356196e480bb8bbbd1bf13abf2c1\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$a40b3a69ab2154dca9743e30e1e84efb03b892b4\_90_alu for cells of type $alu.
+Using template $paramod$b18e16801adf491a64caa0542270798e5d4ac6b6\_90_alu for cells of type $alu.
+Using template $paramod$672a140277c71df8314410f22acc08d55222c3c7\_90_alu for cells of type $alu.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_90_alu for cells of type $alu.
+Using template $paramod$3ac6e4268d0279df14823f25676acf685165517e\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using template $paramod$03eba0cdd46566f6651a3011e0b5671fa6b5e494\_90_alu for cells of type $alu.
+Using template $paramod$f85408ed1aa3d09e465edae8a7bf590332ae9f7b\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~5287 debug messages>
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pinmap_mux_top.
+<suppressed ~2826 debug messages>
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pinmap_mux_top'.
+Computing hashes of 7690 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Computing hashes of 6847 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Computing hashes of 6463 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Computing hashes of 6289 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Computing hashes of 6262 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+Computing hashes of 6259 cells of `\pinmap_mux_top'.
+Finding duplicate cells in `\pinmap_mux_top'.
+<suppressed ~4293 debug messages>
+Removed a total of 1431 cells.
+
+8.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pinmap_mux_top..
+Removed 3146 unused cells and 1741 unused wires.
+<suppressed ~3147 debug messages>
+
+8.5. Finished fast OPT passes.
+
+9. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+10. Executing FORMALFF pass.
+
+11. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+12. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+13. Executing SETUNDEF pass (replace undef values with defined constants).
+
+14. Executing AIGMAP pass (map logic to AIG).
+Module pinmap_mux_top: replaced 2494 cells with 16015 new cells, skipped 1981 cells.
+  replaced 3 cell types:
+    1824 $_MUX_
+     481 $_OR_
+     189 $_XOR_
+  not replaced 9 cell types:
+     385 $_AND_
+      48 $_FF_
+     134 $_NOT_
+       1 $anyconst
+       8 $anyinit
+    1362 $anyseq
+      39 $assert
+       2 $assume
+       2 $scopeinfo
+
+15. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pinmap_mux_top..
+Removed 1362 unused cells and 2254 unused wires.
+<suppressed ~1363 debug messages>
+
+16. Printing statistics.
+
+=== pinmap_mux_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    15742 wires
+    17965 wire bits
+      102 public wires
+     1293 public wire bits
+        8 ports
+       79 port bits
+    16634 cells
+     6905   $_AND_
+       48   $_FF_
+     9629   $_NOT_
+        1   $anyconst
+        8   $anyinit
+       39   $assert
+        2   $assume
+        2   $scopeinfo
+
+17. Executing AIGER backend.
+Warning: Treating undriven bit pinmap_mux_top.\clk like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_in [0] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_in [1] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_in [2] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_in [3] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_in [4] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [0] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [1] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [2] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [3] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [4] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [5] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [6] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\pin_io_in [7] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\rst like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [0] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [1] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [2] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [3] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [4] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [5] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [6] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [7] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [8] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [9] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [10] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [11] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [12] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [13] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\win_base [14] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [0] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [1] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [2] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [3] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [4] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [5] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [6] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [7] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [8] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [9] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [10] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [11] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [12] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [13] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [14] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [15] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [16] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [17] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [18] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [19] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [20] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [21] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [22] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_out [23] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [0] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [1] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [2] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [3] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [4] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [5] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [6] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [7] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [8] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [9] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [10] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [11] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [12] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [13] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [14] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [15] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [16] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [17] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [18] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [19] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [20] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [21] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [22] like $anyseq.
+Warning: Treating undriven bit pinmap_mux_top.\engine_oe [23] like $anyseq.
+Warning: Treating a total of 78 undriven bits in pinmap_mux_top like $anyseq.
+
+Warnings: 79 unique messages, 79 total
+End of script. Logfile hash: 7630374dc9
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 2% 35x opt_expr (0 sec), 2% 30x proc_clean (0 sec), ...

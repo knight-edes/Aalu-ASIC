@@ -1,0 +1,19 @@
+{
+  "format": "Yosys Witness Trace",
+  "generator": "smtbmc",
+  "clocks": [
+    {"path": ["\\clk"], "edge": "posedge", "offset": 0}
+  ],
+  "signals": [
+    {"path": ["\\clk"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\gpio_oe"], "width": 32, "offset": 0, "init_only": false},
+    {"path": ["\\gpio_out"], "width": 32, "offset": 0, "init_only": false},
+    {"path": ["\\io_enable"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\pin_in"], "width": 5, "offset": 0, "init_only": false},
+    {"path": ["\\pin_io_in"], "width": 8, "offset": 0, "init_only": false}
+  ],
+  "steps": [
+    {"bits": "1111111111111111111111111111111111110111111111111111111111111111111111000000000"},
+    {"bits": "1111111100001000000000000000000000000000000000000000000000000000000000000000000"}
+  ]
+}

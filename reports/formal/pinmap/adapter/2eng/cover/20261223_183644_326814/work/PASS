@@ -1,0 +1,18 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+Elapsed process time unvailable on Windows
+engine_0 (smtbmc boolector) returned pass
+cover trace: engine_0\trace0.vcd
+cover trace: engine_0\trace0.yw
+  reached cover statement pinmap_adapter_formal._witness_.check_pinmap_adapter_formal_v_31_cover_51 at pinmap_adapter_formal.v:31.5-31.76 step 1
+cover trace: engine_0\trace1.vcd
+cover trace: engine_0\trace1.yw
+  reached cover statement pinmap_adapter_formal._witness_.check_pinmap_adapter_formal_v_30_cover_47 at pinmap_adapter_formal.v:30.5-30.54 step 1
+cover trace: engine_0\trace2.vcd
+cover trace: engine_0\trace2.yw
+  reached cover statement pinmap_adapter_formal._witness_.check_pinmap_adapter_formal_v_29_cover_42 at pinmap_adapter_formal.v:29.5-29.65 step 1
+cover trace: engine_0\trace3.vcd
+cover trace: engine_0\trace3.yw
+  reached cover statement pinmap_adapter_formal._witness_.check_pinmap_adapter_formal_v_28_cover_37 at pinmap_adapter_formal.v:28.5-28.69 step 1
+cover trace: engine_0\trace4.vcd
+cover trace: engine_0\trace4.yw
+  reached cover statement pinmap_adapter_formal._witness_.check_pinmap_adapter_formal_v_27_cover_35 at pinmap_adapter_formal.v:27.5-27.38 step 1

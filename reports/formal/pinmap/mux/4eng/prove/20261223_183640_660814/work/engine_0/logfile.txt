@@ -1,0 +1,74 @@
+======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+Cannot open file "abc.rc".
+Cannot open file "..\abc.rc".
+Cannot open file "..\..\abc.rc".
+Warning: The last 2 outputs are interpreted as constraints.
+VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 1059. MonoCNF = no. SkipGen = no. SolveAll = no.
+Proved output 0 in frame 0 (trivial).
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 47                                                                1    54      0.14 sec  T/O =  0  PRV =  1
+Proved output 1 in frame 1.
+Proved output 2 in frame 1.
+Proved output 3 in frame 1.
+Proved output 4 in frame 1.
+Proved output 8 in frame 1.
+Proved output 9 in frame 1.
+Proved output 10 in frame 1.
+Proved output 11 in frame 1.
+Proved output 12 in frame 1.
+Proved output 13 in frame 1.
+Proved output 14 in frame 1.
+Proved output 15 in frame 1.
+Proved output 16 in frame 1.
+Proved output 17 in frame 1.
+Proved output 18 in frame 1.
+Proved output 19 in frame 1.
+Proved output 20 in frame 1.
+Proved output 21 in frame 1.
+Proved output 22 in frame 1.
+Proved output 23 in frame 1.
+Proved output 24 in frame 1.
+Proved output 25 in frame 1.
+Proved output 26 in frame 1.
+Proved output 27 in frame 1.
+Proved output 28 in frame 1.
+Proved output 29 in frame 1.
+Proved output 30 in frame 1.
+Proved output 31 in frame 1.
+Proved output 32 in frame 1.
+Proved output 33 in frame 1.
+Proved output 34 in frame 1.
+Proved output 35 in frame 1.
+Proved output 36 in frame 1.
+Proved output 37 in frame 1.
+Proved output 38 in frame 1.
+Proved output 39 in frame 1.
+Proved output 40 in frame 1.
+Proved output 41 in frame 1.
+Proved output 42 in frame 1.
+Proved output 43 in frame 1.
+Proved output 44 in frame 1.
+Proved output 45 in frame 1.
+Proved output 46 in frame 1.
+Proved output 47 in frame 1.
+2 : 0 4 38 ~44                                                           3    92      0.35 sec  T/O =  0  PRV = 45
+Proved output 5 in frame 2.
+3 : 0 2 2 49 ~80                                                         3   118      0.37 sec  T/O =  0  PRV = 46
+3 : 0 2 2 113 ~80                                                        3   175      0.38 sec  T/O =  0  PRV = 46
+3 : 0 2 2 155 ~80                                                        3   191      0.40 sec  T/O =  0  PRV = 46
+Proved output 6 in frame 3.
+Proved output 7 in frame 3.
+4 : 0 2 2 0 0 ~235                                                       0   191      0.40 sec  T/O =  0  PRV = 48
+Block =   52  Oblig =   429  Clause =   241  Call =  1281 (sat=49.1%)  Cex =   0  Start =   2
+SAT solving =     0.18 sec ( 43.24 %)
+unsat     =     0.12 sec ( 28.75 %)
+sat       =     0.06 sec ( 14.50 %)
+Generalize  =     0.18 sec ( 44.23 %)
+Push clause =     0.00 sec (  0.00 %)
+Ternary sim =     0.00 sec (  0.49 %)
+Containment =     0.00 sec (  0.00 %)
+CNF compute =     0.01 sec (  2.46 %)
+Refinement  =     0.00 sec (  0.00 %)
+TOTAL       =     0.41 sec (100.00 %)
+Property proved.  Time =     0.41 sec
+Counter-example is not available.

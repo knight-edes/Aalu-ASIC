@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-23T18:35:32" hostname="MSI" package="pinmap" id="0" name="default" tests="42" errors="0" failures="0" time="0" skipped="12">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:28.5-28.29" time="0" type="ASSERT" location="pinmap_mux_top.v:28.5-28.29" id="_witness_.check_pinmap_mux_top_v_28_assert_297">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:29.5-29.53" time="0" type="ASSERT" location="pinmap_mux_top.v:29.5-29.53" id="_witness_.check_pinmap_mux_top_v_29_assert_299">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:30.5-30.62" time="0" type="ASSERT" location="pinmap_mux_top.v:30.5-30.62" id="_witness_.check_pinmap_mux_top_v_30_assert_302">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:31.5-31.64" time="0" type="ASSERT" location="pinmap_mux_top.v:31.5-31.64" id="_witness_.check_pinmap_mux_top_v_31_assert_305">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:32.5-32.43" time="0" type="ASSERT" location="pinmap_mux_top.v:32.5-32.43" id="_witness_.check_pinmap_mux_top_v_32_assert_308">
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:33.5-33.38" time="0" type="COVER" location="pinmap_mux_top.v:33.5-33.38" id="_witness_.check_pinmap_mux_top_v_33_cover_313">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:34.5-34.69" time="0" type="COVER" location="pinmap_mux_top.v:34.5-34.69" id="_witness_.check_pinmap_mux_top_v_34_cover_315">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:35.5-35.65" time="0" type="COVER" location="pinmap_mux_top.v:35.5-35.65" id="_witness_.check_pinmap_mux_top_v_35_cover_320">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:36.5-36.54" time="0" type="COVER" location="pinmap_mux_top.v:36.5-36.54" id="_witness_.check_pinmap_mux_top_v_36_cover_325">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:37.5-37.76" time="0" type="COVER" location="pinmap_mux_top.v:37.5-37.76" id="_witness_.check_pinmap_mux_top_v_37_cover_329">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:45.37-45.59" time="0" type="ASSERT" location="pinmap_mux_top.v:45.37-45.59" id="_witness_.check_pinmap_mux_top_v_45_assert_343">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:47.27-47.49" time="0" type="ASSERT" location="pinmap_mux_top.v:47.27-47.49" id="_witness_.check_pinmap_mux_top_v_47_assert_347">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:48.14-48.49" time="0" type="ASSERT" location="pinmap_mux_top.v:48.14-48.49" id="_witness_.check_pinmap_mux_top_v_48_assert_349">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:50.14-50.85" time="0" type="ASSERT" location="pinmap_mux_top.v:50.14-50.85" id="_witness_.check_pinmap_mux_top_v_50_assert_351">
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:51.5-51.31" time="0" type="COVER" location="pinmap_mux_top.v:51.5-51.31" id="_witness_.check_pinmap_mux_top_v_51_cover_353">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:63.37-63.72" time="0" type="ASSERT" location="pinmap_mux_top.v:63.37-63.72" id="_witness_.check_pinmap_mux_top_v_63_assert_398">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:63.37-63.72" time="0" type="ASSERT" location="pinmap_mux_top.v:63.37-63.72" id="_witness_.check_pinmap_mux_top_v_63_assert_458">
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:64.9-64.55" time="0" type="COVER" location="pinmap_mux_top.v:64.9-64.55" id="_witness_.check_pinmap_mux_top_v_64_cover_401">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:64.9-64.55" time="0" type="COVER" location="pinmap_mux_top.v:64.9-64.55" id="_witness_.check_pinmap_mux_top_v_64_cover_461">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_408">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_413">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_418">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_423">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_428">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_433">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_438">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_443">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_468">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_473">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_478">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_483">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_488">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_493">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_498">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:68.31-68.75" time="0" type="ASSERT" location="pinmap_mux_top.v:68.31-68.75" id="_witness_.check_pinmap_mux_top_v_68_assert_503">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:72.5-72.39" time="0" type="ASSERT" location="pinmap_mux_top.v:72.5-72.39" id="_witness_.check_pinmap_mux_top_v_72_assert_359">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:73.5-73.52" time="0" type="ASSERT" location="pinmap_mux_top.v:73.5-73.52" id="_witness_.check_pinmap_mux_top_v_73_assert_363">
+</testcase>
+<testcase classname="default" name="Property ASSERT in pinmap_mux_top at pinmap_mux_top.v:74.21-74.45" time="0" type="ASSERT" location="pinmap_mux_top.v:74.21-74.45" id="_witness_.check_pinmap_mux_top_v_74_assert_370">
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:75.5-75.71" time="0" type="COVER" location="pinmap_mux_top.v:75.5-75.71" id="_witness_.check_pinmap_mux_top_v_75_cover_373">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:76.5-76.38" time="0" type="COVER" location="pinmap_mux_top.v:76.5-76.38" id="_witness_.check_pinmap_mux_top_v_76_cover_379">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:77.5-77.39" time="0" type="COVER" location="pinmap_mux_top.v:77.5-77.39" id="_witness_.check_pinmap_mux_top_v_77_cover_383">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in pinmap_mux_top at pinmap_mux_top.v:80.36-80.98" time="0" type="COVER" location="pinmap_mux_top.v:80.36-80.98" id="_witness_.check_pinmap_mux_top_v_80_cover_508">
+<skipped />
+</testcase>
+<system-out>SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] Removing directory 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work'.
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\staged\aalu_pinmap.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work\src\aalu_pinmap.v'.
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\staged\aalu_pinmux.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work\src\aalu_pinmux.v'.
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] Copy 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\staged\pinmap_mux_top.v' to 'C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work\src\pinmap_mux_top.v'.
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: smtbmc boolector
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] base: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] base: finished (returncode=0)
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] prep: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] prep: finished (returncode=0)
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] smt2: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] smt2: finished (returncode=0)
+SBY 18:35:24 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: starting process &quot;cd C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work&amp; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 12  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 18:35:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:00  Solver: boolector
+SBY 18:35:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 18:35:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 18:35:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY 18:35:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:00  Checking assertions in step 1..
+SBY 18:35:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:00  Checking assumptions in step 2..
+SBY 18:35:25 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:00  Checking assertions in step 2..
+SBY 18:35:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:00  Checking assumptions in step 3..
+SBY 18:35:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:01  Checking assertions in step 3..
+SBY 18:35:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:01  Checking assumptions in step 4..
+SBY 18:35:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:01  Checking assertions in step 4..
+SBY 18:35:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:01  Checking assumptions in step 5..
+SBY 18:35:26 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:01  Checking assertions in step 5..
+SBY 18:35:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:02  Checking assumptions in step 6..
+SBY 18:35:27 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:02  Checking assertions in step 6..
+SBY 18:35:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:03  Checking assumptions in step 7..
+SBY 18:35:28 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:03  Checking assertions in step 7..
+SBY 18:35:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:04  Checking assumptions in step 8..
+SBY 18:35:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:04  Checking assertions in step 8..
+SBY 18:35:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:04  Checking assumptions in step 9..
+SBY 18:35:29 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:04  Checking assertions in step 9..
+SBY 18:35:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:05  Checking assumptions in step 10..
+SBY 18:35:30 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:05  Checking assertions in step 10..
+SBY 18:35:31 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:05  Checking assumptions in step 11..
+SBY 18:35:31 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:06  Checking assertions in step 11..
+SBY 18:35:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: ##   0:00:07  Status: passed
+SBY 18:35:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: finished (returncode=0)
+SBY 18:35:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] engine_0: Status returned by engine: pass
+SBY 18:35:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:08 (8)
+SBY 18:35:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] summary: Elapsed process time unvailable on Windows
+SBY 18:35:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] summary: engine_0 (smtbmc boolector) returned pass
+SBY 18:35:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] summary: engine_0 did not produce any traces
+SBY 18:35:32 [C:\Users\mayan\Desktop\Aalu-ASIC\reports\formal\pinmap\mux\2eng\bmc\20261223_183524_050345\work] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>
