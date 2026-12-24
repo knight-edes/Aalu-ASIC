@@ -16,8 +16,8 @@ module tt_um_aalu (
         if (!run_request) reset_pipe <= 2'b11;
         else reset_pipe <= {reset_pipe[0], 1'b0};
     end
-    wire rst = !run_request | reset_pipe[1];
-    wire io_enable = !rst;
+    wire rst =  reset_pipe[1];
+    wire io_enable = !rst & run_request;
     wire host_wr_en, host_rd_en, host_ready, host_error;
     wire [7:0] host_addr;
     wire [15:0] host_wdata, host_rdata;

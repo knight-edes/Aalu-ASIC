@@ -1,0 +1,38 @@
+======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+Cannot open file "abc.rc".
+Cannot open file "..\abc.rc".
+Cannot open file "..\..\abc.rc".
+Warning: The last 2 outputs are interpreted as constraints.
+VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 399. MonoCNF = no. SkipGen = no. SolveAll = no.
+Proved output 10 in frame 0 (trivial).
+Proved output 11 in frame 0 (trivial).
+Proved output 12 in frame 0 (trivial).
+Proved output 13 in frame 0 (trivial).
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 3                                                                 1     3      0.11 sec  T/O =  0  PRV =  4
+2 : 0 3 28                                                              2    34      0.15 sec  T/O =  0  PRV =  4
+Proved output 0 in frame 2.
+Proved output 1 in frame 2.
+Proved output 2 in frame 2.
+Proved output 3 in frame 2.
+Proved output 4 in frame 2.
+Proved output 5 in frame 2.
+Proved output 6 in frame 2.
+Proved output 7 in frame 2.
+Proved output 8 in frame 2.
+Proved output 9 in frame 2.
+Proved output 14 in frame 2.
+3 : 0 3 0 0 ~28                                                          0    34      0.17 sec  T/O =  0  PRV = 15
+Block =   10  Oblig =    52  Clause =    31  Call =   186 (sat=48.4%)  Cex =   0  Start =   0
+SAT solving =     0.03 sec ( 17.98 %)
+unsat     =     0.00 sec (  1.69 %)
+sat       =     0.03 sec ( 16.29 %)
+Generalize  =     0.04 sec ( 19.66 %)
+Push clause =     0.00 sec (  1.12 %)
+Ternary sim =     0.01 sec (  2.81 %)
+Containment =     0.00 sec (  0.00 %)
+CNF compute =     0.01 sec (  3.93 %)
+Refinement  =     0.00 sec (  0.00 %)
+TOTAL       =     0.18 sec (100.00 %)
+Property proved.  Time =     0.20 sec
+Counter-example is not available.

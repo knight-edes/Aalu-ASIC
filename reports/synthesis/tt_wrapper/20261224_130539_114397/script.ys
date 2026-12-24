@@ -1,0 +1,5 @@
+read_verilog src/aalu_clkdiv.v src/aalu_core.v src/aalu_edge.v src/aalu_engine.v src/aalu_fifo.v src/aalu_imem.v src/aalu_irq.v src/aalu_pinmap.v src/aalu_pinmux.v src/aalu_regfile.v src/aalu_spi.v src/aalu_toolkit.v src/tt_um_aalu.v
+hierarchy -check -top tt_um_aalu
+synth -top tt_um_aalu -flatten
+check -assert
+stat
