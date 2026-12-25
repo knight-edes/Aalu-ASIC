@@ -1,7 +1,9 @@
+# Normalize line endings
 * text=auto eol=lf
-# Automatically generated formal verification 
-*.il linguist-generated=true
-*.smt2 linguist-generated=true
-*.aig linguist-generated=true
-*.aag linguist-generated=true
+
+# Generated formal verification artifacts
+*.il linguist-generated=true linguist-detectable=false
+*.smt2 linguist-generated=true linguist-detectable=false
+*.aig linguist-generated=true linguist-detectable=false
+*.aag linguist-generated=true linguist-detectable=false
 #To distinguish them from manually written code on Git's language statistics
