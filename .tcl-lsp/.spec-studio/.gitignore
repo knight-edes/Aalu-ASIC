@@ -1,0 +1,15 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python-generated files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Simulation artifacts
+sim_build/
+*.vcd
+*.fst
+*.vvp
+results.xml
